@@ -985,7 +985,7 @@ learn_web_development/getting_started/web_standards/how_the_web_works,1
 learn_web_development/getting_started/web_standards/the_web_standards_model,2
 learn_web_development/getting_started/your_first_website,0
 learn_web_development/getting_started/your_first_website/adding_interactivity,0
-learn_web_development/getting_started/your_first_website/creating_the_content,0
+learn_web_development/getting_started/your_first_website/creating_the_content,1
 learn_web_development/getting_started/your_first_website/publishing_your_website,3
 learn_web_development/getting_started/your_first_website/styling_the_content,0
 learn_web_development/getting_started/your_first_website/what_will_your_website_look_like,0
@@ -12370,7 +12370,7 @@ web/javascript/guide/resource_management,3
 web/javascript/guide/typed_arrays,0
 web/javascript/guide/using_classes,1
 web/javascript/guide/using_promises,0
-web/javascript/guide/working_with_objects,2
+web/javascript/guide/working_with_objects,3
 web/javascript/reference,2
 web/javascript/reference/classes,2
 web/javascript/reference/classes/constructor,1
