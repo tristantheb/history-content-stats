@@ -1379,13 +1379,13 @@ mozilla/add-ons/webextensions/api/events/event/removelistener,null
 mozilla/add-ons/webextensions/api/events/event/removerules,null
 mozilla/add-ons/webextensions/api/events/rule,3
 mozilla/add-ons/webextensions/api/events/urlfilter,5
-mozilla/add-ons/webextensions/api/extension,5
+mozilla/add-ons/webextensions/api/extension,6
 mozilla/add-ons/webextensions/api/extension/getbackgroundpage,1
 mozilla/add-ons/webextensions/api/extension/getextensiontabs,2
 mozilla/add-ons/webextensions/api/extension/geturl,2
 mozilla/add-ons/webextensions/api/extension/getviews,3
 mozilla/add-ons/webextensions/api/extension/inincognitocontext,2
-mozilla/add-ons/webextensions/api/extension/isallowedfileschemeaccess,3
+mozilla/add-ons/webextensions/api/extension/isallowedfileschemeaccess,4
 mozilla/add-ons/webextensions/api/extension/isallowedincognitoaccess,1
 mozilla/add-ons/webextensions/api/extension/lasterror,2
 mozilla/add-ons/webextensions/api/extension/onrequest,3
@@ -1576,7 +1576,7 @@ mozilla/add-ons/webextensions/api/scripting/getregisteredcontentscripts,2
 mozilla/add-ons/webextensions/api/scripting/injectiontarget,5
 mozilla/add-ons/webextensions/api/scripting/insertcss,6
 mozilla/add-ons/webextensions/api/scripting/registercontentscripts,4
-mozilla/add-ons/webextensions/api/scripting/registeredcontentscript,5
+mozilla/add-ons/webextensions/api/scripting/registeredcontentscript,6
 mozilla/add-ons/webextensions/api/scripting/removecss,3
 mozilla/add-ons/webextensions/api/scripting/unregistercontentscripts,2
 mozilla/add-ons/webextensions/api/scripting/updatecontentscripts,3
@@ -1769,7 +1769,7 @@ mozilla/add-ons/webextensions/api/webrequest/onerroroccurred,6
 mozilla/add-ons/webextensions/api/webrequest/onheadersreceived,6
 mozilla/add-ons/webextensions/api/webrequest/onresponsestarted,6
 mozilla/add-ons/webextensions/api/webrequest/onsendheaders,6
-mozilla/add-ons/webextensions/api/webrequest/requestfilter,2
+mozilla/add-ons/webextensions/api/webrequest/requestfilter,3
 mozilla/add-ons/webextensions/api/webrequest/resourcetype,5
 mozilla/add-ons/webextensions/api/webrequest/securityinfo,3
 mozilla/add-ons/webextensions/api/webrequest/streamfilter,3
