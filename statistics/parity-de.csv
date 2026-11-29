@@ -985,7 +985,7 @@ learn_web_development/getting_started/web_standards/how_the_web_works,0
 learn_web_development/getting_started/web_standards/the_web_standards_model,0
 learn_web_development/getting_started/your_first_website,0
 learn_web_development/getting_started/your_first_website/adding_interactivity,0
-learn_web_development/getting_started/your_first_website/creating_the_content,0
+learn_web_development/getting_started/your_first_website/creating_the_content,1
 learn_web_development/getting_started/your_first_website/publishing_your_website,0
 learn_web_development/getting_started/your_first_website/styling_the_content,0
 learn_web_development/getting_started/your_first_website/what_will_your_website_look_like,0
@@ -1146,7 +1146,7 @@ mozilla/add-ons/webextensions/api/alarms,0
 mozilla/add-ons/webextensions/api/alarms/alarm,0
 mozilla/add-ons/webextensions/api/alarms/clear,0
 mozilla/add-ons/webextensions/api/alarms/clearall,0
-mozilla/add-ons/webextensions/api/alarms/create,1
+mozilla/add-ons/webextensions/api/alarms/create,0
 mozilla/add-ons/webextensions/api/alarms/get,0
 mozilla/add-ons/webextensions/api/alarms/getall,0
 mozilla/add-ons/webextensions/api/alarms/onalarm,0
@@ -1379,13 +1379,13 @@ mozilla/add-ons/webextensions/api/events/event/removelistener,0
 mozilla/add-ons/webextensions/api/events/event/removerules,0
 mozilla/add-ons/webextensions/api/events/rule,0
 mozilla/add-ons/webextensions/api/events/urlfilter,0
-mozilla/add-ons/webextensions/api/extension,1
+mozilla/add-ons/webextensions/api/extension,0
 mozilla/add-ons/webextensions/api/extension/getbackgroundpage,0
 mozilla/add-ons/webextensions/api/extension/getextensiontabs,0
 mozilla/add-ons/webextensions/api/extension/geturl,0
 mozilla/add-ons/webextensions/api/extension/getviews,0
 mozilla/add-ons/webextensions/api/extension/inincognitocontext,0
-mozilla/add-ons/webextensions/api/extension/isallowedfileschemeaccess,1
+mozilla/add-ons/webextensions/api/extension/isallowedfileschemeaccess,0
 mozilla/add-ons/webextensions/api/extension/isallowedincognitoaccess,0
 mozilla/add-ons/webextensions/api/extension/lasterror,0
 mozilla/add-ons/webextensions/api/extension/onrequest,0
@@ -1576,7 +1576,7 @@ mozilla/add-ons/webextensions/api/scripting/getregisteredcontentscripts,0
 mozilla/add-ons/webextensions/api/scripting/injectiontarget,0
 mozilla/add-ons/webextensions/api/scripting/insertcss,0
 mozilla/add-ons/webextensions/api/scripting/registercontentscripts,0
-mozilla/add-ons/webextensions/api/scripting/registeredcontentscript,1
+mozilla/add-ons/webextensions/api/scripting/registeredcontentscript,0
 mozilla/add-ons/webextensions/api/scripting/removecss,0
 mozilla/add-ons/webextensions/api/scripting/unregistercontentscripts,0
 mozilla/add-ons/webextensions/api/scripting/updatecontentscripts,0
@@ -1769,7 +1769,7 @@ mozilla/add-ons/webextensions/api/webrequest/onerroroccurred,0
 mozilla/add-ons/webextensions/api/webrequest/onheadersreceived,0
 mozilla/add-ons/webextensions/api/webrequest/onresponsestarted,0
 mozilla/add-ons/webextensions/api/webrequest/onsendheaders,0
-mozilla/add-ons/webextensions/api/webrequest/requestfilter,1
+mozilla/add-ons/webextensions/api/webrequest/requestfilter,0
 mozilla/add-ons/webextensions/api/webrequest/resourcetype,0
 mozilla/add-ons/webextensions/api/webrequest/securityinfo,0
 mozilla/add-ons/webextensions/api/webrequest/streamfilter,0
@@ -1846,11 +1846,11 @@ mozilla/add-ons/webextensions/manifest.json/manifest_version,0
 mozilla/add-ons/webextensions/manifest.json/message_serialization,0
 mozilla/add-ons/webextensions/manifest.json/name,0
 mozilla/add-ons/webextensions/manifest.json/omnibox,0
-mozilla/add-ons/webextensions/manifest.json/optional_host_permissions,1
-mozilla/add-ons/webextensions/manifest.json/optional_permissions,1
+mozilla/add-ons/webextensions/manifest.json/optional_host_permissions,0
+mozilla/add-ons/webextensions/manifest.json/optional_permissions,0
 mozilla/add-ons/webextensions/manifest.json/options_page,0
 mozilla/add-ons/webextensions/manifest.json/options_ui,0
-mozilla/add-ons/webextensions/manifest.json/page_action,1
+mozilla/add-ons/webextensions/manifest.json/page_action,0
 mozilla/add-ons/webextensions/manifest.json/permissions,0
 mozilla/add-ons/webextensions/manifest.json/protocol_handlers,0
 mozilla/add-ons/webextensions/manifest.json/sandbox,0
@@ -1864,7 +1864,7 @@ mozilla/add-ons/webextensions/manifest.json/version,0
 mozilla/add-ons/webextensions/manifest.json/version/format,0
 mozilla/add-ons/webextensions/manifest.json/version_name,0
 mozilla/add-ons/webextensions/manifest.json/web_accessible_resources,0
-mozilla/add-ons/webextensions/match_patterns,1
+mozilla/add-ons/webextensions/match_patterns,0
 mozilla/add-ons/webextensions/modify_a_web_page,0
 mozilla/add-ons/webextensions/native_manifests,0
 mozilla/add-ons/webextensions/native_messaging,0
@@ -11255,7 +11255,7 @@ web/css/reference/properties/text-align,0
 web/css/reference/properties/text-align-last,0
 web/css/reference/properties/text-anchor,0
 web/css/reference/properties/text-autospace,0
-web/css/reference/properties/text-autospace-size,0
+web/css/reference/properties/text-autospace-size,1
 web/css/reference/properties/text-box,0
 web/css/reference/properties/text-box-edge,0
 web/css/reference/properties/text-box-trim,0
@@ -12370,7 +12370,7 @@ web/javascript/guide/resource_management,0
 web/javascript/guide/typed_arrays,0
 web/javascript/guide/using_classes,0
 web/javascript/guide/using_promises,0
-web/javascript/guide/working_with_objects,0
+web/javascript/guide/working_with_objects,1
 web/javascript/reference,0
 web/javascript/reference/classes,0
 web/javascript/reference/classes/constructor,0
