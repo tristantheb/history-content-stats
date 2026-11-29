@@ -1379,13 +1379,13 @@ mozilla/add-ons/webextensions/api/events/event/removelistener,09109b6f9444d22215
 mozilla/add-ons/webextensions/api/events/event/removerules,09109b6f9444d22215ba330ec1e64e73980b2a6c,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/api/events/rule,09109b6f9444d22215ba330ec1e64e73980b2a6c,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/api/events/urlfilter,09109b6f9444d22215ba330ec1e64e73980b2a6c,Mozilla|Firefox Add-ons
-mozilla/add-ons/webextensions/api/extension,c4bcbe7056da00277112f21b94966e0443c39805,Mozilla|Firefox Add-ons
+mozilla/add-ons/webextensions/api/extension,e21e38d7e664b58b5ff6f050dc4f43e247d98d11,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/api/extension/getbackgroundpage,09109b6f9444d22215ba330ec1e64e73980b2a6c,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/api/extension/getextensiontabs,09109b6f9444d22215ba330ec1e64e73980b2a6c,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/api/extension/geturl,09109b6f9444d22215ba330ec1e64e73980b2a6c,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/api/extension/getviews,09109b6f9444d22215ba330ec1e64e73980b2a6c,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/api/extension/inincognitocontext,09109b6f9444d22215ba330ec1e64e73980b2a6c,Mozilla|Firefox Add-ons
-mozilla/add-ons/webextensions/api/extension/isallowedfileschemeaccess,c4bcbe7056da00277112f21b94966e0443c39805,Mozilla|Firefox Add-ons
+mozilla/add-ons/webextensions/api/extension/isallowedfileschemeaccess,e21e38d7e664b58b5ff6f050dc4f43e247d98d11,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/api/extension/isallowedincognitoaccess,09109b6f9444d22215ba330ec1e64e73980b2a6c,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/api/extension/lasterror,09109b6f9444d22215ba330ec1e64e73980b2a6c,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/api/extension/onrequest,09109b6f9444d22215ba330ec1e64e73980b2a6c,Mozilla|Firefox Add-ons
@@ -1576,7 +1576,7 @@ mozilla/add-ons/webextensions/api/scripting/getregisteredcontentscripts,674fbb49
 mozilla/add-ons/webextensions/api/scripting/injectiontarget,9791add3508e087982097f25fbd367c21bcb8305,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/api/scripting/insertcss,674fbb492c76a45adf433810f0f5737a0405bd9c,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/api/scripting/registercontentscripts,674fbb492c76a45adf433810f0f5737a0405bd9c,Mozilla|Firefox Add-ons
-mozilla/add-ons/webextensions/api/scripting/registeredcontentscript,05aab3e51dc609cbd66be67516e45d20feeefd0c,Mozilla|Firefox Add-ons
+mozilla/add-ons/webextensions/api/scripting/registeredcontentscript,e21e38d7e664b58b5ff6f050dc4f43e247d98d11,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/api/scripting/removecss,674fbb492c76a45adf433810f0f5737a0405bd9c,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/api/scripting/unregistercontentscripts,674fbb492c76a45adf433810f0f5737a0405bd9c,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/api/scripting/updatecontentscripts,674fbb492c76a45adf433810f0f5737a0405bd9c,Mozilla|Firefox Add-ons
@@ -1769,7 +1769,7 @@ mozilla/add-ons/webextensions/api/webrequest/onerroroccurred,afcdfa050626bb7eb05
 mozilla/add-ons/webextensions/api/webrequest/onheadersreceived,afcdfa050626bb7eb05ee693df8997020db9ff2e,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/api/webrequest/onresponsestarted,afcdfa050626bb7eb05ee693df8997020db9ff2e,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/api/webrequest/onsendheaders,afcdfa050626bb7eb05ee693df8997020db9ff2e,Mozilla|Firefox Add-ons
-mozilla/add-ons/webextensions/api/webrequest/requestfilter,09109b6f9444d22215ba330ec1e64e73980b2a6c,Mozilla|Firefox Add-ons
+mozilla/add-ons/webextensions/api/webrequest/requestfilter,e21e38d7e664b58b5ff6f050dc4f43e247d98d11,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/api/webrequest/resourcetype,f99d00a1c3697e26a679925954e26564e7e79b98,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/api/webrequest/securityinfo,09109b6f9444d22215ba330ec1e64e73980b2a6c,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/api/webrequest/streamfilter,09109b6f9444d22215ba330ec1e64e73980b2a6c,Mozilla|Firefox Add-ons
@@ -1846,11 +1846,11 @@ mozilla/add-ons/webextensions/manifest.json/manifest_version,09109b6f9444d22215b
 mozilla/add-ons/webextensions/manifest.json/message_serialization,a7a29a52744438c207ab630908ce027b5d3c5de0,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/manifest.json/name,276ba1b693cea46ed322a954ee9c58a2e880ece5,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/manifest.json/omnibox,09109b6f9444d22215ba330ec1e64e73980b2a6c,Mozilla|Firefox Add-ons
-mozilla/add-ons/webextensions/manifest.json/optional_host_permissions,a46ee9267e4c49ce85c780b76c0f08fc389a2553,Mozilla|Firefox Add-ons
-mozilla/add-ons/webextensions/manifest.json/optional_permissions,674fbb492c76a45adf433810f0f5737a0405bd9c,Mozilla|Firefox Add-ons
+mozilla/add-ons/webextensions/manifest.json/optional_host_permissions,e21e38d7e664b58b5ff6f050dc4f43e247d98d11,Mozilla|Firefox Add-ons
+mozilla/add-ons/webextensions/manifest.json/optional_permissions,e21e38d7e664b58b5ff6f050dc4f43e247d98d11,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/manifest.json/options_page,9928bcdc0db13da73e8ef065ab40a8e1ac8e6b0c,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/manifest.json/options_ui,38199423810927262c9cb4dec7ea7de4cb0c5e0f,Mozilla|Firefox Add-ons
-mozilla/add-ons/webextensions/manifest.json/page_action,f99d00a1c3697e26a679925954e26564e7e79b98,Mozilla|Firefox Add-ons
+mozilla/add-ons/webextensions/manifest.json/page_action,e21e38d7e664b58b5ff6f050dc4f43e247d98d11,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/manifest.json/permissions,674fbb492c76a45adf433810f0f5737a0405bd9c,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/manifest.json/protocol_handlers,09109b6f9444d22215ba330ec1e64e73980b2a6c,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/manifest.json/sandbox,ef11240e109e4b39ff9e8cac248d1c7d7c842112,Mozilla|Firefox Add-ons
@@ -1864,7 +1864,7 @@ mozilla/add-ons/webextensions/manifest.json/version,9a1a8665d37c3b75f9d9a545c4c2
 mozilla/add-ons/webextensions/manifest.json/version/format,09109b6f9444d22215ba330ec1e64e73980b2a6c,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/manifest.json/version_name,9a1a8665d37c3b75f9d9a545c4c2407296615a41,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/manifest.json/web_accessible_resources,dde3b68583059fd7b6a43f844d7960f0eea8e562,Mozilla|Firefox Add-ons
-mozilla/add-ons/webextensions/match_patterns,8f7fa9e7aef0399c7a7f8e5a20476a0c2f287640,Mozilla|Firefox Add-ons
+mozilla/add-ons/webextensions/match_patterns,e21e38d7e664b58b5ff6f050dc4f43e247d98d11,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/modify_a_web_page,3116241f515352d336d2edb460cebfe99d43aea7,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/native_manifests,09109b6f9444d22215ba330ec1e64e73980b2a6c,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/native_messaging,710372d69095aaeadfba6c892f3e39ed63df4c54,Mozilla|Firefox Add-ons
