@@ -1142,7 +1142,7 @@ mozilla/add-ons/webextensions/api/action/settitle,09109b6f9444d22215ba330ec1e64e
 mozilla/add-ons/webextensions/api/alarms/alarm,09109b6f9444d22215ba330ec1e64e73980b2a6c
 mozilla/add-ons/webextensions/api/alarms/clear,09109b6f9444d22215ba330ec1e64e73980b2a6c
 mozilla/add-ons/webextensions/api/alarms/clearall,04a38e9eb73401ea6169282080151f7475873466
-mozilla/add-ons/webextensions/api/alarms/create,f57bb8c446bc7acfd2f6e5a4e5fc34b0667acebb
+mozilla/add-ons/webextensions/api/alarms/create,f34cfc779566e16e12cae87369c44e1360e14b25
 mozilla/add-ons/webextensions/api/alarms/get,09109b6f9444d22215ba330ec1e64e73980b2a6c
 mozilla/add-ons/webextensions/api/alarms/getall,09109b6f9444d22215ba330ec1e64e73980b2a6c
 mozilla/add-ons/webextensions/api/alarms,09109b6f9444d22215ba330ec1e64e73980b2a6c
