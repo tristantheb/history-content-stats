@@ -1146,7 +1146,7 @@ mozilla/add-ons/webextensions/api/alarms,0
 mozilla/add-ons/webextensions/api/alarms/alarm,0
 mozilla/add-ons/webextensions/api/alarms/clear,0
 mozilla/add-ons/webextensions/api/alarms/clearall,0
-mozilla/add-ons/webextensions/api/alarms/create,0
+mozilla/add-ons/webextensions/api/alarms/create,1
 mozilla/add-ons/webextensions/api/alarms/get,0
 mozilla/add-ons/webextensions/api/alarms/getall,0
 mozilla/add-ons/webextensions/api/alarms/onalarm,0
