@@ -985,7 +985,7 @@ learn_web_development/getting_started/web_standards/how_the_web_works,0
 learn_web_development/getting_started/web_standards/the_web_standards_model,0
 learn_web_development/getting_started/your_first_website,0
 learn_web_development/getting_started/your_first_website/adding_interactivity,0
-learn_web_development/getting_started/your_first_website/creating_the_content,1
+learn_web_development/getting_started/your_first_website/creating_the_content,0
 learn_web_development/getting_started/your_first_website/publishing_your_website,0
 learn_web_development/getting_started/your_first_website/styling_the_content,0
 learn_web_development/getting_started/your_first_website/what_will_your_website_look_like,0
@@ -11255,7 +11255,7 @@ web/css/reference/properties/text-align,0
 web/css/reference/properties/text-align-last,0
 web/css/reference/properties/text-anchor,0
 web/css/reference/properties/text-autospace,0
-web/css/reference/properties/text-autospace-size,1
+web/css/reference/properties/text-autospace-size,0
 web/css/reference/properties/text-box,0
 web/css/reference/properties/text-box-edge,0
 web/css/reference/properties/text-box-trim,0
@@ -11881,7 +11881,7 @@ web/html/reference/elements/samp,0
 web/html/reference/elements/script,0
 web/html/reference/elements/script/type,0
 web/html/reference/elements/script/type/importmap,0
-web/html/reference/elements/script/type/speculationrules,0
+web/html/reference/elements/script/type/speculationrules,1
 web/html/reference/elements/search,0
 web/html/reference/elements/section,0
 web/html/reference/elements/select,0
@@ -12370,7 +12370,7 @@ web/javascript/guide/resource_management,0
 web/javascript/guide/typed_arrays,0
 web/javascript/guide/using_classes,0
 web/javascript/guide/using_promises,0
-web/javascript/guide/working_with_objects,1
+web/javascript/guide/working_with_objects,0
 web/javascript/reference,0
 web/javascript/reference/classes,0
 web/javascript/reference/classes/constructor,0
