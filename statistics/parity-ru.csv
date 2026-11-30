@@ -967,7 +967,7 @@ learn_web_development/extensions/testing/html_and_css,null
 learn_web_development/extensions/testing/introduction,null
 learn_web_development/extensions/testing/testing_strategies,null
 learn_web_development/extensions/testing/your_own_automation_environment,null
-learn_web_development/getting_started,0
+learn_web_development/getting_started,1
 learn_web_development/getting_started/environment_setup,null
 learn_web_development/getting_started/environment_setup/browsing_the_web,null
 learn_web_development/getting_started/environment_setup/code_editors,null
@@ -11639,6 +11639,7 @@ web/css/reference/values/position_value,null
 web/css/reference/values/pow,null
 web/css/reference/values/progress,null
 web/css/reference/values/random,null
+web/css/reference/values/random-item,null
 web/css/reference/values/random-key,null
 web/css/reference/values/ratio,null
 web/css/reference/values/ray,null

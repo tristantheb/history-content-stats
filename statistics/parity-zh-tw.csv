@@ -695,7 +695,7 @@ glossary/xpath,null
 glossary/xquery,null
 glossary/xslt,null
 glossary/zstandard_compression,null
-learn_web_development,5
+learn_web_development,6
 learn_web_development/about,null
 learn_web_development/changelog,null
 learn_web_development/core,null
@@ -1040,7 +1040,7 @@ mdn/guides,null
 mdn/kitchensink,null
 mdn/tutorials,null
 mdn/writing_guidelines,2
-mdn/writing_guidelines/attrib_copyright_license,2
+mdn/writing_guidelines/attrib_copyright_license,3
 mdn/writing_guidelines/changelog,null
 mdn/writing_guidelines/code_style_guide,null
 mdn/writing_guidelines/code_style_guide/css,null
@@ -11639,6 +11639,7 @@ web/css/reference/values/position_value,null
 web/css/reference/values/pow,null
 web/css/reference/values/progress,null
 web/css/reference/values/random,null
+web/css/reference/values/random-item,null
 web/css/reference/values/random-key,null
 web/css/reference/values/ratio,null
 web/css/reference/values/ray,null

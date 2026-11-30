@@ -724,7 +724,7 @@ learn_web_development/core/css_layout/mobile-first_challenge,null
 learn_web_development/core/css_layout/multiple-column_layout,null
 learn_web_development/core/css_layout/positioning,null
 learn_web_development/core/css_layout/practical_positioning_examples,null
-learn_web_development/core/css_layout/responsive_design,20
+learn_web_development/core/css_layout/responsive_design,21
 learn_web_development/core/css_layout/supporting_older_browsers,null
 learn_web_development/core/css_layout/test_your_skills,null
 learn_web_development/core/css_layout/test_your_skills/flexbox,null
@@ -785,10 +785,10 @@ learn_web_development/core/structuring_content/creating_links,17
 learn_web_development/core/structuring_content/debugging_html,null
 learn_web_development/core/structuring_content/emphasis_and_importance,null
 learn_web_development/core/structuring_content/forms_challenge,null
-learn_web_development/core/structuring_content/general_embedding_technologies,15
+learn_web_development/core/structuring_content/general_embedding_technologies,16
 learn_web_development/core/structuring_content/headings_and_paragraphs,null
 learn_web_development/core/structuring_content/html_forms,null
-learn_web_development/core/structuring_content/html_images,18
+learn_web_development/core/structuring_content/html_images,19
 learn_web_development/core/structuring_content/html_table_basics,18
 learn_web_development/core/structuring_content/html_video_and_audio,null
 learn_web_development/core/structuring_content/including_vector_graphics_in_html,12
@@ -811,7 +811,7 @@ learn_web_development/core/styling_basics,null
 learn_web_development/core/styling_basics/advanced_styling_effects,null
 learn_web_development/core/styling_basics/attribute_selectors,5
 learn_web_development/core/styling_basics/backgrounds_and_borders,null
-learn_web_development/core/styling_basics/basic_selectors,12
+learn_web_development/core/styling_basics/basic_selectors,13
 learn_web_development/core/styling_basics/box_model,null
 learn_web_development/core/styling_basics/cascade_layers,18
 learn_web_development/core/styling_basics/combinators,11
@@ -967,7 +967,7 @@ learn_web_development/extensions/testing/html_and_css,null
 learn_web_development/extensions/testing/introduction,null
 learn_web_development/extensions/testing/testing_strategies,null
 learn_web_development/extensions/testing/your_own_automation_environment,null
-learn_web_development/getting_started,2
+learn_web_development/getting_started,3
 learn_web_development/getting_started/environment_setup,5
 learn_web_development/getting_started/environment_setup/browsing_the_web,null
 learn_web_development/getting_started/environment_setup/code_editors,null
@@ -1027,7 +1027,7 @@ mdn/community/communication_channels,3
 mdn/community/community_participation_guidelines,null
 mdn/community/discussions,null
 mdn/community/discussions/managing_and_resolving_discussions,null
-mdn/community/getting_started,10
+mdn/community/getting_started,11
 mdn/community/issues,null
 mdn/community/issues/content_suggestions_feature_proposals,null
 mdn/community/learn_forum,null
@@ -1040,7 +1040,7 @@ mdn/guides,null
 mdn/kitchensink,null
 mdn/tutorials,null
 mdn/writing_guidelines,7
-mdn/writing_guidelines/attrib_copyright_license,6
+mdn/writing_guidelines/attrib_copyright_license,7
 mdn/writing_guidelines/changelog,null
 mdn/writing_guidelines/code_style_guide,null
 mdn/writing_guidelines/code_style_guide/css,null
@@ -11639,6 +11639,7 @@ web/css/reference/values/position_value,null
 web/css/reference/values/pow,null
 web/css/reference/values/progress,null
 web/css/reference/values/random,null
+web/css/reference/values/random-item,null
 web/css/reference/values/random-key,null
 web/css/reference/values/ratio,null
 web/css/reference/values/ray,null
