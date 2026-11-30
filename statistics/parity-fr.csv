@@ -828,7 +828,7 @@ learn_web_development/core/styling_basics/pseudo_classes_and_elements,0
 learn_web_development/core/styling_basics/size_decorate_content_panel,0
 learn_web_development/core/styling_basics/sizing,0
 learn_web_development/core/styling_basics/styling_a_bio_page,0
-learn_web_development/core/styling_basics/tables,0
+learn_web_development/core/styling_basics/tables,1
 learn_web_development/core/styling_basics/test_your_skills,0
 learn_web_development/core/styling_basics/test_your_skills/backgrounds_and_borders,0
 learn_web_development/core/styling_basics/test_your_skills/box_model,0
@@ -1085,7 +1085,7 @@ mdn/writing_guidelines/page_structures/page_types/api_reference_page_template,0
 mdn/writing_guidelines/page_structures/page_types/aria_page_template,0
 mdn/writing_guidelines/page_structures/page_types/css_function_page_template,1
 mdn/writing_guidelines/page_structures/page_types/css_module_page_template,0
-mdn/writing_guidelines/page_structures/page_types/css_property_page_template,0
+mdn/writing_guidelines/page_structures/page_types/css_property_page_template,1
 mdn/writing_guidelines/page_structures/page_types/css_selector_page_template,0
 mdn/writing_guidelines/page_structures/page_types/glossary_page_template,0
 mdn/writing_guidelines/page_structures/page_types/html_attribute_page_template,0
@@ -11870,7 +11870,7 @@ web/html/reference/elements/picture,1
 web/html/reference/elements/plaintext,0
 web/html/reference/elements/pre,1
 web/html/reference/elements/progress,1
-web/html/reference/elements/q,1
+web/html/reference/elements/q,2
 web/html/reference/elements/rb,0
 web/html/reference/elements/rp,0
 web/html/reference/elements/rt,1
