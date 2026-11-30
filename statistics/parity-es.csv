@@ -828,7 +828,7 @@ learn_web_development/core/styling_basics/pseudo_classes_and_elements,null
 learn_web_development/core/styling_basics/size_decorate_content_panel,null
 learn_web_development/core/styling_basics/sizing,null
 learn_web_development/core/styling_basics/styling_a_bio_page,null
-learn_web_development/core/styling_basics/tables,0
+learn_web_development/core/styling_basics/tables,1
 learn_web_development/core/styling_basics/test_your_skills,null
 learn_web_development/core/styling_basics/test_your_skills/backgrounds_and_borders,null
 learn_web_development/core/styling_basics/test_your_skills/box_model,null
@@ -1085,7 +1085,7 @@ mdn/writing_guidelines/page_structures/page_types/api_reference_page_template,0
 mdn/writing_guidelines/page_structures/page_types/aria_page_template,1
 mdn/writing_guidelines/page_structures/page_types/css_function_page_template,1
 mdn/writing_guidelines/page_structures/page_types/css_module_page_template,0
-mdn/writing_guidelines/page_structures/page_types/css_property_page_template,1
+mdn/writing_guidelines/page_structures/page_types/css_property_page_template,2
 mdn/writing_guidelines/page_structures/page_types/css_selector_page_template,0
 mdn/writing_guidelines/page_structures/page_types/glossary_page_template,0
 mdn/writing_guidelines/page_structures/page_types/html_attribute_page_template,0
