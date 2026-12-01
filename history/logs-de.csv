@@ -1969,7 +1969,7 @@ mozilla/firefox/releases/159,4bf4746470a4d0bd53e4ae7d320849d0c912bb10
 mozilla/firefox/releases/16,e3a2272d272f21ea38e5fff9bd6ccec2d0dfb1a8
 mozilla/firefox/releases/160,5b678632840c829c7f0ac157372e46cfcb60bc91
 mozilla/firefox/releases/161,5b678632840c829c7f0ac157372e46cfcb60bc91
-mozilla/firefox/releases/162,400b4d3d81d0ab35f3cc035234b754ead18faad9
+mozilla/firefox/releases/162,82b6d4cfbe5ccb7f0daf16017eb9ca60706da15d
 mozilla/firefox/releases/163,5b678632840c829c7f0ac157372e46cfcb60bc91
 mozilla/firefox/releases/17,83f4e64da466670c3700110da364546253eae127
 mozilla/firefox/releases/18,83f4e64da466670c3700110da364546253eae127
@@ -10597,7 +10597,7 @@ web/css/guides/syntax/error_handling,a397ab763a6686a4056af755e4da32ac735b9fa5
 web/css/guides/syntax,ddf85bfec1b6e43cdacb404de0c38a801c561640
 web/css/guides/syntax/introduction,85fccefc8066bd49af4ddafc12c77f35265c7e2d
 web/css/guides/table,85fccefc8066bd49af4ddafc12c77f35265c7e2d
-web/css/guides/text,a32e2ce750837a97815278ef91aa07d3d3f73719
+web/css/guides/text,285647d260f10a9b5dc307fe97f93c9f9ae58eb6
 web/css/guides/text/whitespace,32bdfdb82cf91ce9942b694286dec62be2cc20aa
 web/css/guides/text/wrapping_breaking_text,eeebbb874aeb67641b37122adf7aac42c5b8f45a
 web/css/guides/text_decoration,c5c748631460fdad4eaba40349ece8408fe24195
