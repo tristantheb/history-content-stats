@@ -2696,7 +2696,7 @@ web/api/element/scrollheight,no_hash_commit
 web/api/element/scrollintoview,e4ac7f209c4066e17b645535d9b6f726aae01b63
 web/api/element/scrollintoviewifneeded,bbf7f25f9cf95fb154e2740a9fdc9c02818981bf
 web/api/element/scrollleft,no_hash_commit
-web/api/element/scrollleftmax,no_hash_commit
+web/api/element/scrollleftmax,bbf7f25f9cf95fb154e2740a9fdc9c02818981bf
 web/api/element/scrollto,no_hash_commit
 web/api/element/scrolltop,d80aa2a5a8ef9c2134c39bc48e0e8b0807afc39b
 web/api/element/scrolltopmax,bbf7f25f9cf95fb154e2740a9fdc9c02818981bf
@@ -3323,8 +3323,10 @@ web/api/htmlprogresselement/position,2b1417faf65c87bb164a0e75043c1fb53f43a848
 web/api/htmlprogresselement/value,63c87435a30517357c17c6bf49785cf0c14991b0
 web/api/htmlquoteelement,7e6e5f5d4c1c984af3d4ebf9399042d19eccea1e
 web/api/htmlscriptelement/async,3d57022613fbc562cc948938972aeffcaece819b
+web/api/htmlscriptelement/crossorigin,e9b6cd1b7fa8612257b72b2a85a96dd7d45c0200
 web/api/htmlscriptelement/defer,3d57022613fbc562cc948938972aeffcaece819b
 web/api/htmlscriptelement,no_hash_commit
+web/api/htmlscriptelement/integrity,ca26363fcc6fc861103d40ac0205e5c5b79eb2fa
 web/api/htmlscriptelement/text,41a472e5bad6c6d2698d6e85c1172909cb102fa1
 web/api/htmlselectelement/add,no_hash_commit
 web/api/htmlselectelement/checkvalidity,02fd6de308678aaea8e971e4fe38c52aa55c7b26
@@ -6402,7 +6404,7 @@ web/javascript/guide/regular_expressions,no_hash_commit
 web/javascript/guide/regular_expressions/quantifiers,95a838d5d8e0e40aaa15897d23de476efade14b1
 web/javascript/guide/representing_dates_times,a4e9bce1e8bac1b845b32536e0e44f335233eab6
 web/javascript/guide/typed_arrays,no_hash_commit
-web/javascript/guide/using_classes,8c56e742169bd80f27cbc57591f6b3a00e23c873
+web/javascript/guide/using_classes,44b7cee840c2c4b4f9fa164d45bb4f397e5af5da
 web/javascript/guide/using_promises,no_hash_commit
 web/javascript/guide/working_with_objects,no_hash_commit
 web/javascript,26e2f9883e0e73def04c0e86fec6da3ec42e66b3
