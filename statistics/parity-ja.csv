@@ -950,7 +950,7 @@ learn_web_development/extensions/server-side/express_nodejs/forms/create_genre_f
 learn_web_development/extensions/server-side/express_nodejs/forms/delete_author_form,null
 learn_web_development/extensions/server-side/express_nodejs/forms/update_book_form,null
 learn_web_development/extensions/server-side/express_nodejs/introduction,6
-learn_web_development/extensions/server-side/express_nodejs/mongoose,10
+learn_web_development/extensions/server-side/express_nodejs/mongoose,0
 learn_web_development/extensions/server-side/express_nodejs/routes,null
 learn_web_development/extensions/server-side/express_nodejs/skeleton_website,2
 learn_web_development/extensions/server-side/express_nodejs/tutorial_local_library_website,2
@@ -9882,7 +9882,7 @@ web/api/window/moveto,1
 web/api/window/mozinnerscreenx,0
 web/api/window/mozinnerscreeny,0
 web/api/window/name,1
-web/api/window/navigation,1
+web/api/window/navigation,0
 web/api/window/navigator,1
 web/api/window/offline_event,6
 web/api/window/online_event,7
@@ -10599,7 +10599,7 @@ web/css/guides/syntax/comments,0
 web/css/guides/syntax/error_handling,0
 web/css/guides/syntax/introduction,0
 web/css/guides/table,0
-web/css/guides/text,2
+web/css/guides/text,3
 web/css/guides/text/whitespace,0
 web/css/guides/text/wrapping_breaking_text,1
 web/css/guides/text_decoration,0
