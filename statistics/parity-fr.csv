@@ -14226,7 +14226,7 @@ web/uri/reference,0
 web/uri/reference/authority,0
 web/uri/reference/fragment,0
 web/uri/reference/fragment/media_fragments,0
-web/uri/reference/fragment/text_fragments,0
+web/uri/reference/fragment/text_fragments,1
 web/uri/reference/path,0
 web/uri/reference/query,0
 web/uri/reference/schemes,0

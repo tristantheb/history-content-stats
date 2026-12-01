@@ -4009,7 +4009,7 @@ web/api/element/scrollheight,null
 web/api/element/scrollintoview,3
 web/api/element/scrollintoviewifneeded,1
 web/api/element/scrollleft,null
-web/api/element/scrollleftmax,null
+web/api/element/scrollleftmax,0
 web/api/element/scrollsnapchange_event,null
 web/api/element/scrollsnapchanging_event,null
 web/api/element/scrollto,null
@@ -5326,11 +5326,11 @@ web/api/htmlscriptelement,null
 web/api/htmlscriptelement/async,0
 web/api/htmlscriptelement/attributionsrc,null
 web/api/htmlscriptelement/blocking,null
-web/api/htmlscriptelement/crossorigin,null
+web/api/htmlscriptelement/crossorigin,0
 web/api/htmlscriptelement/defer,0
 web/api/htmlscriptelement/fetchpriority,null
 web/api/htmlscriptelement/innertext,null
-web/api/htmlscriptelement/integrity,null
+web/api/htmlscriptelement/integrity,0
 web/api/htmlscriptelement/nomodule,null
 web/api/htmlscriptelement/referrerpolicy,null
 web/api/htmlscriptelement/src,null
@@ -12369,7 +12369,7 @@ web/javascript/guide/representing_dates_times,2
 web/javascript/guide/representing_dates_times/cookbook,null
 web/javascript/guide/resource_management,null
 web/javascript/guide/typed_arrays,null
-web/javascript/guide/using_classes,4
+web/javascript/guide/using_classes,0
 web/javascript/guide/using_promises,null
 web/javascript/guide/working_with_objects,null
 web/javascript/reference,16
