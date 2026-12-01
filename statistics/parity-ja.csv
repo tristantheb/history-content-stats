@@ -846,7 +846,7 @@ learn_web_development/core/text_styling/styling_links,1
 learn_web_development/core/text_styling/styling_lists,1
 learn_web_development/core/text_styling/typesetting_a_homepage,9
 learn_web_development/core/text_styling/web_fonts,0
-learn_web_development/core/version_control,12
+learn_web_development/core/version_control,0
 learn_web_development/educators,4
 learn_web_development/extensions,0
 learn_web_development/extensions/advanced_javascript_objects,1
@@ -1119,7 +1119,7 @@ mozilla/add-ons/contact_us,0
 mozilla/add-ons/webextensions,1
 mozilla/add-ons/webextensions/activetab_permission,null
 mozilla/add-ons/webextensions/add_a_button_to_the_toolbar,null
-mozilla/add-ons/webextensions/anatomy_of_a_webextension,9
+mozilla/add-ons/webextensions/anatomy_of_a_webextension,0
 mozilla/add-ons/webextensions/api,2
 mozilla/add-ons/webextensions/api/action,null
 mozilla/add-ons/webextensions/api/action/colorarray,null
@@ -1884,16 +1884,16 @@ mozilla/add-ons/webextensions/user_interface/page_actions,null
 mozilla/add-ons/webextensions/user_interface/popups,null
 mozilla/add-ons/webextensions/user_interface/sidebars,null
 mozilla/add-ons/webextensions/user_interface/toolbar_button,null
-mozilla/add-ons/webextensions/what_are_webextensions,1
-mozilla/add-ons/webextensions/what_next,null
+mozilla/add-ons/webextensions/what_are_webextensions,0
+mozilla/add-ons/webextensions/what_next,0
 mozilla/add-ons/webextensions/work_with_contextual_identities,null
 mozilla/add-ons/webextensions/work_with_documentid,null
 mozilla/add-ons/webextensions/work_with_the_bookmarks_api,null
 mozilla/add-ons/webextensions/work_with_the_cookies_api,null
 mozilla/add-ons/webextensions/working_with_files,null
 mozilla/add-ons/webextensions/working_with_the_tabs_api,null
-mozilla/add-ons/webextensions/your_first_webextension,2
-mozilla/add-ons/webextensions/your_second_webextension,12
+mozilla/add-ons/webextensions/your_first_webextension,0
+mozilla/add-ons/webextensions/your_second_webextension,0
 mozilla/firefox,0
 mozilla/firefox/experimental_features,0
 mozilla/firefox/releases,0
@@ -7059,7 +7059,7 @@ web/api/publickeycredential/signalallacceptedcredentials_static,1
 web/api/publickeycredential/signalcurrentuserdetails_static,1
 web/api/publickeycredential/signalunknowncredential_static,1
 web/api/publickeycredential/tojson,2
-web/api/publickeycredentialcreationoptions,0
+web/api/publickeycredentialcreationoptions,1
 web/api/publickeycredentialrequestoptions,null
 web/api/push_api,6
 web/api/push_api/best_practices,0
@@ -14226,7 +14226,7 @@ web/uri/reference,0
 web/uri/reference/authority,0
 web/uri/reference/fragment,0
 web/uri/reference/fragment/media_fragments,0
-web/uri/reference/fragment/text_fragments,0
+web/uri/reference/fragment/text_fragments,1
 web/uri/reference/path,1
 web/uri/reference/query,0
 web/uri/reference/schemes,0
