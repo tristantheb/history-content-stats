@@ -14481,8 +14481,8 @@ webassembly/guides/c_to_wasm,4
 webassembly/guides/concepts,3
 webassembly/guides/existing_c_to_wasm,3
 webassembly/guides/exported_functions,1
-webassembly/guides/imported_string_constants,null
-webassembly/guides/javascript_builtins,null
+webassembly/guides/imported_string_constants,0
+webassembly/guides/javascript_builtins,0
 webassembly/guides/loading_and_running,0
 webassembly/guides/rust_to_wasm,7
 webassembly/guides/text_format_to_wasm,0
