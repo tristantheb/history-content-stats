@@ -5793,8 +5793,8 @@ web/api/keyframeeffect/setkeyframes,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web
 web/api/keyframeeffect/target,8c04dd43cc39e6726e3b15416d8498f8514cd071,Web APIs
 web/api/khr_parallel_shader_compile,dd898d5f2411a1743936097781268b5d649acdf9,Web APIs
 web/api/languagedetector,f91ff68767990aea89c9cb21fd8fc6b365cef3cb,Web APIs
-web/api/languagedetector/availability_static,8cae6b8c772e3f9ce2fbd73cad17fcb0adda966f,Web APIs
-web/api/languagedetector/create_static,77ea71add6054857698eb7ac1bfec8c7afe9ad4f,Web APIs
+web/api/languagedetector/availability_static,c189a5cf28a333cc9305a863b513e9ea3f9f4e23,Web APIs
+web/api/languagedetector/create_static,c189a5cf28a333cc9305a863b513e9ea3f9f4e23,Web APIs
 web/api/languagedetector/destroy,f91ff68767990aea89c9cb21fd8fc6b365cef3cb,Web APIs
 web/api/languagedetector/detect,f91ff68767990aea89c9cb21fd8fc6b365cef3cb,Web APIs
 web/api/languagedetector/expectedinputlanguages,e7bc0ed5466f5834641d75d416fa81886cf6b37e,Web APIs
@@ -8958,8 +8958,8 @@ web/api/transitionevent/propertyname,85fccefc8066bd49af4ddafc12c77f35265c7e2d,We
 web/api/transitionevent/pseudoelement,85fccefc8066bd49af4ddafc12c77f35265c7e2d,Web APIs
 web/api/transitionevent/transitionevent,abe2e9c88f9962da6a58f7ee4ad16e35a351b03e,Web APIs
 web/api/translator,f91ff68767990aea89c9cb21fd8fc6b365cef3cb,Web APIs
-web/api/translator/availability_static,8cae6b8c772e3f9ce2fbd73cad17fcb0adda966f,Web APIs
-web/api/translator/create_static,77ea71add6054857698eb7ac1bfec8c7afe9ad4f,Web APIs
+web/api/translator/availability_static,c189a5cf28a333cc9305a863b513e9ea3f9f4e23,Web APIs
+web/api/translator/create_static,c189a5cf28a333cc9305a863b513e9ea3f9f4e23,Web APIs
 web/api/translator/destroy,f91ff68767990aea89c9cb21fd8fc6b365cef3cb,Web APIs
 web/api/translator/inputquota,613cb65038a6b572f78ce5f83c711ec2611599fb,Web APIs
 web/api/translator/measureinputusage,613cb65038a6b572f78ce5f83c711ec2611599fb,Web APIs
@@ -8968,7 +8968,7 @@ web/api/translator/targetlanguage,e7bc0ed5466f5834641d75d416fa81886cf6b37e,Web A
 web/api/translator/translate,f91ff68767990aea89c9cb21fd8fc6b365cef3cb,Web APIs
 web/api/translator/translatestreaming,f91ff68767990aea89c9cb21fd8fc6b365cef3cb,Web APIs
 web/api/translator_and_language_detector_apis,7a2016c1eec26048dce86e8af0b2127395db7f46,Web APIs
-web/api/translator_and_language_detector_apis/using,d19dec85109590176f946fcceef48c787d578b1e,Web APIs
+web/api/translator_and_language_detector_apis/using,c189a5cf28a333cc9305a863b513e9ea3f9f4e23,Web APIs
 web/api/treewalker,30ae43a0c98ab92f750fd571d7a3a8ee8b15b4c0,Web APIs
 web/api/treewalker/currentnode,732ac4c3e442b1b5ddc5f08ec83d69dead2a04e8,Web APIs
 web/api/treewalker/filter,169a9199209be8c6db80e1cd56238456f2641203,Web APIs
@@ -10572,7 +10572,7 @@ web/css/guides/round_display,85fccefc8066bd49af4ddafc12c77f35265c7e2d,CSS|Guides
 web/css/guides/ruby_layout,85fccefc8066bd49af4ddafc12c77f35265c7e2d,CSS|Guides
 web/css/guides/scoping,33094d735e90b4dcae5733331b79c51fee997410,CSS|Guides
 web/css/guides/scroll-driven_animations,4aba58b4ad2745a73054f60b6d649d8e29b7b44d,CSS|Guides
-web/css/guides/scroll-driven_animations/timeline_insets,b7e9f482c51817d3a885e26092f8219fd0d9d278,CSS|Guides
+web/css/guides/scroll-driven_animations/timeline_insets,72aed6ccb177c3121f9895079173a7be7d8977f0,CSS|Guides
 web/css/guides/scroll-driven_animations/timeline_range_names,e5cd1cab36e2fdcf5dfe28e10b0a7cb235354e62,CSS|Guides
 web/css/guides/scroll-driven_animations/timelines,d78544a841b0e266a6efc169c044573f5e0b4e7d,CSS|Guides
 web/css/guides/scroll_anchoring,85fccefc8066bd49af4ddafc12c77f35265c7e2d,CSS|Guides
@@ -11494,7 +11494,7 @@ web/css/reference/selectors/column_combinator,85fccefc8066bd49af4ddafc12c77f3526
 web/css/reference/selectors/combinators,93b85a5bc2b4589d93185263fd2c14381c36f821,CSS|Selectors
 web/css/reference/selectors/descendant_combinator,7484d45816002fbf082a59c5d95c38a1eb2b2e4b,CSS|Selectors
 web/css/reference/selectors/id_selectors,85fccefc8066bd49af4ddafc12c77f35265c7e2d,CSS|Selectors
-web/css/reference/selectors/keyframe_selectors,7cabe7010a0ccfcf587ddac1571963eba102090d,CSS|Selectors
+web/css/reference/selectors/keyframe_selectors,72aed6ccb177c3121f9895079173a7be7d8977f0,CSS|Selectors
 web/css/reference/selectors/namespace_separator,7484d45816002fbf082a59c5d95c38a1eb2b2e4b,CSS|Selectors
 web/css/reference/selectors/nesting_selector,7cabe7010a0ccfcf587ddac1571963eba102090d,CSS|Selectors
 web/css/reference/selectors/next-sibling_combinator,7484d45816002fbf082a59c5d95c38a1eb2b2e4b,CSS|Selectors
