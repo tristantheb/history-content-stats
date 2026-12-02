@@ -8958,8 +8958,8 @@ web/api/transitionevent/propertyname,0
 web/api/transitionevent/pseudoelement,0
 web/api/transitionevent/transitionevent,1
 web/api/translator,0
-web/api/translator/availability_static,0
-web/api/translator/create_static,1
+web/api/translator/availability_static,1
+web/api/translator/create_static,2
 web/api/translator/destroy,0
 web/api/translator/inputquota,0
 web/api/translator/measureinputusage,0
@@ -10572,7 +10572,7 @@ web/css/guides/round_display,null
 web/css/guides/ruby_layout,0
 web/css/guides/scoping,0
 web/css/guides/scroll-driven_animations,0
-web/css/guides/scroll-driven_animations/timeline_insets,3
+web/css/guides/scroll-driven_animations/timeline_insets,4
 web/css/guides/scroll-driven_animations/timeline_range_names,null
 web/css/guides/scroll-driven_animations/timelines,3
 web/css/guides/scroll_anchoring,0
@@ -11494,7 +11494,7 @@ web/css/reference/selectors/column_combinator,0
 web/css/reference/selectors/combinators,2
 web/css/reference/selectors/descendant_combinator,1
 web/css/reference/selectors/id_selectors,0
-web/css/reference/selectors/keyframe_selectors,2
+web/css/reference/selectors/keyframe_selectors,3
 web/css/reference/selectors/namespace_separator,1
 web/css/reference/selectors/nesting_selector,2
 web/css/reference/selectors/next-sibling_combinator,1
