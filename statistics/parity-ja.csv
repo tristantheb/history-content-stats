@@ -11513,7 +11513,7 @@ web/css/reference/values/alpha-value,3
 web/css/reference/values/anchor,3
 web/css/reference/values/anchor-size,0
 web/css/reference/values/angle,1
-web/css/reference/values/angle-percentage,1
+web/css/reference/values/angle-percentage,2
 web/css/reference/values/animation-action,null
 web/css/reference/values/asin,1
 web/css/reference/values/atan,1
@@ -11522,7 +11522,7 @@ web/css/reference/values/attr,1
 web/css/reference/values/axis,1
 web/css/reference/values/baseline-position,1
 web/css/reference/values/basic-shape,0
-web/css/reference/values/basic-shape/circle,4
+web/css/reference/values/basic-shape/circle,5
 web/css/reference/values/basic-shape/ellipse,4
 web/css/reference/values/basic-shape/inset,1
 web/css/reference/values/basic-shape/path,3
