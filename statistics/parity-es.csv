@@ -11521,7 +11521,7 @@ web/css/reference/values/atan2,null
 web/css/reference/values/attr,null
 web/css/reference/values/axis,null
 web/css/reference/values/baseline-position,null
-web/css/reference/values/basic-shape,0
+web/css/reference/values/basic-shape,1
 web/css/reference/values/basic-shape/circle,null
 web/css/reference/values/basic-shape/ellipse,null
 web/css/reference/values/basic-shape/inset,null
