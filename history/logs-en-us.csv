@@ -11961,7 +11961,7 @@ web/http/guides/authentication,a4c63d2855b2f557e7d1ee821dee65011d569a41,HTTP|Gui
 web/http/guides/browser_detection_using_the_user_agent,6ad108adad746bd7ed79b5b32d8d3e05e5ec685a,HTTP|Guides
 web/http/guides/caching,b13e73fdf1fedcb837aebdd842f1a9a6adc76e10,HTTP|Guides
 web/http/guides/client_hints,53d1a4810a69dc436badd5b73c1a66c8764c835b,HTTP|Guides
-web/http/guides/compression,56f3d7018159127dbe92842413fb45d0aa7e8193,HTTP|Guides
+web/http/guides/compression,27483a45834696d16c25960abf2035f5a451b297,HTTP|Guides
 web/http/guides/compression_dictionary_transport,57d3803b2ba01a8ac6cf51e796d6871e4e411ff1,HTTP|Guides
 web/http/guides/conditional_requests,56f3d7018159127dbe92842413fb45d0aa7e8193,HTTP|Guides
 web/http/guides/connection_management_in_http_1.x,f0311fa176576faf8be270e23eaf25b725740d87,HTTP|Guides
