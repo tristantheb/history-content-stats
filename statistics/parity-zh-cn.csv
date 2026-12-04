@@ -14393,7 +14393,7 @@ web/xml/exslt/reference/math/highest,null
 web/xml/exslt/reference/math/lowest,null
 web/xml/exslt/reference/math/max,null
 web/xml/exslt/reference/math/min,null
-web/xml/exslt/reference/regexp,0
+web/xml/exslt/reference/regexp,1
 web/xml/exslt/reference/regexp/match,null
 web/xml/exslt/reference/regexp/replace,null
 web/xml/exslt/reference/regexp/test,null
@@ -14464,7 +14464,7 @@ web/xml/xslt/guides/pi_parameters,null
 web/xml/xslt/guides/transforming_xml_with_xslt,null
 web/xml/xslt/reference,null
 web/xml/xslt/reference/element,null
-web/xml/xslt/reference/element/apply-imports,0
+web/xml/xslt/reference/element/apply-imports,1
 web/xml/xslt/reference/element/apply-templates,null
 web/xml/xslt/reference/element/attribute,null
 web/xml/xslt/reference/element/attribute-set,null
@@ -14494,7 +14494,7 @@ web/xml/xslt/reference/element/strip-space,null
 web/xml/xslt/reference/element/stylesheet,null
 web/xml/xslt/reference/element/template,null
 web/xml/xslt/reference/element/text,null
-web/xml/xslt/reference/element/transform,0
+web/xml/xslt/reference/element/transform,1
 web/xml/xslt/reference/element/value-of,null
 web/xml/xslt/reference/element/variable,null
 web/xml/xslt/reference/element/when,null
