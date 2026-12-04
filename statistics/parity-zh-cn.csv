@@ -480,6 +480,7 @@ glossary/primitive,5
 glossary/principle_of_least_privilege,0
 glossary/privileged,1
 glossary/privileged_code,1
+glossary/processing_instruction,null
 glossary/progressive_enhancement,4
 glossary/progressive_web_apps,3
 glossary/promise,1
@@ -539,6 +540,7 @@ glossary/safe,null
 glossary/safe/http,2
 glossary/salt,1
 glossary/same-origin_policy,5
+glossary/sanitization,null
 glossary/scm,1
 glossary/scope,2
 glossary/screen_reader,6
@@ -2878,8 +2880,12 @@ web/api/characterboundsupdateevent/rangeend,null
 web/api/characterboundsupdateevent/rangestart,null
 web/api/characterdata,null
 web/api/characterdata/after,null
+web/api/characterdata/afterhtml,null
+web/api/characterdata/afterhtmlunsafe,null
 web/api/characterdata/appenddata,null
 web/api/characterdata/before,null
+web/api/characterdata/beforehtml,null
+web/api/characterdata/beforehtmlunsafe,null
 web/api/characterdata/data,null
 web/api/characterdata/deletedata,null
 web/api/characterdata/insertdata,null
@@ -2889,6 +2895,8 @@ web/api/characterdata/previouselementsibling,null
 web/api/characterdata/remove,null
 web/api/characterdata/replacedata,null
 web/api/characterdata/replacewith,null
+web/api/characterdata/replacewithhtml,null
+web/api/characterdata/replacewithhtmlunsafe,null
 web/api/characterdata/substringdata,null
 web/api/client,null
 web/api/client/frametype,0
@@ -3825,9 +3833,11 @@ web/api/editcontext/updateselectionbounds,null
 web/api/editcontext/updatetext,null
 web/api/editcontext_api,null
 web/api/editcontext_api/guide,null
-web/api/element,0
+web/api/element,1
 web/api/element/activeviewtransition,0
 web/api/element/after,null
+web/api/element/afterhtml,null
+web/api/element/afterhtmlunsafe,null
 web/api/element/afterscriptexecute_event,null
 web/api/element/animate,null
 web/api/element/animationcancel_event,null
@@ -3835,6 +3845,8 @@ web/api/element/animationend_event,1
 web/api/element/animationiteration_event,null
 web/api/element/animationstart_event,1
 web/api/element/append,1
+web/api/element/appendhtml,null
+web/api/element/appendhtmlunsafe,null
 web/api/element/ariaactivedescendantelement,0
 web/api/element/ariaatomic,0
 web/api/element/ariaautocomplete,0
@@ -3892,6 +3904,8 @@ web/api/element/attachshadow,null
 web/api/element/attributes,null
 web/api/element/auxclick_event,null
 web/api/element/before,null
+web/api/element/beforehtml,null
+web/api/element/beforehtmlunsafe,null
 web/api/element/beforeinput_event,null
 web/api/element/beforematch_event,1
 web/api/element/beforescriptexecute_event,1
@@ -3987,6 +4001,8 @@ web/api/element/pointerrawupdate_event,0
 web/api/element/pointerup_event,0
 web/api/element/prefix,2
 web/api/element/prepend,0
+web/api/element/prependhtml,null
+web/api/element/prependhtmlunsafe,null
 web/api/element/previouselementsibling,null
 web/api/element/pseudo,0
 web/api/element/queryselector,null
@@ -3998,6 +4014,8 @@ web/api/element/removeattributenode,1
 web/api/element/removeattributens,1
 web/api/element/replacechildren,null
 web/api/element/replacewith,null
+web/api/element/replacewithhtml,null
+web/api/element/replacewithhtmlunsafe,null
 web/api/element/requestfullscreen,13
 web/api/element/requestpointerlock,2
 web/api/element/role,0
@@ -7015,7 +7033,7 @@ web/api/pressurerecord/tojson,null
 web/api/prioritized_task_scheduling_api,null
 web/api/private_state_token_api,null
 web/api/private_state_token_api/using,null
-web/api/processinginstruction,10
+web/api/processinginstruction,11
 web/api/processinginstruction/getattribute,null
 web/api/processinginstruction/getattributenames,null
 web/api/processinginstruction/hasattribute,null
@@ -7717,9 +7735,11 @@ web/api/rtcvideosourcestats/width,null
 web/api/sanitizer,null
 web/api/sanitizer/allowattribute,null
 web/api/sanitizer/allowelement,null
+web/api/sanitizer/allowprocessinginstruction,null
 web/api/sanitizer/get,null
 web/api/sanitizer/removeattribute,null
 web/api/sanitizer/removeelement,null
+web/api/sanitizer/removeprocessinginstruction,null
 web/api/sanitizer/removeunsafe,null
 web/api/sanitizer/replaceelementwithchildren,null
 web/api/sanitizer/sanitizer,null
@@ -7916,6 +7936,8 @@ web/api/serviceworkerregistration/waiting,null
 web/api/shadowroot,null
 web/api/shadowroot/activeelement,null
 web/api/shadowroot/adoptedstylesheets,null
+web/api/shadowroot/appendhtml,null
+web/api/shadowroot/appendhtmlunsafe,null
 web/api/shadowroot/clonable,null
 web/api/shadowroot/customelementregistry,null
 web/api/shadowroot/delegatesfocus,null
@@ -7929,6 +7951,8 @@ web/api/shadowroot/innerhtml,9
 web/api/shadowroot/mode,null
 web/api/shadowroot/pictureinpictureelement,0
 web/api/shadowroot/pointerlockelement,0
+web/api/shadowroot/prependhtml,null
+web/api/shadowroot/prependhtmlunsafe,null
 web/api/shadowroot/serializable,null
 web/api/shadowroot/sethtml,null
 web/api/shadowroot/sethtmlunsafe,null
@@ -8981,7 +9005,7 @@ web/api/treewalker/previousnode,null
 web/api/treewalker/previoussibling,null
 web/api/treewalker/root,null
 web/api/treewalker/whattoshow,null
-web/api/trusted_types_api,0
+web/api/trusted_types_api,1
 web/api/trustedhtml,0
 web/api/trustedhtml/tojson,0
 web/api/trustedhtml/tostring,0
@@ -11715,7 +11739,7 @@ web/html/how_to/author_fast-loading_html_pages,null
 web/html/how_to/cors_enabled_image,null
 web/html/how_to/define_terms_with_html,0
 web/html/how_to/use_data_attributes,4
-web/html/reference,3
+web/html/reference,4
 web/html/reference/attributes,null
 web/html/reference/attributes/accept,6
 web/html/reference/attributes/autocomplete,null
