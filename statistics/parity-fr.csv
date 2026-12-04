@@ -480,6 +480,7 @@ glossary/primitive,0
 glossary/principle_of_least_privilege,0
 glossary/privileged,0
 glossary/privileged_code,0
+glossary/processing_instruction,null
 glossary/progressive_enhancement,0
 glossary/progressive_web_apps,0
 glossary/promise,0
@@ -539,6 +540,7 @@ glossary/safe,0
 glossary/safe/http,0
 glossary/salt,0
 glossary/same-origin_policy,0
+glossary/sanitization,null
 glossary/scm,0
 glossary/scope,0
 glossary/screen_reader,0
@@ -2878,8 +2880,12 @@ web/api/characterboundsupdateevent/rangeend,null
 web/api/characterboundsupdateevent/rangestart,null
 web/api/characterdata,null
 web/api/characterdata/after,null
+web/api/characterdata/afterhtml,null
+web/api/characterdata/afterhtmlunsafe,null
 web/api/characterdata/appenddata,null
 web/api/characterdata/before,null
+web/api/characterdata/beforehtml,null
+web/api/characterdata/beforehtmlunsafe,null
 web/api/characterdata/data,null
 web/api/characterdata/deletedata,null
 web/api/characterdata/insertdata,null
@@ -2889,6 +2895,8 @@ web/api/characterdata/previouselementsibling,null
 web/api/characterdata/remove,null
 web/api/characterdata/replacedata,null
 web/api/characterdata/replacewith,null
+web/api/characterdata/replacewithhtml,null
+web/api/characterdata/replacewithhtmlunsafe,null
 web/api/characterdata/substringdata,null
 web/api/client,null
 web/api/client/frametype,null
@@ -3581,8 +3589,8 @@ web/api/document/location,0
 web/api/document/movebefore,0
 web/api/document/mozsetimageelement,0
 web/api/document/open,0
-web/api/document/parsehtml_static,0
-web/api/document/parsehtmlunsafe_static,0
+web/api/document/parsehtml_static,1
+web/api/document/parsehtmlunsafe_static,1
 web/api/document/pictureinpictureelement,0
 web/api/document/pictureinpictureenabled,0
 web/api/document/plugins,0
@@ -3825,9 +3833,11 @@ web/api/editcontext/updateselectionbounds,null
 web/api/editcontext/updatetext,null
 web/api/editcontext_api,null
 web/api/editcontext_api/guide,null
-web/api/element,0
+web/api/element,1
 web/api/element/activeviewtransition,0
 web/api/element/after,1
+web/api/element/afterhtml,null
+web/api/element/afterhtmlunsafe,null
 web/api/element/afterscriptexecute_event,1
 web/api/element/animate,0
 web/api/element/animationcancel_event,1
@@ -3835,6 +3845,8 @@ web/api/element/animationend_event,1
 web/api/element/animationiteration_event,1
 web/api/element/animationstart_event,1
 web/api/element/append,0
+web/api/element/appendhtml,null
+web/api/element/appendhtmlunsafe,null
 web/api/element/ariaactivedescendantelement,0
 web/api/element/ariaatomic,0
 web/api/element/ariaautocomplete,0
@@ -3892,6 +3904,8 @@ web/api/element/attachshadow,0
 web/api/element/attributes,1
 web/api/element/auxclick_event,3
 web/api/element/before,1
+web/api/element/beforehtml,null
+web/api/element/beforehtmlunsafe,null
 web/api/element/beforeinput_event,1
 web/api/element/beforematch_event,1
 web/api/element/beforescriptexecute_event,1
@@ -3987,6 +4001,8 @@ web/api/element/pointerrawupdate_event,1
 web/api/element/pointerup_event,1
 web/api/element/prefix,0
 web/api/element/prepend,0
+web/api/element/prependhtml,null
+web/api/element/prependhtmlunsafe,null
 web/api/element/previouselementsibling,0
 web/api/element/pseudo,1
 web/api/element/queryselector,0
@@ -3998,6 +4014,8 @@ web/api/element/removeattributenode,0
 web/api/element/removeattributens,0
 web/api/element/replacechildren,0
 web/api/element/replacewith,1
+web/api/element/replacewithhtml,null
+web/api/element/replacewithhtmlunsafe,null
 web/api/element/requestfullscreen,1
 web/api/element/requestpointerlock,0
 web/api/element/role,0
@@ -4022,8 +4040,8 @@ web/api/element/setattributenode,0
 web/api/element/setattributenodens,0
 web/api/element/setattributens,1
 web/api/element/setcapture,0
-web/api/element/sethtml,1
-web/api/element/sethtmlunsafe,1
+web/api/element/sethtml,2
+web/api/element/sethtmlunsafe,2
 web/api/element/setpointercapture,0
 web/api/element/shadowroot,0
 web/api/element/slot,0
@@ -4767,7 +4785,7 @@ web/api/html_drag_and_drop_api/drag_data_store,1
 web/api/html_drag_and_drop_api/drag_operations,0
 web/api/html_drag_and_drop_api/file_drag_and_drop,0
 web/api/html_drag_and_drop_api/kanban_board,0
-web/api/html_sanitizer_api,1
+web/api/html_sanitizer_api,2
 web/api/html_sanitizer_api/default_sanitizer_configuration,null
 web/api/html_sanitizer_api/using_the_html_sanitizer_api,null
 web/api/htmlallcollection,0
@@ -7717,9 +7735,11 @@ web/api/rtcvideosourcestats/width,null
 web/api/sanitizer,null
 web/api/sanitizer/allowattribute,null
 web/api/sanitizer/allowelement,null
+web/api/sanitizer/allowprocessinginstruction,null
 web/api/sanitizer/get,null
 web/api/sanitizer/removeattribute,null
 web/api/sanitizer/removeelement,null
+web/api/sanitizer/removeprocessinginstruction,null
 web/api/sanitizer/removeunsafe,null
 web/api/sanitizer/replaceelementwithchildren,null
 web/api/sanitizer/sanitizer,null
@@ -7916,6 +7936,8 @@ web/api/serviceworkerregistration/waiting,null
 web/api/shadowroot,null
 web/api/shadowroot/activeelement,null
 web/api/shadowroot/adoptedstylesheets,null
+web/api/shadowroot/appendhtml,null
+web/api/shadowroot/appendhtmlunsafe,null
 web/api/shadowroot/clonable,null
 web/api/shadowroot/customelementregistry,null
 web/api/shadowroot/delegatesfocus,null
@@ -7929,6 +7951,8 @@ web/api/shadowroot/innerhtml,null
 web/api/shadowroot/mode,null
 web/api/shadowroot/pictureinpictureelement,null
 web/api/shadowroot/pointerlockelement,null
+web/api/shadowroot/prependhtml,null
+web/api/shadowroot/prependhtmlunsafe,null
 web/api/shadowroot/serializable,null
 web/api/shadowroot/sethtml,null
 web/api/shadowroot/sethtmlunsafe,null
@@ -11715,7 +11739,7 @@ web/html/how_to/author_fast-loading_html_pages,0
 web/html/how_to/cors_enabled_image,0
 web/html/how_to/define_terms_with_html,0
 web/html/how_to/use_data_attributes,0
-web/html/reference,0
+web/html/reference,1
 web/html/reference/attributes,0
 web/html/reference/attributes/accept,0
 web/html/reference/attributes/autocomplete,0
@@ -11900,7 +11924,7 @@ web/html/reference/elements/sup,0
 web/html/reference/elements/table,0
 web/html/reference/elements/tbody,0
 web/html/reference/elements/td,0
-web/html/reference/elements/template,1
+web/html/reference/elements/template,2
 web/html/reference/elements/textarea,0
 web/html/reference/elements/tfoot,0
 web/html/reference/elements/th,0
