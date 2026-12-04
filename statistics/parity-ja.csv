@@ -11839,7 +11839,7 @@ web/html/reference/elements/input/button,0
 web/html/reference/elements/input/checkbox,0
 web/html/reference/elements/input/color,0
 web/html/reference/elements/input/date,0
-web/html/reference/elements/input/datetime-local,0
+web/html/reference/elements/input/datetime-local,1
 web/html/reference/elements/input/email,0
 web/html/reference/elements/input/file,0
 web/html/reference/elements/input/hidden,0
