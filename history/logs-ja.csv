@@ -322,6 +322,7 @@ glossary/itu,no_hash_commit
 glossary/jank,ada5fa5ef15eadd44b549ecf906423b4a2092f34
 glossary/java,5b2d7042b0f02dd7f6ecc2b2dfbb169bae8a4724
 glossary/javascript,6722199b4d63fad3c33db1146af380fc98b6c202
+glossary/jitter,9dd28ca3964213e0564c80db0a7c39d8ad73ed72
 glossary/jpeg,no_hash_commit
 glossary/json,2547f622337d6cbf8c3794776b17ed377d6aad57
 glossary/just_in_time_compilation,2547f622337d6cbf8c3794776b17ed377d6aad57
@@ -1234,8 +1235,10 @@ mozilla/add-ons/webextensions/your_first_webextension,3116241f515352d336d2edb460
 mozilla/add-ons/webextensions/your_second_webextension,3116241f515352d336d2edb460cebfe99d43aea7
 mozilla/firefox/experimental_features,aba461489f7940803cdec6297933a0ae3f8dfc88
 mozilla/firefox,7b8768d410a281446b0b95627c531d852e624353
+mozilla/firefox/releases/1.5/changing_the_priority_of_http_requests,594ae0d4ffb6326a9529fe366d30ca633309ee30
 mozilla/firefox/releases/1.5,85fccefc8066bd49af4ddafc12c77f35265c7e2d
-mozilla/firefox/releases/1.5/using_firefox_1.5_caching,no_hash_commit
+mozilla/firefox/releases/1.5/using_firefox_1.5_caching,c61fd478259d34aa4fd6ac4cbf9b7d64a78aff43
+mozilla/firefox/releases/1.5/what_s_new_in_1.5_alpha,f5ea8950d5cc7bc42691e0bb8a3e634160814bac
 mozilla/firefox/releases/10,no_hash_commit
 mozilla/firefox/releases/100,no_hash_commit
 mozilla/firefox/releases/101,no_hash_commit
