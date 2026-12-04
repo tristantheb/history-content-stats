@@ -480,6 +480,7 @@ glossary/primitive,c9f3d85f24d7839c9fe36a68d8042d088d906147,Glossary
 glossary/principle_of_least_privilege,79f65d8322a4e55e9f3f4c91441c9188dbe670e0,Glossary
 glossary/privileged,2547f622337d6cbf8c3794776b17ed377d6aad57,Glossary
 glossary/privileged_code,2547f622337d6cbf8c3794776b17ed377d6aad57,Glossary
+glossary/processing_instruction,58d3bad21ea0eb40b041258dd92f3b14351594c5,Glossary
 glossary/progressive_enhancement,13839b2979cc244034ffb1fe243240778b0cd23f,Glossary
 glossary/progressive_web_apps,7d4f930455a349e3c73836500add3d4840c76f5d,Glossary
 glossary/promise,2547f622337d6cbf8c3794776b17ed377d6aad57,Glossary
@@ -539,6 +540,7 @@ glossary/safe,2547f622337d6cbf8c3794776b17ed377d6aad57,Glossary
 glossary/safe/http,2547f622337d6cbf8c3794776b17ed377d6aad57,Glossary
 glossary/salt,2547f622337d6cbf8c3794776b17ed377d6aad57,Glossary
 glossary/same-origin_policy,ca26363fcc6fc861103d40ac0205e5c5b79eb2fa,Glossary
+glossary/sanitization,58d3bad21ea0eb40b041258dd92f3b14351594c5,Glossary
 glossary/scm,2547f622337d6cbf8c3794776b17ed377d6aad57,Glossary
 glossary/scope,2547f622337d6cbf8c3794776b17ed377d6aad57,Glossary
 glossary/screen_reader,03e93e0948768ea78474e77a53795698ebca5836,Glossary
@@ -2876,10 +2878,14 @@ web/api/characterboundsupdateevent,4a0413ef319179b7d0d833c42a156629544c8248,Web 
 web/api/characterboundsupdateevent/characterboundsupdateevent,a6f2a5b313727d983c369dec91c4c7418b1b4f74,Web APIs
 web/api/characterboundsupdateevent/rangeend,c9fe79713a9323e8f1492c3c5b802fc8776a5f6a,Web APIs
 web/api/characterboundsupdateevent/rangestart,c9fe79713a9323e8f1492c3c5b802fc8776a5f6a,Web APIs
-web/api/characterdata,f542ed344953b3312fc92150bba11536667e288a,Web APIs
+web/api/characterdata,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/characterdata/after,83abbf83add0cd101b13f747bf52da0ff4b51bf8,Web APIs
+web/api/characterdata/afterhtml,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/characterdata/afterhtmlunsafe,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/characterdata/appenddata,f3c4fc42e8817d0b8f703cf83957c33cd5342019,Web APIs
 web/api/characterdata/before,83abbf83add0cd101b13f747bf52da0ff4b51bf8,Web APIs
+web/api/characterdata/beforehtml,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/characterdata/beforehtmlunsafe,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/characterdata/data,f78ca75460fbdbc7f17b6e366dad47b9760054b0,Web APIs
 web/api/characterdata/deletedata,d0e6d8d712a33b9d3c7a9fb9a8ba85d4dd1b7002,Web APIs
 web/api/characterdata/insertdata,d0e6d8d712a33b9d3c7a9fb9a8ba85d4dd1b7002,Web APIs
@@ -2889,6 +2895,8 @@ web/api/characterdata/previouselementsibling,a4fcf79b60471db6f148fa4ba36f2cdeafb
 web/api/characterdata/remove,83abbf83add0cd101b13f747bf52da0ff4b51bf8,Web APIs
 web/api/characterdata/replacedata,d0e6d8d712a33b9d3c7a9fb9a8ba85d4dd1b7002,Web APIs
 web/api/characterdata/replacewith,83abbf83add0cd101b13f747bf52da0ff4b51bf8,Web APIs
+web/api/characterdata/replacewithhtml,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/characterdata/replacewithhtmlunsafe,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/characterdata/substringdata,d0e6d8d712a33b9d3c7a9fb9a8ba85d4dd1b7002,Web APIs
 web/api/client,f74ea09f0510e670be74f76dc86d6e17e063d063,Web APIs
 web/api/client/frametype,2ef36a6d6f380e79c88bc3a80033e1d3c4629994,Web APIs
@@ -3581,8 +3589,8 @@ web/api/document/location,c053b4b3bb0f34736e9f4402d4254830670af723,Web APIs
 web/api/document/movebefore,725b7287559af48539da6e570fb85cae8c29041e,Web APIs
 web/api/document/mozsetimageelement,06bb5f22d50ff3579a12aebf7e8c9f02cfa2468b,Web APIs
 web/api/document/open,ca26363fcc6fc861103d40ac0205e5c5b79eb2fa,Web APIs
-web/api/document/parsehtml_static,41a472e5bad6c6d2698d6e85c1172909cb102fa1,Web APIs
-web/api/document/parsehtmlunsafe_static,41a472e5bad6c6d2698d6e85c1172909cb102fa1,Web APIs
+web/api/document/parsehtml_static,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/document/parsehtmlunsafe_static,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/document/pictureinpictureelement,61ceefea7281f267055e4481a9a610d7ac2e724e,Web APIs
 web/api/document/pictureinpictureenabled,61ceefea7281f267055e4481a9a610d7ac2e724e,Web APIs
 web/api/document/plugins,be8f7f155a48e11b30c240f8731afb1845f85378,Web APIs
@@ -3825,9 +3833,11 @@ web/api/editcontext/updateselectionbounds,ffff697fbd3004c3da50323ef4d868b3ad47e4
 web/api/editcontext/updatetext,ffff697fbd3004c3da50323ef4d868b3ad47e4d0,Web APIs
 web/api/editcontext_api,f81527232ae480626f8cec10a7d2775a698be30a,Web APIs
 web/api/editcontext_api/guide,886f2641ae90a70858c5e7d0d20959c70ee44d9d,Web APIs
-web/api/element,5351b03470685486d841a3340c6971351058194f,Web APIs
+web/api/element,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/element/activeviewtransition,361dd9caf4ac5db8a73cc33e4d8ee43fa2e35fcc,Web APIs
 web/api/element/after,83abbf83add0cd101b13f747bf52da0ff4b51bf8,Web APIs
+web/api/element/afterhtml,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/element/afterhtmlunsafe,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/element/afterscriptexecute_event,195b87dbb0e63aab27700b606fc96c4cd7982f64,Web APIs
 web/api/element/animate,0c13af55e869cbc54830fd1a601fd05f60717375,Web APIs
 web/api/element/animationcancel_event,e1b44d1e4197102da109a563f343cf41ef06ca7c,Web APIs
@@ -3835,6 +3845,8 @@ web/api/element/animationend_event,e1b44d1e4197102da109a563f343cf41ef06ca7c,Web 
 web/api/element/animationiteration_event,e1b44d1e4197102da109a563f343cf41ef06ca7c,Web APIs
 web/api/element/animationstart_event,e1b44d1e4197102da109a563f343cf41ef06ca7c,Web APIs
 web/api/element/append,bd15d43260b7e72b1066c04d9d9f3b79129c619c,Web APIs
+web/api/element/appendhtml,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/element/appendhtmlunsafe,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/element/ariaactivedescendantelement,a4fcf79b60471db6f148fa4ba36f2cdeafbbeb70,Web APIs
 web/api/element/ariaatomic,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27,Web APIs
 web/api/element/ariaautocomplete,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27,Web APIs
@@ -3892,6 +3904,8 @@ web/api/element/attachshadow,afcdfa050626bb7eb05ee693df8997020db9ff2e,Web APIs
 web/api/element/attributes,ae380dd2b211ab497e064d4074ff81e71cb91a00,Web APIs
 web/api/element/auxclick_event,5a6c35a18af0192c0de51d8d4e5283fb46ed16cc,Web APIs
 web/api/element/before,83abbf83add0cd101b13f747bf52da0ff4b51bf8,Web APIs
+web/api/element/beforehtml,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/element/beforehtmlunsafe,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/element/beforeinput_event,195b87dbb0e63aab27700b606fc96c4cd7982f64,Web APIs
 web/api/element/beforematch_event,195b87dbb0e63aab27700b606fc96c4cd7982f64,Web APIs
 web/api/element/beforescriptexecute_event,195b87dbb0e63aab27700b606fc96c4cd7982f64,Web APIs
@@ -3987,6 +4001,8 @@ web/api/element/pointerrawupdate_event,195b87dbb0e63aab27700b606fc96c4cd7982f64,
 web/api/element/pointerup_event,e1b44d1e4197102da109a563f343cf41ef06ca7c,Web APIs
 web/api/element/prefix,68f3a6c1641c2524d291c9103589f3aa361e74a2,Web APIs
 web/api/element/prepend,bd15d43260b7e72b1066c04d9d9f3b79129c619c,Web APIs
+web/api/element/prependhtml,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/element/prependhtmlunsafe,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/element/previouselementsibling,06bb5f22d50ff3579a12aebf7e8c9f02cfa2468b,Web APIs
 web/api/element/pseudo,1b1802abb7dc82aba2a13c429d25a34aaa945acf,Web APIs
 web/api/element/queryselector,f69b6693212029ce4b9fa0c753729044577af548,Web APIs
@@ -3998,6 +4014,8 @@ web/api/element/removeattributenode,f336c5b6795a562c64fe859aa9ee2becf223ad8a,Web
 web/api/element/removeattributens,20c51db7895b1b6f41d4fa90e71830f4b6678eea,Web APIs
 web/api/element/replacechildren,bd15d43260b7e72b1066c04d9d9f3b79129c619c,Web APIs
 web/api/element/replacewith,83abbf83add0cd101b13f747bf52da0ff4b51bf8,Web APIs
+web/api/element/replacewithhtml,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/element/replacewithhtmlunsafe,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/element/requestfullscreen,9740186550ed818e727ecc9906b499cdbe951cfc,Web APIs
 web/api/element/requestpointerlock,a4fcf79b60471db6f148fa4ba36f2cdeafbbeb70,Web APIs
 web/api/element/role,0b9c68dc63f9c6803cced8d9a76c31012d87b530,Web APIs
@@ -4022,8 +4040,8 @@ web/api/element/setattributenode,9f7e7e9075e9f2b1937d2c8000f52a8ff76bff52,Web AP
 web/api/element/setattributenodens,20c51db7895b1b6f41d4fa90e71830f4b6678eea,Web APIs
 web/api/element/setattributens,41a472e5bad6c6d2698d6e85c1172909cb102fa1,Web APIs
 web/api/element/setcapture,ca6052779ddca9f6d99665f12c39aa2d85d85733,Web APIs
-web/api/element/sethtml,41a472e5bad6c6d2698d6e85c1172909cb102fa1,Web APIs
-web/api/element/sethtmlunsafe,41a472e5bad6c6d2698d6e85c1172909cb102fa1,Web APIs
+web/api/element/sethtml,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/element/sethtmlunsafe,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/element/setpointercapture,6ba4f3b350be482ba22726f31bbcf8ad3c92a9c6,Web APIs
 web/api/element/shadowroot,1099567e480ad28fa86729e02a9fa8fa4cea9331,Web APIs
 web/api/element/slot,88c33ab5f4ccd88d13a0a5272de45d4d33f9f636,Web APIs
@@ -4767,9 +4785,9 @@ web/api/html_drag_and_drop_api/drag_data_store,2a4ce8db664c71d41fa179be43f3336ad
 web/api/html_drag_and_drop_api/drag_operations,3385bda58637833eedc9b8dc41a2804e653208a7,Web APIs
 web/api/html_drag_and_drop_api/file_drag_and_drop,b2c48c8b7c097aeab4bc15a388c913f466f40e25,Web APIs
 web/api/html_drag_and_drop_api/kanban_board,8432c4ca716350c34d197c130e6fe93de5c8250c,Web APIs
-web/api/html_sanitizer_api,933235fa4b0934142d7e235df41887dc48d2230f,Web APIs
-web/api/html_sanitizer_api/default_sanitizer_configuration,cb84bb5393fe4ce7bf078210692e132e607766b3,Web APIs
-web/api/html_sanitizer_api/using_the_html_sanitizer_api,cda9415220ba812ba2ee24e0af1c8e8001ab9924,Web APIs
+web/api/html_sanitizer_api,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/html_sanitizer_api/default_sanitizer_configuration,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/html_sanitizer_api/using_the_html_sanitizer_api,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/htmlallcollection,32ba792708c61221f9ddf725c0a52dba573414bc,Web APIs
 web/api/htmlallcollection/item,5b9e4bb67e5cb4bb2b780e7338a6560463e5a1a7,Web APIs
 web/api/htmlallcollection/length,5b9e4bb67e5cb4bb2b780e7338a6560463e5a1a7,Web APIs
@@ -5452,7 +5470,7 @@ web/api/htmltablesectionelement/rows,9f7e7e9075e9f2b1937d2c8000f52a8ff76bff52,We
 web/api/htmltablesectionelement/valign,ca6052779ddca9f6d99665f12c39aa2d85d85733,Web APIs
 web/api/htmltemplateelement,a447d93f8c264d39c49e9f465ad780a81e92ed71,Web APIs
 web/api/htmltemplateelement/content,730741c750cc299b85798f1adbaf7adbd6e2016d,Web APIs
-web/api/htmltemplateelement/htmlfor,f8759faac983abbcd8276fd45ae881bb39efdf7a,Web APIs
+web/api/htmltemplateelement/htmlfor,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/htmltemplateelement/shadowrootclonable,9c4d4cb78a55340b46855e47aba76729a59e11ce,Web APIs
 web/api/htmltemplateelement/shadowrootcustomelementregistry,9c4d4cb78a55340b46855e47aba76729a59e11ce,Web APIs
 web/api/htmltemplateelement/shadowrootdelegatesfocus,9c4d4cb78a55340b46855e47aba76729a59e11ce,Web APIs
@@ -7015,7 +7033,7 @@ web/api/pressurerecord/tojson,15d531b54c7f0d96ac80ef00b494fd40743d59ce,Web APIs
 web/api/prioritized_task_scheduling_api,8b77a013c518ef1b62534a8446a60732d582a24b,Web APIs
 web/api/private_state_token_api,f6e66d18205c93fcaeb2ea9ad51541b5b4d7d2b1,Web APIs
 web/api/private_state_token_api/using,f37e438c6dece2b381d2b9f35dc53af21a916a75,Web APIs
-web/api/processinginstruction,06a96ca44a86fef907996bb01ecf72cc0f1a36d0,Web APIs
+web/api/processinginstruction,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/processinginstruction/getattribute,e316526e520d8163e9151dca8973eb777b5285e0,Web APIs
 web/api/processinginstruction/getattributenames,e316526e520d8163e9151dca8973eb777b5285e0,Web APIs
 web/api/processinginstruction/hasattribute,e316526e520d8163e9151dca8973eb777b5285e0,Web APIs
@@ -7714,18 +7732,20 @@ web/api/rtcvideosourcestats/timestamp,d32ba6a7c5a4c43029b92fab2e78e3bedc00b63c,W
 web/api/rtcvideosourcestats/trackidentifier,d32ba6a7c5a4c43029b92fab2e78e3bedc00b63c,Web APIs
 web/api/rtcvideosourcestats/type,d32ba6a7c5a4c43029b92fab2e78e3bedc00b63c,Web APIs
 web/api/rtcvideosourcestats/width,b2c48c8b7c097aeab4bc15a388c913f466f40e25,Web APIs
-web/api/sanitizer,cda9415220ba812ba2ee24e0af1c8e8001ab9924,Web APIs
+web/api/sanitizer,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/sanitizer/allowattribute,ba886c384e385689ce8feffacf4f7ce1d8c5e736,Web APIs
 web/api/sanitizer/allowelement,ba886c384e385689ce8feffacf4f7ce1d8c5e736,Web APIs
+web/api/sanitizer/allowprocessinginstruction,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/sanitizer/get,cda9415220ba812ba2ee24e0af1c8e8001ab9924,Web APIs
 web/api/sanitizer/removeattribute,db443a6062d0e858a62af2f9a3a7558335ffd2dd,Web APIs
 web/api/sanitizer/removeelement,ba886c384e385689ce8feffacf4f7ce1d8c5e736,Web APIs
+web/api/sanitizer/removeprocessinginstruction,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/sanitizer/removeunsafe,cb84bb5393fe4ce7bf078210692e132e607766b3,Web APIs
 web/api/sanitizer/replaceelementwithchildren,3da04ec7191b2d04750d76aad2a59d6579fe43ba,Web APIs
-web/api/sanitizer/sanitizer,cda9415220ba812ba2ee24e0af1c8e8001ab9924,Web APIs
+web/api/sanitizer/sanitizer,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/sanitizer/setcomments,ba886c384e385689ce8feffacf4f7ce1d8c5e736,Web APIs
 web/api/sanitizer/setdataattributes,ba886c384e385689ce8feffacf4f7ce1d8c5e736,Web APIs
-web/api/sanitizerconfig,438ac3c8511239d9ef8f4b562980ffc57ea8b358,Web APIs
+web/api/sanitizerconfig,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/scheduler,66f1ba7918610f1145cde4a1d2d7ecb3baea5f65,Web APIs
 web/api/scheduler/posttask,8b77a013c518ef1b62534a8446a60732d582a24b,Web APIs
 web/api/scheduler/yield,a7265fc3effa7c25b9997135104370c057a65293,Web APIs
@@ -7913,9 +7933,11 @@ web/api/serviceworkerregistration/update,4de6f76bbfd76229db78ffb7d52cf6b4cb9f31f
 web/api/serviceworkerregistration/updatefound_event,d4f95d5a32920324e2502a556d8bdd9d7f446718,Web APIs
 web/api/serviceworkerregistration/updateviacache,e9b95b3735a9e928fbdf3fe0a9f69c420b44cd79,Web APIs
 web/api/serviceworkerregistration/waiting,4de6f76bbfd76229db78ffb7d52cf6b4cb9f31f8,Web APIs
-web/api/shadowroot,a23122d0e86fb376234614beb5b350b217068054,Web APIs
+web/api/shadowroot,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/shadowroot/activeelement,f2f9346c0c0e9f6676f2df9f1850933e274401de,Web APIs
 web/api/shadowroot/adoptedstylesheets,4f35a8237ee0842beb9cfef3354e05464ad7ce1a,Web APIs
+web/api/shadowroot/appendhtml,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/shadowroot/appendhtmlunsafe,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/shadowroot/clonable,e9b6cd1b7fa8612257b72b2a85a96dd7d45c0200,Web APIs
 web/api/shadowroot/customelementregistry,57ea7eecce9dee3bd3a874ce184a48cf993c0699,Web APIs
 web/api/shadowroot/delegatesfocus,759102220c07fb140b3e06971cd5981d8f0f134f,Web APIs
@@ -7929,9 +7951,11 @@ web/api/shadowroot/innerhtml,41a472e5bad6c6d2698d6e85c1172909cb102fa1,Web APIs
 web/api/shadowroot/mode,4e2a9fb782fc314d8cc71dc93d8b31bdf4a4c3d6,Web APIs
 web/api/shadowroot/pictureinpictureelement,bb4d21e3c6e71db4e0ba983a450d6ed628e82670,Web APIs
 web/api/shadowroot/pointerlockelement,c99ff93a1b71e7d664509fdd3e0c168920be967a,Web APIs
+web/api/shadowroot/prependhtml,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/shadowroot/prependhtmlunsafe,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/shadowroot/serializable,759102220c07fb140b3e06971cd5981d8f0f134f,Web APIs
-web/api/shadowroot/sethtml,41a472e5bad6c6d2698d6e85c1172909cb102fa1,Web APIs
-web/api/shadowroot/sethtmlunsafe,41a472e5bad6c6d2698d6e85c1172909cb102fa1,Web APIs
+web/api/shadowroot/sethtml,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/shadowroot/sethtmlunsafe,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/shadowroot/slotassignment,f77236a72e479b61c6b1cb6059c9ae1e90f4c7cd,Web APIs
 web/api/shadowroot/stylesheets,f2f9346c0c0e9f6676f2df9f1850933e274401de,Web APIs
 web/api/shared_storage_api,ca6052779ddca9f6d99665f12c39aa2d85d85733,Web APIs
@@ -8981,7 +9005,7 @@ web/api/treewalker/previousnode,acfe8c9f1f4145f77653a2bc64a9744b001358dc,Web API
 web/api/treewalker/previoussibling,acfe8c9f1f4145f77653a2bc64a9744b001358dc,Web APIs
 web/api/treewalker/root,169a9199209be8c6db80e1cd56238456f2641203,Web APIs
 web/api/treewalker/whattoshow,30ae43a0c98ab92f750fd571d7a3a8ee8b15b4c0,Web APIs
-web/api/trusted_types_api,feab83995051329081769a3a15a7a8d8e28cdd42,Web APIs
+web/api/trusted_types_api,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/trustedhtml,6bb81a788ff71f726e32d16757c99d5c45a7edf9,Web APIs
 web/api/trustedhtml/tojson,15d531b54c7f0d96ac80ef00b494fd40743d59ce,Web APIs
 web/api/trustedhtml/tostring,c7d5004cd6c5d5b1318f626425fcb06cb2c6a509,Web APIs
@@ -11715,7 +11739,7 @@ web/html/how_to/author_fast-loading_html_pages,85fccefc8066bd49af4ddafc12c77f352
 web/html/how_to/cors_enabled_image,6036cd414b2214f85901158bdf3e3a96123d4553,HTML|How To
 web/html/how_to/define_terms_with_html,0754cd805a8e010d2e3a2a065f634a3bcf358252,HTML|How To
 web/html/how_to/use_data_attributes,7c28cd21b705e7b7664d53b4d7822469ea8e6e15,HTML|How To
-web/html/reference,0754cd805a8e010d2e3a2a065f634a3bcf358252,HTML
+web/html/reference,58d3bad21ea0eb40b041258dd92f3b14351594c5,HTML
 web/html/reference/attributes,2e0b9415ed31484a4830e214eff9e06e408c7261,HTML|Attributes
 web/html/reference/attributes/accept,46afd57950146568819d0bf98175a2ffdbe079d7,HTML|Attributes
 web/html/reference/attributes/autocomplete,87adaa5384b1015690f3435ce0ba64ac097764eb,HTML|Attributes
@@ -11900,7 +11924,7 @@ web/html/reference/elements/sup,599ae8b7ad414e91df473d91983f4ffc5cafabb3,HTML|El
 web/html/reference/elements/table,599ae8b7ad414e91df473d91983f4ffc5cafabb3,HTML|Elements
 web/html/reference/elements/tbody,56f3d7018159127dbe92842413fb45d0aa7e8193,HTML|Elements
 web/html/reference/elements/td,3871111d7fb958626f9d926d8809222d318b8c72,HTML|Elements
-web/html/reference/elements/template,19370346042efad9e179fbf1f55deeeadee98c40,HTML|Elements
+web/html/reference/elements/template,58d3bad21ea0eb40b041258dd92f3b14351594c5,HTML|Elements
 web/html/reference/elements/textarea,599ae8b7ad414e91df473d91983f4ffc5cafabb3,HTML|Elements
 web/html/reference/elements/tfoot,44a5fa2aace490e0114349d9d683675b2f5cacce,HTML|Elements
 web/html/reference/elements/th,3871111d7fb958626f9d926d8809222d318b8c72,HTML|Elements
