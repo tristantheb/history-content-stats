@@ -363,7 +363,7 @@ glossary/itu,null
 glossary/jank,2
 glossary/java,1
 glossary/javascript,1
-glossary/jitter,null
+glossary/jitter,0
 glossary/jpeg,null
 glossary/json,0
 glossary/json_type_representation,null
@@ -845,7 +845,7 @@ learn_web_development/core/styling_basics/what_is_css,1
 learn_web_development/core/text_styling,0
 learn_web_development/core/text_styling/fundamentals,2
 learn_web_development/core/text_styling/styling_links,1
-learn_web_development/core/text_styling/styling_lists,1
+learn_web_development/core/text_styling/styling_lists,2
 learn_web_development/core/text_styling/typesetting_a_homepage,9
 learn_web_development/core/text_styling/web_fonts,0
 learn_web_development/core/version_control,0
@@ -1900,9 +1900,9 @@ mozilla/firefox,0
 mozilla/firefox/experimental_features,0
 mozilla/firefox/releases,0
 mozilla/firefox/releases/1.5,0
-mozilla/firefox/releases/1.5/changing_the_priority_of_http_requests,null
-mozilla/firefox/releases/1.5/using_firefox_1.5_caching,null
-mozilla/firefox/releases/1.5/what_s_new_in_1.5_alpha,null
+mozilla/firefox/releases/1.5/changing_the_priority_of_http_requests,0
+mozilla/firefox/releases/1.5/using_firefox_1.5_caching,0
+mozilla/firefox/releases/1.5/what_s_new_in_1.5_alpha,0
 mozilla/firefox/releases/10,null
 mozilla/firefox/releases/10/updating_add-ons,null
 mozilla/firefox/releases/100,null
