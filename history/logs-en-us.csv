@@ -9164,7 +9164,7 @@ web/api/validitystate/tooshort,e9b6cd1b7fa8612257b72b2a85a96dd7d45c0200,Web APIs
 web/api/validitystate/typemismatch,f37e438c6dece2b381d2b9f35dc53af21a916a75,Web APIs
 web/api/validitystate/valid,e9b6cd1b7fa8612257b72b2a85a96dd7d45c0200,Web APIs
 web/api/validitystate/valuemissing,6d2000984203c51f1aad49107ebcebe14d3c1238,Web APIs
-web/api/vibration_api,77915a2ad318fb78b1d02a35d6b1de61ea1b1f5f,Web APIs
+web/api/vibration_api,1529219f77173c07df568b8aa55caab4ae1f3cce,Web APIs
 web/api/videocolorspace,d678295b8c67d19354bca1db406af1b6bc8cf1c6,Web APIs
 web/api/videocolorspace/fullrange,fa772db7e9b781ab41d5692c9d70dac423fddb1f,Web APIs
 web/api/videocolorspace/matrix,a2860cf36b422a7367af496b031e45ea091fe03c,Web APIs
