@@ -9164,7 +9164,7 @@ web/api/validitystate/tooshort,null
 web/api/validitystate/typemismatch,null
 web/api/validitystate/valid,null
 web/api/validitystate/valuemissing,null
-web/api/vibration_api,0
+web/api/vibration_api,1
 web/api/videocolorspace,null
 web/api/videocolorspace/fullrange,null
 web/api/videocolorspace/matrix,null
