@@ -399,7 +399,7 @@ glossary/media,0
 glossary/media/audio-visual_presentation,0
 glossary/media/css,0
 glossary/media_query,0
-glossary/memoization,null
+glossary/memoization,0
 glossary/metadata,0
 glossary/method,0
 glossary/microsoft_edge,0
@@ -13134,7 +13134,7 @@ web/javascript/reference/global_objects/regexp/test,1
 web/javascript/reference/global_objects/regexp/tostring,1
 web/javascript/reference/global_objects/regexp/unicode,2
 web/javascript/reference/global_objects/regexp/unicodesets,2
-web/javascript/reference/global_objects/set,6
+web/javascript/reference/global_objects/set,0
 web/javascript/reference/global_objects/set/add,0
 web/javascript/reference/global_objects/set/clear,0
 web/javascript/reference/global_objects/set/delete,0
