@@ -5351,11 +5351,11 @@ web/api/htmlscriptelement/innertext,null
 web/api/htmlscriptelement/integrity,0
 web/api/htmlscriptelement/nomodule,null
 web/api/htmlscriptelement/referrerpolicy,null
-web/api/htmlscriptelement/src,null
+web/api/htmlscriptelement/src,0
 web/api/htmlscriptelement/supports_static,null
 web/api/htmlscriptelement/text,0
 web/api/htmlscriptelement/textcontent,null
-web/api/htmlscriptelement/type,null
+web/api/htmlscriptelement/type,0
 web/api/htmlselectedcontentelement,null
 web/api/htmlselectelement,null
 web/api/htmlselectelement/add,null
