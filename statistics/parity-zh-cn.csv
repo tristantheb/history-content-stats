@@ -1975,6 +1975,7 @@ mozilla/firefox/releases/160,null
 mozilla/firefox/releases/161,null
 mozilla/firefox/releases/162,null
 mozilla/firefox/releases/163,null
+mozilla/firefox/releases/164,null
 mozilla/firefox/releases/17,null
 mozilla/firefox/releases/18,null
 mozilla/firefox/releases/19,null
@@ -7086,13 +7087,9 @@ web/api/pushevent/data,null
 web/api/pushevent/pushevent,null
 web/api/pushmanager,null
 web/api/pushmanager/getsubscription,1
-web/api/pushmanager/haspermission,null
 web/api/pushmanager/permissionstate,null
-web/api/pushmanager/register,null
-web/api/pushmanager/registrations,null
 web/api/pushmanager/subscribe,null
 web/api/pushmanager/supportedcontentencodings_static,null
-web/api/pushmanager/unregister,null
 web/api/pushmessagedata,null
 web/api/pushmessagedata/arraybuffer,null
 web/api/pushmessagedata/blob,null
@@ -11543,7 +11540,7 @@ web/css/reference/values/atan2,null
 web/css/reference/values/attr,9
 web/css/reference/values/axis,null
 web/css/reference/values/baseline-position,3
-web/css/reference/values/basic-shape,12
+web/css/reference/values/basic-shape,13
 web/css/reference/values/basic-shape/circle,9
 web/css/reference/values/basic-shape/ellipse,8
 web/css/reference/values/basic-shape/inset,5

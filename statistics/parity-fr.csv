@@ -1897,7 +1897,7 @@ mozilla/add-ons/webextensions/working_with_the_tabs_api,null
 mozilla/add-ons/webextensions/your_first_webextension,null
 mozilla/add-ons/webextensions/your_second_webextension,8
 mozilla/firefox,0
-mozilla/firefox/experimental_features,28
+mozilla/firefox/experimental_features,29
 mozilla/firefox/releases,0
 mozilla/firefox/releases/1.5,0
 mozilla/firefox/releases/1.5/changing_the_priority_of_http_requests,0
@@ -1972,9 +1972,10 @@ mozilla/firefox/releases/158,0
 mozilla/firefox/releases/159,0
 mozilla/firefox/releases/16,0
 mozilla/firefox/releases/160,0
-mozilla/firefox/releases/161,0
-mozilla/firefox/releases/162,null
+mozilla/firefox/releases/161,1
+mozilla/firefox/releases/162,2
 mozilla/firefox/releases/163,null
+mozilla/firefox/releases/164,null
 mozilla/firefox/releases/17,0
 mozilla/firefox/releases/18,0
 mozilla/firefox/releases/19,0
@@ -2028,7 +2029,7 @@ mozilla/firefox/releases/4/the_add-on_bar,0
 mozilla/firefox/releases/4/updating_extensions_for_firefox_4,0
 mozilla/firefox/releases/40,0
 mozilla/firefox/releases/41,0
-mozilla/firefox/releases/42,0
+mozilla/firefox/releases/42,1
 mozilla/firefox/releases/43,0
 mozilla/firefox/releases/44,null
 mozilla/firefox/releases/45,null
@@ -7084,15 +7085,11 @@ web/api/push_api/best_practices,null
 web/api/pushevent,null
 web/api/pushevent/data,null
 web/api/pushevent/pushevent,null
-web/api/pushmanager,6
+web/api/pushmanager,7
 web/api/pushmanager/getsubscription,3
-web/api/pushmanager/haspermission,null
 web/api/pushmanager/permissionstate,4
-web/api/pushmanager/register,null
-web/api/pushmanager/registrations,null
 web/api/pushmanager/subscribe,6
 web/api/pushmanager/supportedcontentencodings_static,6
-web/api/pushmanager/unregister,null
 web/api/pushmessagedata,null
 web/api/pushmessagedata/arraybuffer,null
 web/api/pushmessagedata/blob,null
@@ -11543,7 +11540,7 @@ web/css/reference/values/atan2,0
 web/css/reference/values/attr,1
 web/css/reference/values/axis,1
 web/css/reference/values/baseline-position,2
-web/css/reference/values/basic-shape,1
+web/css/reference/values/basic-shape,2
 web/css/reference/values/basic-shape/circle,1
 web/css/reference/values/basic-shape/ellipse,0
 web/css/reference/values/basic-shape/inset,0
@@ -12085,7 +12082,7 @@ web/http/reference/headers/content-security-policy/prefetch-src,0
 web/http/reference/headers/content-security-policy/report-to,0
 web/http/reference/headers/content-security-policy/report-uri,0
 web/http/reference/headers/content-security-policy/require-trusted-types-for,0
-web/http/reference/headers/content-security-policy/sandbox,0
+web/http/reference/headers/content-security-policy/sandbox,1
 web/http/reference/headers/content-security-policy/script-src,0
 web/http/reference/headers/content-security-policy/script-src-attr,0
 web/http/reference/headers/content-security-policy/script-src-elem,0
@@ -14252,7 +14249,7 @@ web/uri/reference/fragment/text_fragments,1
 web/uri/reference/path,0
 web/uri/reference/query,0
 web/uri/reference/schemes,0
-web/uri/reference/schemes/blob,0
+web/uri/reference/schemes/blob,1
 web/uri/reference/schemes/data,0
 web/uri/reference/schemes/javascript,1
 web/uri/reference/schemes/resource,0

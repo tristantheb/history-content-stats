@@ -1897,7 +1897,7 @@ mozilla/add-ons/webextensions/working_with_the_tabs_api,null
 mozilla/add-ons/webextensions/your_first_webextension,0
 mozilla/add-ons/webextensions/your_second_webextension,0
 mozilla/firefox,0
-mozilla/firefox/experimental_features,0
+mozilla/firefox/experimental_features,1
 mozilla/firefox/releases,0
 mozilla/firefox/releases/1.5,0
 mozilla/firefox/releases/1.5/changing_the_priority_of_http_requests,0
@@ -1972,9 +1972,10 @@ mozilla/firefox/releases/158,1
 mozilla/firefox/releases/159,0
 mozilla/firefox/releases/16,1
 mozilla/firefox/releases/160,0
-mozilla/firefox/releases/161,0
+mozilla/firefox/releases/161,1
 mozilla/firefox/releases/162,null
 mozilla/firefox/releases/163,null
+mozilla/firefox/releases/164,null
 mozilla/firefox/releases/17,0
 mozilla/firefox/releases/18,0
 mozilla/firefox/releases/19,0
@@ -2028,7 +2029,7 @@ mozilla/firefox/releases/4/the_add-on_bar,null
 mozilla/firefox/releases/4/updating_extensions_for_firefox_4,null
 mozilla/firefox/releases/40,1
 mozilla/firefox/releases/41,null
-mozilla/firefox/releases/42,0
+mozilla/firefox/releases/42,1
 mozilla/firefox/releases/43,null
 mozilla/firefox/releases/44,11
 mozilla/firefox/releases/45,null
@@ -7084,15 +7085,11 @@ web/api/push_api/best_practices,0
 web/api/pushevent,2
 web/api/pushevent/data,3
 web/api/pushevent/pushevent,0
-web/api/pushmanager,6
+web/api/pushmanager,7
 web/api/pushmanager/getsubscription,3
-web/api/pushmanager/haspermission,4
 web/api/pushmanager/permissionstate,4
-web/api/pushmanager/register,5
-web/api/pushmanager/registrations,4
 web/api/pushmanager/subscribe,6
 web/api/pushmanager/supportedcontentencodings_static,4
-web/api/pushmanager/unregister,2
 web/api/pushmessagedata,5
 web/api/pushmessagedata/arraybuffer,2
 web/api/pushmessagedata/blob,2
@@ -9021,7 +9018,7 @@ web/api/trustedtypepolicy/createscript,0
 web/api/trustedtypepolicy/createscripturl,0
 web/api/trustedtypepolicy/name,0
 web/api/trustedtypepolicyfactory,0
-web/api/trustedtypepolicyfactory/createpolicy,0
+web/api/trustedtypepolicyfactory/createpolicy,1
 web/api/trustedtypepolicyfactory/defaultpolicy,0
 web/api/trustedtypepolicyfactory/emptyhtml,0
 web/api/trustedtypepolicyfactory/emptyscript,0
@@ -11543,7 +11540,7 @@ web/css/reference/values/atan2,1
 web/css/reference/values/attr,1
 web/css/reference/values/axis,2
 web/css/reference/values/baseline-position,3
-web/css/reference/values/basic-shape,1
+web/css/reference/values/basic-shape,2
 web/css/reference/values/basic-shape/circle,5
 web/css/reference/values/basic-shape/ellipse,4
 web/css/reference/values/basic-shape/inset,1
@@ -12085,7 +12082,7 @@ web/http/reference/headers/content-security-policy/prefetch-src,4
 web/http/reference/headers/content-security-policy/report-to,3
 web/http/reference/headers/content-security-policy/report-uri,0
 web/http/reference/headers/content-security-policy/require-trusted-types-for,4
-web/http/reference/headers/content-security-policy/sandbox,0
+web/http/reference/headers/content-security-policy/sandbox,1
 web/http/reference/headers/content-security-policy/script-src,1
 web/http/reference/headers/content-security-policy/script-src-attr,4
 web/http/reference/headers/content-security-policy/script-src-elem,3
@@ -14252,7 +14249,7 @@ web/uri/reference/fragment/text_fragments,1
 web/uri/reference/path,1
 web/uri/reference/query,0
 web/uri/reference/schemes,0
-web/uri/reference/schemes/blob,0
+web/uri/reference/schemes/blob,1
 web/uri/reference/schemes/data,0
 web/uri/reference/schemes/javascript,0
 web/uri/reference/schemes/resource,0
