@@ -796,7 +796,7 @@ learn_web_development/core/structuring_content/html_video_and_audio,null
 learn_web_development/core/structuring_content/including_vector_graphics_in_html,0
 learn_web_development/core/structuring_content/lists,5
 learn_web_development/core/structuring_content/marking_up_a_letter,null
-learn_web_development/core/structuring_content/planet_data_table,0
+learn_web_development/core/structuring_content/planet_data_table,1
 learn_web_development/core/structuring_content/splash_page,null
 learn_web_development/core/structuring_content/structuring_a_page_of_content,null
 learn_web_development/core/structuring_content/structuring_documents,0
@@ -1108,7 +1108,7 @@ mdn/writing_guidelines/page_structures/page_types/javascript_static_accessor_pro
 mdn/writing_guidelines/page_structures/page_types/javascript_static_data_property_page_template,0
 mdn/writing_guidelines/page_structures/page_types/javascript_static_method_page_template,0
 mdn/writing_guidelines/page_structures/page_types/page_type_key,0
-mdn/writing_guidelines/page_structures/page_types/svg_element_page_template,0
+mdn/writing_guidelines/page_structures/page_types/svg_element_page_template,1
 mdn/writing_guidelines/page_structures/polyfills,0
 mdn/writing_guidelines/page_structures/sidebars,0
 mdn/writing_guidelines/page_structures/specification_tables,0
@@ -10437,7 +10437,7 @@ web/css/guides/animation_triggers/using_scroll-triggered_animations,null
 web/css/guides/animations,10
 web/css/guides/animations/animatable_properties,null
 web/css/guides/animations/using,null
-web/css/guides/backgrounds_and_borders,6
+web/css/guides/backgrounds_and_borders,7
 web/css/guides/backgrounds_and_borders/border-image_generator,null
 web/css/guides/backgrounds_and_borders/border-radius_generator,null
 web/css/guides/backgrounds_and_borders/box-shadow_generator,0
@@ -10823,8 +10823,6 @@ web/css/reference/properties/background-position,null
 web/css/reference/properties/background-position-x,null
 web/css/reference/properties/background-position-y,null
 web/css/reference/properties/background-repeat,null
-web/css/reference/properties/background-repeat-x,null
-web/css/reference/properties/background-repeat-y,null
 web/css/reference/properties/background-size,null
 web/css/reference/properties/baseline-shift,null
 web/css/reference/properties/baseline-source,null
@@ -11833,7 +11831,7 @@ web/html/reference/elements/hr,null
 web/html/reference/elements/html,null
 web/html/reference/elements/i,null
 web/html/reference/elements/iframe,null
-web/html/reference/elements/img,1
+web/html/reference/elements/img,2
 web/html/reference/elements/input,4
 web/html/reference/elements/input/button,null
 web/html/reference/elements/input/checkbox,2

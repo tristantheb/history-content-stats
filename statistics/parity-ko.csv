@@ -703,7 +703,7 @@ learn_web_development/changelog,null
 learn_web_development/core,null
 learn_web_development/core/accessibility,9
 learn_web_development/core/accessibility/accessibility_troubleshooting,null
-learn_web_development/core/accessibility/css_and_javascript,12
+learn_web_development/core/accessibility/css_and_javascript,13
 learn_web_development/core/accessibility/html,19
 learn_web_development/core/accessibility/mobile,null
 learn_web_development/core/accessibility/multimedia,null
@@ -796,7 +796,7 @@ learn_web_development/core/structuring_content/html_video_and_audio,null
 learn_web_development/core/structuring_content/including_vector_graphics_in_html,12
 learn_web_development/core/structuring_content/lists,null
 learn_web_development/core/structuring_content/marking_up_a_letter,11
-learn_web_development/core/structuring_content/planet_data_table,10
+learn_web_development/core/structuring_content/planet_data_table,11
 learn_web_development/core/structuring_content/splash_page,null
 learn_web_development/core/structuring_content/structuring_a_page_of_content,10
 learn_web_development/core/structuring_content/structuring_documents,null
@@ -10823,8 +10823,6 @@ web/css/reference/properties/background-position,null
 web/css/reference/properties/background-position-x,null
 web/css/reference/properties/background-position-y,null
 web/css/reference/properties/background-repeat,null
-web/css/reference/properties/background-repeat-x,null
-web/css/reference/properties/background-repeat-y,null
 web/css/reference/properties/background-size,null
 web/css/reference/properties/baseline-shift,null
 web/css/reference/properties/baseline-source,null
