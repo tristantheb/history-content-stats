@@ -1897,7 +1897,7 @@ mozilla/add-ons/webextensions/working_with_the_tabs_api,3116241f515352d336d2edb4
 mozilla/add-ons/webextensions/your_first_webextension,3116241f515352d336d2edb460cebfe99d43aea7,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/your_second_webextension,3116241f515352d336d2edb460cebfe99d43aea7,Mozilla|Firefox Add-ons
 mozilla/firefox,7b8768d410a281446b0b95627c531d852e624353,Mozilla|Firefox
-mozilla/firefox/experimental_features,aba461489f7940803cdec6297933a0ae3f8dfc88,Mozilla|Firefox
+mozilla/firefox/experimental_features,086dcd5dbb2fc733a1afc1f1b0f76d931a5f655f,Mozilla|Firefox
 mozilla/firefox/releases,1d3d0c10ebf5c8c55f75b9adce74d1e5001866c6,Mozilla|Firefox|Versions
 mozilla/firefox/releases/1.5,85fccefc8066bd49af4ddafc12c77f35265c7e2d,Mozilla|Firefox|Versions
 mozilla/firefox/releases/1.5/changing_the_priority_of_http_requests,594ae0d4ffb6326a9529fe366d30ca633309ee30,Mozilla|Firefox|Versions
@@ -1972,9 +1972,10 @@ mozilla/firefox/releases/158,521fe7795f4dbfa723d800a94884d7608fa0e17e,Mozilla|Fi
 mozilla/firefox/releases/159,4bf4746470a4d0bd53e4ae7d320849d0c912bb10,Mozilla|Firefox|Versions
 mozilla/firefox/releases/16,e3a2272d272f21ea38e5fff9bd6ccec2d0dfb1a8,Mozilla|Firefox|Versions
 mozilla/firefox/releases/160,5b678632840c829c7f0ac157372e46cfcb60bc91,Mozilla|Firefox|Versions
-mozilla/firefox/releases/161,5b678632840c829c7f0ac157372e46cfcb60bc91,Mozilla|Firefox|Versions
-mozilla/firefox/releases/162,2d857648b2a6a457446df4e018abfd5f8034dcca,Mozilla|Firefox|Versions
-mozilla/firefox/releases/163,5b678632840c829c7f0ac157372e46cfcb60bc91,Mozilla|Firefox|Versions
+mozilla/firefox/releases/161,162155a37a57fc2ac6fab1f70d51ecd2d7e0b53d,Mozilla|Firefox|Versions
+mozilla/firefox/releases/162,98651aec08a35b2f17d34d2f7b6797c00d303e3a,Mozilla|Firefox|Versions
+mozilla/firefox/releases/163,162155a37a57fc2ac6fab1f70d51ecd2d7e0b53d,Mozilla|Firefox|Versions
+mozilla/firefox/releases/164,162155a37a57fc2ac6fab1f70d51ecd2d7e0b53d,Mozilla|Firefox|Versions
 mozilla/firefox/releases/17,83f4e64da466670c3700110da364546253eae127,Mozilla|Firefox|Versions
 mozilla/firefox/releases/18,83f4e64da466670c3700110da364546253eae127,Mozilla|Firefox|Versions
 mozilla/firefox/releases/19,83f4e64da466670c3700110da364546253eae127,Mozilla|Firefox|Versions
@@ -2028,7 +2029,7 @@ mozilla/firefox/releases/4/the_add-on_bar,1d3d0c10ebf5c8c55f75b9adce74d1e5001866
 mozilla/firefox/releases/4/updating_extensions_for_firefox_4,e3a2272d272f21ea38e5fff9bd6ccec2d0dfb1a8,Mozilla|Firefox|Versions
 mozilla/firefox/releases/40,1ddd95504b4507beeda0f08bd772eb167922b86a,Mozilla|Firefox|Versions
 mozilla/firefox/releases/41,56f3d7018159127dbe92842413fb45d0aa7e8193,Mozilla|Firefox|Versions
-mozilla/firefox/releases/42,83f4e64da466670c3700110da364546253eae127,Mozilla|Firefox|Versions
+mozilla/firefox/releases/42,7e06373508609bf607639a2c63b70c7cf215b186,Mozilla|Firefox|Versions
 mozilla/firefox/releases/43,83f4e64da466670c3700110da364546253eae127,Mozilla|Firefox|Versions
 mozilla/firefox/releases/44,1ddd95504b4507beeda0f08bd772eb167922b86a,Mozilla|Firefox|Versions
 mozilla/firefox/releases/45,f0179562ad8e2a4dd1f0916c529792198d7e06b2,Mozilla|Firefox|Versions
@@ -7084,15 +7085,11 @@ web/api/push_api/best_practices,b0870830e4c02596ca6c501f8f8b468a917eafc2,Web API
 web/api/pushevent,3a91caa0ebbc5131ed75afe0e5168cd5bffc0976,Web APIs
 web/api/pushevent/data,3a91caa0ebbc5131ed75afe0e5168cd5bffc0976,Web APIs
 web/api/pushevent/pushevent,3a91caa0ebbc5131ed75afe0e5168cd5bffc0976,Web APIs
-web/api/pushmanager,4ccd81240a6d531962fab92886631885a90bfa3c,Web APIs
+web/api/pushmanager,7e06373508609bf607639a2c63b70c7cf215b186,Web APIs
 web/api/pushmanager/getsubscription,306ea44240e8d3019883cca081ac13752edb721a,Web APIs
-web/api/pushmanager/haspermission,ca6052779ddca9f6d99665f12c39aa2d85d85733,Web APIs
 web/api/pushmanager/permissionstate,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
-web/api/pushmanager/register,ca6052779ddca9f6d99665f12c39aa2d85d85733,Web APIs
-web/api/pushmanager/registrations,ca6052779ddca9f6d99665f12c39aa2d85d85733,Web APIs
 web/api/pushmanager/subscribe,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
 web/api/pushmanager/supportedcontentencodings_static,41a472e5bad6c6d2698d6e85c1172909cb102fa1,Web APIs
-web/api/pushmanager/unregister,ca6052779ddca9f6d99665f12c39aa2d85d85733,Web APIs
 web/api/pushmessagedata,de2ef1e9950eebbacdd55f072dfe03014d113bbd,Web APIs
 web/api/pushmessagedata/arraybuffer,3a91caa0ebbc5131ed75afe0e5168cd5bffc0976,Web APIs
 web/api/pushmessagedata/blob,3a91caa0ebbc5131ed75afe0e5168cd5bffc0976,Web APIs
@@ -9021,7 +9018,7 @@ web/api/trustedtypepolicy/createscript,736da094f1fe86aefb458e5505ad216789b0ba12,
 web/api/trustedtypepolicy/createscripturl,736da094f1fe86aefb458e5505ad216789b0ba12,Web APIs
 web/api/trustedtypepolicy/name,c7d5004cd6c5d5b1318f626425fcb06cb2c6a509,Web APIs
 web/api/trustedtypepolicyfactory,c7d5004cd6c5d5b1318f626425fcb06cb2c6a509,Web APIs
-web/api/trustedtypepolicyfactory/createpolicy,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
+web/api/trustedtypepolicyfactory/createpolicy,7efbaca51434b652347fbec19c2bab59fc747124,Web APIs
 web/api/trustedtypepolicyfactory/defaultpolicy,3ceedbd90089cfb6970c9bf63ff9e6f3801fcbc5,Web APIs
 web/api/trustedtypepolicyfactory/emptyhtml,736da094f1fe86aefb458e5505ad216789b0ba12,Web APIs
 web/api/trustedtypepolicyfactory/emptyscript,736da094f1fe86aefb458e5505ad216789b0ba12,Web APIs
@@ -11543,7 +11540,7 @@ web/css/reference/values/atan2,daa035392f8466e6d75f290d9ffa4317adca4070,CSS|Valu
 web/css/reference/values/attr,7cabe7010a0ccfcf587ddac1571963eba102090d,CSS|Values
 web/css/reference/values/axis,64a068c0ea4aa7ae56c85a213d59925c2142c178,CSS|Values
 web/css/reference/values/baseline-position,aa92eb0b957d1e2a477faa21add93a5eb8c0ddc4,CSS|Values
-web/css/reference/values/basic-shape,80519fd50bee50a8d043706712c0b124e951384a,CSS|Values
+web/css/reference/values/basic-shape,c0a8c118b7568a1287ae9ded602032d602d2359e,CSS|Values
 web/css/reference/values/basic-shape/circle,fd1c7246843187a9f7c126991d18be6feb829267,CSS|Values
 web/css/reference/values/basic-shape/ellipse,30e0adab23668217555b7ed37df7e6e61b002bf3,CSS|Values
 web/css/reference/values/basic-shape/inset,cd0970bc03cf30a9a8089954cc542a17dbe9eba3,CSS|Values
@@ -12085,7 +12082,7 @@ web/http/reference/headers/content-security-policy/prefetch-src,ca6052779ddca9f6
 web/http/reference/headers/content-security-policy/report-to,6720d579bd658f02c56363805e97e69f93dc79f1,HTTP|Headers
 web/http/reference/headers/content-security-policy/report-uri,8f567ac62deb241e61b525d36088d626fc6a8a84,HTTP|Headers
 web/http/reference/headers/content-security-policy/require-trusted-types-for,ecd02ce48a6a6076e244396747a1d31eb4d9747a,HTTP|Headers
-web/http/reference/headers/content-security-policy/sandbox,ca26363fcc6fc861103d40ac0205e5c5b79eb2fa,HTTP|Headers
+web/http/reference/headers/content-security-policy/sandbox,85628e2c72ae955d7f2d4f42b5fce8534da77d5a,HTTP|Headers
 web/http/reference/headers/content-security-policy/script-src,ad01ed9218be15d7aeaa0666ec0bc2a2d17f3574,HTTP|Headers
 web/http/reference/headers/content-security-policy/script-src-attr,aff319cd81d10cfda31b13adb3263deafb284b20,HTTP|Headers
 web/http/reference/headers/content-security-policy/script-src-elem,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Headers
@@ -14252,7 +14249,7 @@ web/uri/reference/fragment/text_fragments,0ab30893d12c3217f2d57d5b3c68d3a11c6428
 web/uri/reference/path,87ca9db1ebe56eb20c1f20b91fca43955d8f0e26,URI
 web/uri/reference/query,87ca9db1ebe56eb20c1f20b91fca43955d8f0e26,URI
 web/uri/reference/schemes,a4c63d2855b2f557e7d1ee821dee65011d569a41,URI
-web/uri/reference/schemes/blob,a4c63d2855b2f557e7d1ee821dee65011d569a41,URI
+web/uri/reference/schemes/blob,d03614fe98630cafaed2f89463a7be2dca5da32b,URI
 web/uri/reference/schemes/data,c8b64fbd9beeee79caa5e3f0e8a47f02033e7c0d,URI
 web/uri/reference/schemes/javascript,a4c63d2855b2f557e7d1ee821dee65011d569a41,URI
 web/uri/reference/schemes/resource,a4c63d2855b2f557e7d1ee821dee65011d569a41,URI
