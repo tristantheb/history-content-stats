@@ -599,7 +599,7 @@ glossary/state_machine,0
 glossary/statement,0
 glossary/static_method,0
 glossary/static_typing,0
-glossary/sticky_activation,0
+glossary/sticky_activation,1
 glossary/strict_mode,0
 glossary/string,0
 glossary/stringifier,0
@@ -1897,7 +1897,7 @@ mozilla/add-ons/webextensions/working_with_the_tabs_api,null
 mozilla/add-ons/webextensions/your_first_webextension,null
 mozilla/add-ons/webextensions/your_second_webextension,8
 mozilla/firefox,0
-mozilla/firefox/experimental_features,29
+mozilla/firefox/experimental_features,30
 mozilla/firefox/releases,0
 mozilla/firefox/releases/1.5,0
 mozilla/firefox/releases/1.5/changing_the_priority_of_http_requests,0
@@ -1973,7 +1973,7 @@ mozilla/firefox/releases/159,0
 mozilla/firefox/releases/16,0
 mozilla/firefox/releases/160,0
 mozilla/firefox/releases/161,1
-mozilla/firefox/releases/162,2
+mozilla/firefox/releases/162,4
 mozilla/firefox/releases/163,null
 mozilla/firefox/releases/164,null
 mozilla/firefox/releases/17,0
@@ -5184,7 +5184,7 @@ web/api/htmlmapelement,0
 web/api/htmlmapelement/areas,0
 web/api/htmlmapelement/name,0
 web/api/htmlmarqueeelement,0
-web/api/htmlmediaelement,1
+web/api/htmlmediaelement,2
 web/api/htmlmediaelement/abort_event,1
 web/api/htmlmediaelement/addtexttrack,0
 web/api/htmlmediaelement/audiotracks,0
@@ -5241,7 +5241,6 @@ web/api/htmlmediaelement/seekable,0
 web/api/htmlmediaelement/seeked_event,1
 web/api/htmlmediaelement/seeking,0
 web/api/htmlmediaelement/seeking_event,1
-web/api/htmlmediaelement/seektonextframe,0
 web/api/htmlmediaelement/setmediakeys,0
 web/api/htmlmediaelement/setsinkid,0
 web/api/htmlmediaelement/sinkid,0
@@ -7579,7 +7578,7 @@ web/api/rtcpeerconnection/removestream,null
 web/api/rtcpeerconnection/removestream_event,null
 web/api/rtcpeerconnection/removetrack,null
 web/api/rtcpeerconnection/restartice,null
-web/api/rtcpeerconnection/rtcpeerconnection,5
+web/api/rtcpeerconnection/rtcpeerconnection,6
 web/api/rtcpeerconnection/sctp,null
 web/api/rtcpeerconnection/setconfiguration,null
 web/api/rtcpeerconnection/setidentityprovider,null
@@ -11183,7 +11182,7 @@ web/css/reference/properties/position-try-fallbacks,0
 web/css/reference/properties/position-try-order,0
 web/css/reference/properties/position-visibility,1
 web/css/reference/properties/print-color-adjust,0
-web/css/reference/properties/quotes,0
+web/css/reference/properties/quotes,1
 web/css/reference/properties/r,0
 web/css/reference/properties/reading-flow,0
 web/css/reference/properties/reading-order,0

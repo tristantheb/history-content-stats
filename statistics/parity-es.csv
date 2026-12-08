@@ -5184,7 +5184,7 @@ web/api/htmlmapelement,null
 web/api/htmlmapelement/areas,null
 web/api/htmlmapelement/name,null
 web/api/htmlmarqueeelement,null
-web/api/htmlmediaelement,1
+web/api/htmlmediaelement,2
 web/api/htmlmediaelement/abort_event,null
 web/api/htmlmediaelement/addtexttrack,null
 web/api/htmlmediaelement/audiotracks,null
@@ -5241,7 +5241,6 @@ web/api/htmlmediaelement/seekable,null
 web/api/htmlmediaelement/seeked_event,null
 web/api/htmlmediaelement/seeking,null
 web/api/htmlmediaelement/seeking_event,null
-web/api/htmlmediaelement/seektonextframe,null
 web/api/htmlmediaelement/setmediakeys,null
 web/api/htmlmediaelement/setsinkid,null
 web/api/htmlmediaelement/sinkid,null

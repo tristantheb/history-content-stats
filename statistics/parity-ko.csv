@@ -599,7 +599,7 @@ glossary/state_machine,1
 glossary/statement,2
 glossary/static_method,3
 glossary/static_typing,1
-glossary/sticky_activation,4
+glossary/sticky_activation,5
 glossary/strict_mode,2
 glossary/string,null
 glossary/stringifier,2
@@ -5241,7 +5241,6 @@ web/api/htmlmediaelement/seekable,5
 web/api/htmlmediaelement/seeked_event,null
 web/api/htmlmediaelement/seeking,null
 web/api/htmlmediaelement/seeking_event,null
-web/api/htmlmediaelement/seektonextframe,null
 web/api/htmlmediaelement/setmediakeys,null
 web/api/htmlmediaelement/setsinkid,null
 web/api/htmlmediaelement/sinkid,null
@@ -13915,7 +13914,7 @@ web/security/defenses/secure_contexts,5
 web/security/defenses/secure_contexts/features_restricted_to_secure_contexts,3
 web/security/defenses/subresource_integrity,4
 web/security/defenses/transport_layer_security,4
-web/security/defenses/user_activation,6
+web/security/defenses/user_activation,7
 web/security/practical_implementation_guides,7
 web/security/practical_implementation_guides/cookies,null
 web/security/practical_implementation_guides/corp,null
