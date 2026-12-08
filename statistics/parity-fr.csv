@@ -164,6 +164,7 @@ glossary/compile,0
 glossary/compile_time,0
 glossary/composite_operation,0
 glossary/compression_dictionary_transport,0
+glossary/computationally_independent,null
 glossary/computer_programming,0
 glossary/conditional,0
 glossary/constant,0
@@ -1897,7 +1898,7 @@ mozilla/add-ons/webextensions/working_with_the_tabs_api,null
 mozilla/add-ons/webextensions/your_first_webextension,null
 mozilla/add-ons/webextensions/your_second_webextension,8
 mozilla/firefox,0
-mozilla/firefox/experimental_features,30
+mozilla/firefox/experimental_features,32
 mozilla/firefox/releases,0
 mozilla/firefox/releases/1.5,0
 mozilla/firefox/releases/1.5/changing_the_priority_of_http_requests,0
@@ -1973,7 +1974,7 @@ mozilla/firefox/releases/159,0
 mozilla/firefox/releases/16,0
 mozilla/firefox/releases/160,0
 mozilla/firefox/releases/161,1
-mozilla/firefox/releases/162,4
+mozilla/firefox/releases/162,7
 mozilla/firefox/releases/163,null
 mozilla/firefox/releases/164,null
 mozilla/firefox/releases/17,0
@@ -10749,7 +10750,7 @@ web/css/reference/at-rules/@page/size,0
 web/css/reference/at-rules/@position-try,0
 web/css/reference/at-rules/@property,0
 web/css/reference/at-rules/@property/inherits,0
-web/css/reference/at-rules/@property/initial-value,0
+web/css/reference/at-rules/@property/initial-value,1
 web/css/reference/at-rules/@property/syntax,0
 web/css/reference/at-rules/@scope,0
 web/css/reference/at-rules/@starting-style,1
@@ -11656,7 +11657,7 @@ web/css/reference/values/position-area_value,0
 web/css/reference/values/position_value,0
 web/css/reference/values/pow,0
 web/css/reference/values/progress,1
-web/css/reference/values/random,8
+web/css/reference/values/random,9
 web/css/reference/values/random-item,null
 web/css/reference/values/random-key,null
 web/css/reference/values/ratio,0
