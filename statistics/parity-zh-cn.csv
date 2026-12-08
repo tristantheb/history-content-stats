@@ -599,7 +599,7 @@ glossary/state_machine,1
 glossary/statement,2
 glossary/static_method,2
 glossary/static_typing,1
-glossary/sticky_activation,4
+glossary/sticky_activation,5
 glossary/strict_mode,1
 glossary/string,2
 glossary/stringifier,1
@@ -2912,9 +2912,9 @@ web/api/clients/matchall,null
 web/api/clients/openwindow,null
 web/api/clipboard,4
 web/api/clipboard/clipboardchange_event,null
-web/api/clipboard/read,5
+web/api/clipboard/read,6
 web/api/clipboard/readtext,1
-web/api/clipboard/write,4
+web/api/clipboard/write,5
 web/api/clipboard/writetext,1
 web/api/clipboard_api,null
 web/api/clipboardchangeevent,null
@@ -5241,7 +5241,6 @@ web/api/htmlmediaelement/seekable,null
 web/api/htmlmediaelement/seeked_event,null
 web/api/htmlmediaelement/seeking,0
 web/api/htmlmediaelement/seeking_event,null
-web/api/htmlmediaelement/seektonextframe,null
 web/api/htmlmediaelement/setmediakeys,null
 web/api/htmlmediaelement/setsinkid,2
 web/api/htmlmediaelement/sinkid,2
@@ -9146,8 +9145,8 @@ web/api/usbisochronousouttransferresult,null
 web/api/usbouttransferresult,null
 web/api/user-agent_client_hints_api,2
 web/api/user_preferences_api,null
-web/api/useractivation,1
-web/api/useractivation/hasbeenactive,1
+web/api/useractivation,2
+web/api/useractivation/hasbeenactive,2
 web/api/useractivation/isactive,1
 web/api/validitystate,null
 web/api/validitystate/badinput,null

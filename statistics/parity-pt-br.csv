@@ -5241,7 +5241,6 @@ web/api/htmlmediaelement/seekable,null
 web/api/htmlmediaelement/seeked_event,null
 web/api/htmlmediaelement/seeking,null
 web/api/htmlmediaelement/seeking_event,null
-web/api/htmlmediaelement/seektonextframe,null
 web/api/htmlmediaelement/setmediakeys,null
 web/api/htmlmediaelement/setsinkid,null
 web/api/htmlmediaelement/sinkid,null
