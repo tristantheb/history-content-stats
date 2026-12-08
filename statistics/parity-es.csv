@@ -6194,7 +6194,7 @@ web/api/midiport/type,null
 web/api/midiport/version,null
 web/api/mimetype,null
 web/api/mimetypearray,null
-web/api/mouseevent,9
+web/api/mouseevent,10
 web/api/mouseevent/altkey,null
 web/api/mouseevent/button,null
 web/api/mouseevent/buttons,null
@@ -11755,7 +11755,7 @@ web/html/reference/attributes/multiple,null
 web/html/reference/attributes/pattern,null
 web/html/reference/attributes/placeholder,null
 web/html/reference/attributes/readonly,null
-web/html/reference/attributes/rel,2
+web/html/reference/attributes/rel,3
 web/html/reference/attributes/rel/alternate_stylesheet,null
 web/html/reference/attributes/rel/compression-dictionary,null
 web/html/reference/attributes/rel/dns-prefetch,null

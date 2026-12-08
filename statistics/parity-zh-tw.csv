@@ -12026,7 +12026,7 @@ web/http/reference,null
 web/http/reference/headers,null
 web/http/reference/headers/accept,2
 web/http/reference/headers/accept-ch,3
-web/http/reference/headers/accept-encoding,2
+web/http/reference/headers/accept-encoding,3
 web/http/reference/headers/accept-language,0
 web/http/reference/headers/accept-patch,3
 web/http/reference/headers/accept-post,3

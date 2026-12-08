@@ -716,7 +716,7 @@ learn_web_development/core/accessibility/wai-aria_basics,3
 learn_web_development/core/accessibility/what_is_accessibility,3
 learn_web_development/core/css_layout,0
 learn_web_development/core/css_layout/flexbox,1
-learn_web_development/core/css_layout/floats,0
+learn_web_development/core/css_layout/floats,1
 learn_web_development/core/css_layout/fundamental_layout_comprehension,2
 learn_web_development/core/css_layout/grids,3
 learn_web_development/core/css_layout/introduction,0
@@ -724,7 +724,7 @@ learn_web_development/core/css_layout/legacy_layout_methods,3
 learn_web_development/core/css_layout/media_queries,2
 learn_web_development/core/css_layout/mobile-first_challenge,2
 learn_web_development/core/css_layout/multiple-column_layout,3
-learn_web_development/core/css_layout/positioning,2
+learn_web_development/core/css_layout/positioning,3
 learn_web_development/core/css_layout/practical_positioning_examples,1
 learn_web_development/core/css_layout/responsive_design,2
 learn_web_development/core/css_layout/supporting_older_browsers,0
@@ -2295,11 +2295,11 @@ web/api/abortsignal/throwifaborted,1
 web/api/abortsignal/timeout_static,1
 web/api/absoluteorientationsensor,3
 web/api/absoluteorientationsensor/absoluteorientationsensor,2
-web/api/abstractrange,0
+web/api/abstractrange,1
 web/api/abstractrange/collapsed,0
-web/api/abstractrange/endcontainer,0
+web/api/abstractrange/endcontainer,1
 web/api/abstractrange/endoffset,1
-web/api/abstractrange/startcontainer,0
+web/api/abstractrange/startcontainer,1
 web/api/abstractrange/startoffset,0
 web/api/accelerometer,3
 web/api/accelerometer/accelerometer,3
@@ -2527,7 +2527,7 @@ web/api/audiotracklist/change_event,4
 web/api/audiotracklist/gettrackbyid,3
 web/api/audiotracklist/length,0
 web/api/audiotracklist/removetrack_event,6
-web/api/audioworklet,2
+web/api/audioworklet,3
 web/api/audioworklet/port,null
 web/api/audioworkletglobalscope,3
 web/api/audioworkletglobalscope/currentframe,1
@@ -4429,7 +4429,7 @@ web/api/fullscreen_api/guide,2
 web/api/gainnode,0
 web/api/gainnode/gain,1
 web/api/gainnode/gainnode,3
-web/api/gamepad,5
+web/api/gamepad,6
 web/api/gamepad/axes,4
 web/api/gamepad/buttons,6
 web/api/gamepad/connected,3
@@ -4457,7 +4457,7 @@ web/api/gamepadhapticactuator/playeffect,null
 web/api/gamepadhapticactuator/pulse,null
 web/api/gamepadhapticactuator/reset,null
 web/api/gamepadhapticactuator/type,null
-web/api/gamepadpose,3
+web/api/gamepadpose,4
 web/api/gamepadpose/angularacceleration,1
 web/api/gamepadpose/angularvelocity,1
 web/api/gamepadpose/hasorientation,null
@@ -5314,12 +5314,12 @@ web/api/htmloptionscollection/add,null
 web/api/htmloptionscollection/length,null
 web/api/htmloptionscollection/remove,null
 web/api/htmloptionscollection/selectedindex,null
-web/api/htmloutputelement,0
+web/api/htmloutputelement,1
 web/api/htmloutputelement/checkvalidity,0
 web/api/htmloutputelement/defaultvalue,0
 web/api/htmloutputelement/form,0
 web/api/htmloutputelement/htmlfor,1
-web/api/htmloutputelement/htmloutputelement,0
+web/api/htmloutputelement/htmloutputelement,1
 web/api/htmloutputelement/labels,0
 web/api/htmloutputelement/name,0
 web/api/htmloutputelement/reportvalidity,0
@@ -6194,7 +6194,7 @@ web/api/midiport/type,1
 web/api/midiport/version,1
 web/api/mimetype,null
 web/api/mimetypearray,null
-web/api/mouseevent,8
+web/api/mouseevent,9
 web/api/mouseevent/altkey,1
 web/api/mouseevent/button,4
 web/api/mouseevent/buttons,4
@@ -7728,7 +7728,7 @@ web/api/rtcvideosourcestats/timestamp,null
 web/api/rtcvideosourcestats/trackidentifier,null
 web/api/rtcvideosourcestats/type,null
 web/api/rtcvideosourcestats/width,null
-web/api/sanitizer,1
+web/api/sanitizer,2
 web/api/sanitizer/allowattribute,0
 web/api/sanitizer/allowelement,0
 web/api/sanitizer/allowprocessinginstruction,null
@@ -10596,7 +10596,7 @@ web/css/guides/scroll-driven_animations/timeline_insets,4
 web/css/guides/scroll-driven_animations/timeline_range_names,null
 web/css/guides/scroll-driven_animations/timelines,3
 web/css/guides/scroll_anchoring,0
-web/css/guides/scroll_anchoring/overview,0
+web/css/guides/scroll_anchoring/overview,1
 web/css/guides/scroll_snap,1
 web/css/guides/scroll_snap/basic_concepts,1
 web/css/guides/scroll_snap/using_scroll_snap_events,0
@@ -10683,7 +10683,7 @@ web/css/reference/at-rules/@font-face/font-stretch,1
 web/css/reference/at-rules/@font-face/font-style,2
 web/css/reference/at-rules/@font-face/font-variation-settings,1
 web/css/reference/at-rules/@font-face/font-weight,2
-web/css/reference/at-rules/@font-face/font-width,1
+web/css/reference/at-rules/@font-face/font-width,2
 web/css/reference/at-rules/@font-face/line-gap-override,1
 web/css/reference/at-rules/@font-face/size-adjust,1
 web/css/reference/at-rules/@font-face/src,3
@@ -11040,7 +11040,7 @@ web/css/reference/properties/hanging-punctuation,1
 web/css/reference/properties/height,2
 web/css/reference/properties/hyphenate-character,1
 web/css/reference/properties/hyphenate-limit-chars,0
-web/css/reference/properties/hyphenate-limit-lines,0
+web/css/reference/properties/hyphenate-limit-lines,1
 web/css/reference/properties/hyphens,3
 web/css/reference/properties/image-orientation,2
 web/css/reference/properties/image-rendering,4
@@ -11396,7 +11396,7 @@ web/css/reference/selectors/_colon_fullscreen,0
 web/css/reference/selectors/_colon_future,1
 web/css/reference/selectors/_colon_has,1
 web/css/reference/selectors/_colon_has-slotted,1
-web/css/reference/selectors/_colon_heading,0
+web/css/reference/selectors/_colon_heading,1
 web/css/reference/selectors/_colon_heading_function,0
 web/css/reference/selectors/_colon_host,1
 web/css/reference/selectors/_colon_host-context,2
@@ -11657,7 +11657,7 @@ web/css/reference/values/position_value,1
 web/css/reference/values/pow,0
 web/css/reference/values/progress,0
 web/css/reference/values/random,0
-web/css/reference/values/random-item,0
+web/css/reference/values/random-item,1
 web/css/reference/values/random-key,0
 web/css/reference/values/ratio,1
 web/css/reference/values/ray,1
@@ -11755,9 +11755,9 @@ web/html/reference/attributes/multiple,0
 web/html/reference/attributes/pattern,0
 web/html/reference/attributes/placeholder,0
 web/html/reference/attributes/readonly,0
-web/html/reference/attributes/rel,1
+web/html/reference/attributes/rel,2
 web/html/reference/attributes/rel/alternate_stylesheet,0
-web/html/reference/attributes/rel/compression-dictionary,0
+web/html/reference/attributes/rel/compression-dictionary,1
 web/html/reference/attributes/rel/dns-prefetch,0
 web/html/reference/attributes/rel/manifest,0
 web/html/reference/attributes/rel/me,0
@@ -11900,7 +11900,7 @@ web/html/reference/elements/samp,0
 web/html/reference/elements/script,1
 web/html/reference/elements/script/type,2
 web/html/reference/elements/script/type/importmap,2
-web/html/reference/elements/script/type/speculationrules,5
+web/html/reference/elements/script/type/speculationrules,6
 web/html/reference/elements/search,0
 web/html/reference/elements/section,1
 web/html/reference/elements/select,0
@@ -11980,7 +11980,7 @@ web/http/guides/browser_detection_using_the_user_agent,5
 web/http/guides/caching,5
 web/http/guides/client_hints,4
 web/http/guides/compression,2
-web/http/guides/compression_dictionary_transport,5
+web/http/guides/compression_dictionary_transport,6
 web/http/guides/conditional_requests,1
 web/http/guides/connection_management_in_http_1.x,2
 web/http/guides/content_negotiation,1
@@ -12026,7 +12026,7 @@ web/http/reference,1
 web/http/reference/headers,0
 web/http/reference/headers/accept,1
 web/http/reference/headers/accept-ch,0
-web/http/reference/headers/accept-encoding,1
+web/http/reference/headers/accept-encoding,2
 web/http/reference/headers/accept-language,0
 web/http/reference/headers/accept-patch,1
 web/http/reference/headers/accept-post,1
@@ -12056,7 +12056,7 @@ web/http/reference/headers/connection,0
 web/http/reference/headers/content-digest,0
 web/http/reference/headers/content-disposition,1
 web/http/reference/headers/content-dpr,1
-web/http/reference/headers/content-encoding,0
+web/http/reference/headers/content-encoding,1
 web/http/reference/headers/content-language,0
 web/http/reference/headers/content-length,0
 web/http/reference/headers/content-location,1
@@ -12131,7 +12131,7 @@ web/http/reference/headers/no-vary-search,null
 web/http/reference/headers/observe-browsing-topics,null
 web/http/reference/headers/origin,1
 web/http/reference/headers/origin-agent-cluster,null
-web/http/reference/headers/permissions-policy,6
+web/http/reference/headers/permissions-policy,7
 web/http/reference/headers/permissions-policy-report-only,null
 web/http/reference/headers/permissions-policy/accelerometer,2
 web/http/reference/headers/permissions-policy/ambient-light-sensor,2
@@ -13978,7 +13978,7 @@ web/svg/reference/attribute/diffuseconstant,0
 web/svg/reference/attribute/direction,0
 web/svg/reference/attribute/display,1
 web/svg/reference/attribute/divisor,0
-web/svg/reference/attribute/dominant-baseline,0
+web/svg/reference/attribute/dominant-baseline,1
 web/svg/reference/attribute/download,0
 web/svg/reference/attribute/dur,0
 web/svg/reference/attribute/dx,0
