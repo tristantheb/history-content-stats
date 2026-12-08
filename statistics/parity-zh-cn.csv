@@ -2297,9 +2297,9 @@ web/api/absoluteorientationsensor,null
 web/api/absoluteorientationsensor/absoluteorientationsensor,0
 web/api/abstractrange,null
 web/api/abstractrange/collapsed,1
-web/api/abstractrange/endcontainer,1
+web/api/abstractrange/endcontainer,2
 web/api/abstractrange/endoffset,2
-web/api/abstractrange/startcontainer,1
+web/api/abstractrange/startcontainer,2
 web/api/abstractrange/startoffset,1
 web/api/accelerometer,null
 web/api/accelerometer/accelerometer,null
@@ -3203,11 +3203,11 @@ web/api/cssmathmin/values,4
 web/api/cssmathnegate,null
 web/api/cssmathnegate/cssmathnegate,4
 web/api/cssmathnegate/value,5
-web/api/cssmathproduct,4
-web/api/cssmathproduct/cssmathproduct,3
+web/api/cssmathproduct,5
+web/api/cssmathproduct/cssmathproduct,4
 web/api/cssmathproduct/values,4
 web/api/cssmathsum,null
-web/api/cssmathsum/cssmathsum,3
+web/api/cssmathsum/cssmathsum,4
 web/api/cssmathsum/values,4
 web/api/cssmathvalue,null
 web/api/cssmathvalue/operator,null
@@ -3865,7 +3865,7 @@ web/api/element/ariadescribedbyelements,0
 web/api/element/ariadescription,0
 web/api/element/ariadetailselements,0
 web/api/element/ariadisabled,0
-web/api/element/ariaerrormessageelements,null
+web/api/element/ariaerrormessageelements,0
 web/api/element/ariaexpanded,0
 web/api/element/ariaflowtoelements,null
 web/api/element/ariahaspopup,null
@@ -3936,7 +3936,7 @@ web/api/element/cut_event,null
 web/api/element/dblclick_event,null
 web/api/element/domactivate_event,null
 web/api/element/dommousescroll_event,null
-web/api/element/elementtiming,2
+web/api/element/elementtiming,0
 web/api/element/firstelementchild,0
 web/api/element/focus_event,1
 web/api/element/focusin_event,1
@@ -4451,13 +4451,13 @@ web/api/gamepadbutton/value,null
 web/api/gamepadevent,null
 web/api/gamepadevent/gamepad,null
 web/api/gamepadevent/gamepadevent,null
-web/api/gamepadhapticactuator,7
+web/api/gamepadhapticactuator,8
 web/api/gamepadhapticactuator/effects,null
 web/api/gamepadhapticactuator/playeffect,4
 web/api/gamepadhapticactuator/pulse,3
 web/api/gamepadhapticactuator/reset,null
 web/api/gamepadhapticactuator/type,4
-web/api/gamepadpose,3
+web/api/gamepadpose,4
 web/api/gamepadpose/angularacceleration,null
 web/api/gamepadpose/angularvelocity,null
 web/api/gamepadpose/hasorientation,null
@@ -5207,7 +5207,7 @@ web/api/htmlmediaelement/duration,null
 web/api/htmlmediaelement/durationchange_event,null
 web/api/htmlmediaelement/emptied_event,null
 web/api/htmlmediaelement/encrypted_event,null
-web/api/htmlmediaelement/ended,null
+web/api/htmlmediaelement/ended,0
 web/api/htmlmediaelement/ended_event,null
 web/api/htmlmediaelement/error,null
 web/api/htmlmediaelement/error_event,null
@@ -5229,7 +5229,7 @@ web/api/htmlmediaelement/paused,null
 web/api/htmlmediaelement/play,null
 web/api/htmlmediaelement/play_event,null
 web/api/htmlmediaelement/playbackrate,null
-web/api/htmlmediaelement/played,null
+web/api/htmlmediaelement/played,0
 web/api/htmlmediaelement/playing_event,null
 web/api/htmlmediaelement/preload,null
 web/api/htmlmediaelement/preservespitch,null
@@ -5314,7 +5314,7 @@ web/api/htmloptionscollection/add,null
 web/api/htmloptionscollection/length,null
 web/api/htmloptionscollection/remove,null
 web/api/htmloptionscollection/selectedindex,null
-web/api/htmloutputelement,5
+web/api/htmloutputelement,6
 web/api/htmloutputelement/checkvalidity,null
 web/api/htmloutputelement/defaultvalue,null
 web/api/htmloutputelement/form,null
@@ -7769,7 +7769,7 @@ web/api/screen_capture_api/using_screen_capture,null
 web/api/screen_orientation_api,0
 web/api/screen_wake_lock_api,null
 web/api/screendetailed,null
-web/api/screendetailed/availleft,null
+web/api/screendetailed/availleft,0
 web/api/screendetailed/availtop,null
 web/api/screendetailed/devicepixelratio,null
 web/api/screendetailed/isinternal,null
@@ -10506,7 +10506,7 @@ web/css/guides/flexible_box_layout/aligning_items,null
 web/css/guides/flexible_box_layout/basic_concepts,null
 web/css/guides/flexible_box_layout/controlling_flex_item_ratios,null
 web/css/guides/flexible_box_layout/ordering_items,null
-web/css/guides/flexible_box_layout/relationship_with_other_layout_methods,5
+web/css/guides/flexible_box_layout/relationship_with_other_layout_methods,0
 web/css/guides/flexible_box_layout/use_cases,6
 web/css/guides/flexible_box_layout/wrapping_items,null
 web/css/guides/font_loading,null
@@ -11757,7 +11757,7 @@ web/html/reference/attributes/placeholder,7
 web/html/reference/attributes/readonly,5
 web/html/reference/attributes/rel,null
 web/html/reference/attributes/rel/alternate_stylesheet,3
-web/html/reference/attributes/rel/compression-dictionary,2
+web/html/reference/attributes/rel/compression-dictionary,3
 web/html/reference/attributes/rel/dns-prefetch,2
 web/html/reference/attributes/rel/manifest,1
 web/html/reference/attributes/rel/me,1
@@ -12026,7 +12026,7 @@ web/http/reference,1
 web/http/reference/headers,23
 web/http/reference/headers/accept,1
 web/http/reference/headers/accept-ch,5
-web/http/reference/headers/accept-encoding,6
+web/http/reference/headers/accept-encoding,7
 web/http/reference/headers/accept-language,3
 web/http/reference/headers/accept-patch,6
 web/http/reference/headers/accept-post,5
@@ -12056,7 +12056,7 @@ web/http/reference/headers/connection,null
 web/http/reference/headers/content-digest,13
 web/http/reference/headers/content-disposition,null
 web/http/reference/headers/content-dpr,6
-web/http/reference/headers/content-encoding,6
+web/http/reference/headers/content-encoding,7
 web/http/reference/headers/content-language,5
 web/http/reference/headers/content-length,4
 web/http/reference/headers/content-location,5
@@ -12131,7 +12131,7 @@ web/http/reference/headers/no-vary-search,null
 web/http/reference/headers/observe-browsing-topics,null
 web/http/reference/headers/origin,null
 web/http/reference/headers/origin-agent-cluster,null
-web/http/reference/headers/permissions-policy,5
+web/http/reference/headers/permissions-policy,6
 web/http/reference/headers/permissions-policy-report-only,null
 web/http/reference/headers/permissions-policy/accelerometer,3
 web/http/reference/headers/permissions-policy/ambient-light-sensor,3

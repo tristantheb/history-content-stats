@@ -6194,7 +6194,7 @@ web/api/midiport/type,null
 web/api/midiport/version,null
 web/api/mimetype,null
 web/api/mimetypearray,null
-web/api/mouseevent,10
+web/api/mouseevent,11
 web/api/mouseevent/altkey,null
 web/api/mouseevent/button,null
 web/api/mouseevent/buttons,1

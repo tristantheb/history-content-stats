@@ -716,7 +716,7 @@ learn_web_development/core/accessibility/wai-aria_basics,306f0d17c10c4bfa8179b81
 learn_web_development/core/accessibility/what_is_accessibility,892eb917bee599a9d6cae7d33ed783129dbb39b3,Learn|Core Modules
 learn_web_development/core/css_layout,85fccefc8066bd49af4ddafc12c77f35265c7e2d,Learn|Core Modules
 learn_web_development/core/css_layout/flexbox,c55a38c71a356502e6d3df5e246b6e89f9e83498,Learn|Core Modules
-learn_web_development/core/css_layout/floats,85fccefc8066bd49af4ddafc12c77f35265c7e2d,Learn|Core Modules
+learn_web_development/core/css_layout/floats,43036a83fff41db9f84a7f2e3b4b75203abbbeb0,Learn|Core Modules
 learn_web_development/core/css_layout/fundamental_layout_comprehension,1402df2877308c09ea2aa1460f1c97c634bd7624,Learn|Core Modules
 learn_web_development/core/css_layout/grids,b5ee197a87ea18acbc4dd9544efa8c0e46253785,Learn|Core Modules
 learn_web_development/core/css_layout/introduction,85fccefc8066bd49af4ddafc12c77f35265c7e2d,Learn|Core Modules
@@ -724,7 +724,7 @@ learn_web_development/core/css_layout/legacy_layout_methods,b7e9f482c51817d3a885
 learn_web_development/core/css_layout/media_queries,4c58f4735f986a91bee1b77e336143630df727a2,Learn|Core Modules
 learn_web_development/core/css_layout/mobile-first_challenge,4c58f4735f986a91bee1b77e336143630df727a2,Learn|Core Modules
 learn_web_development/core/css_layout/multiple-column_layout,1a2a5b56a689b441ebf3be91b90f15746c5a5a01,Learn|Core Modules
-learn_web_development/core/css_layout/positioning,1a2a5b56a689b441ebf3be91b90f15746c5a5a01,Learn|Core Modules
+learn_web_development/core/css_layout/positioning,43036a83fff41db9f84a7f2e3b4b75203abbbeb0,Learn|Core Modules
 learn_web_development/core/css_layout/practical_positioning_examples,5658facd7100855113a75ce508ab8d825a4d97b0,Learn|Core Modules
 learn_web_development/core/css_layout/responsive_design,400b4d3d81d0ab35f3cc035234b754ead18faad9,Learn|Core Modules
 learn_web_development/core/css_layout/supporting_older_browsers,fdc1b80c73b20a04748a9fdf68645d0e6b4d96e1,Learn|Core Modules
@@ -2295,11 +2295,11 @@ web/api/abortsignal/throwifaborted,e1e7e2ac2cb1e40293c32c24bc0667905e9a7a04,Web 
 web/api/abortsignal/timeout_static,9bda33365e40b6c609fa5190a0af9b5dc6438cf0,Web APIs
 web/api/absoluteorientationsensor,4d929bb0a021c7130d5a71a4bf505bcb8070378d,Web APIs
 web/api/absoluteorientationsensor/absoluteorientationsensor,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
-web/api/abstractrange,9f7e7e9075e9f2b1937d2c8000f52a8ff76bff52,Web APIs
+web/api/abstractrange,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/abstractrange/collapsed,f314991b236fce81b712a6df59e4643de0f98449,Web APIs
-web/api/abstractrange/endcontainer,f314991b236fce81b712a6df59e4643de0f98449,Web APIs
+web/api/abstractrange/endcontainer,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/abstractrange/endoffset,ae380dd2b211ab497e064d4074ff81e71cb91a00,Web APIs
-web/api/abstractrange/startcontainer,f314991b236fce81b712a6df59e4643de0f98449,Web APIs
+web/api/abstractrange/startcontainer,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/abstractrange/startoffset,f314991b236fce81b712a6df59e4643de0f98449,Web APIs
 web/api/accelerometer,37a8f396715c6e2e6a0e3d3225e1481484a825b7,Web APIs
 web/api/accelerometer/accelerometer,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
@@ -2527,8 +2527,8 @@ web/api/audiotracklist/change_event,1c322acc575d927494ecff49c04159ba34aec781,Web
 web/api/audiotracklist/gettrackbyid,0a881eea07f0cec6ca4ed85a24af43b367a9f80d,Web APIs
 web/api/audiotracklist/length,0a881eea07f0cec6ca4ed85a24af43b367a9f80d,Web APIs
 web/api/audiotracklist/removetrack_event,1c322acc575d927494ecff49c04159ba34aec781,Web APIs
-web/api/audioworklet,a61be259435257328a25c462cb0f42bc91981a6f,Web APIs
-web/api/audioworklet/port,a61be259435257328a25c462cb0f42bc91981a6f,Web APIs
+web/api/audioworklet,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
+web/api/audioworklet/port,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/audioworkletglobalscope,a61be259435257328a25c462cb0f42bc91981a6f,Web APIs
 web/api/audioworkletglobalscope/currentframe,dae250f0451c1072def7db7eaa392bfb00598d62,Web APIs
 web/api/audioworkletglobalscope/currenttime,dae250f0451c1072def7db7eaa392bfb00598d62,Web APIs
@@ -2881,12 +2881,12 @@ web/api/characterboundsupdateevent/rangeend,c9fe79713a9323e8f1492c3c5b802fc8776a
 web/api/characterboundsupdateevent/rangestart,c9fe79713a9323e8f1492c3c5b802fc8776a5f6a,Web APIs
 web/api/characterdata,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/characterdata/after,83abbf83add0cd101b13f747bf52da0ff4b51bf8,Web APIs
-web/api/characterdata/afterhtml,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
-web/api/characterdata/afterhtmlunsafe,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/characterdata/afterhtml,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
+web/api/characterdata/afterhtmlunsafe,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/characterdata/appenddata,f3c4fc42e8817d0b8f703cf83957c33cd5342019,Web APIs
 web/api/characterdata/before,83abbf83add0cd101b13f747bf52da0ff4b51bf8,Web APIs
-web/api/characterdata/beforehtml,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
-web/api/characterdata/beforehtmlunsafe,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/characterdata/beforehtml,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
+web/api/characterdata/beforehtmlunsafe,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/characterdata/data,f78ca75460fbdbc7f17b6e366dad47b9760054b0,Web APIs
 web/api/characterdata/deletedata,d0e6d8d712a33b9d3c7a9fb9a8ba85d4dd1b7002,Web APIs
 web/api/characterdata/insertdata,d0e6d8d712a33b9d3c7a9fb9a8ba85d4dd1b7002,Web APIs
@@ -2896,8 +2896,8 @@ web/api/characterdata/previouselementsibling,a4fcf79b60471db6f148fa4ba36f2cdeafb
 web/api/characterdata/remove,83abbf83add0cd101b13f747bf52da0ff4b51bf8,Web APIs
 web/api/characterdata/replacedata,d0e6d8d712a33b9d3c7a9fb9a8ba85d4dd1b7002,Web APIs
 web/api/characterdata/replacewith,83abbf83add0cd101b13f747bf52da0ff4b51bf8,Web APIs
-web/api/characterdata/replacewithhtml,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
-web/api/characterdata/replacewithhtmlunsafe,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/characterdata/replacewithhtml,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
+web/api/characterdata/replacewithhtmlunsafe,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/characterdata/substringdata,d0e6d8d712a33b9d3c7a9fb9a8ba85d4dd1b7002,Web APIs
 web/api/client,f74ea09f0510e670be74f76dc86d6e17e063d063,Web APIs
 web/api/client/frametype,2ef36a6d6f380e79c88bc3a80033e1d3c4629994,Web APIs
@@ -3194,20 +3194,20 @@ web/api/cssmathclamp/value,dd7010ad7ca5647b43f68b66578835b974bf4e70,Web APIs
 web/api/cssmathinvert,542f8a0bccdf6258fb687ee878b87513e4fd1711,Web APIs
 web/api/cssmathinvert/cssmathinvert,3e9a4ed4d90d0b1793999940290293df7feebba2,Web APIs
 web/api/cssmathinvert/value,542f8a0bccdf6258fb687ee878b87513e4fd1711,Web APIs
-web/api/cssmathmax,793b293c6c43b480bf060c2f98ca9240712f461e,Web APIs
-web/api/cssmathmax/cssmathmax,793b293c6c43b480bf060c2f98ca9240712f461e,Web APIs
+web/api/cssmathmax,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
+web/api/cssmathmax/cssmathmax,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/cssmathmax/values,793b293c6c43b480bf060c2f98ca9240712f461e,Web APIs
-web/api/cssmathmin,793b293c6c43b480bf060c2f98ca9240712f461e,Web APIs
-web/api/cssmathmin/cssmathmin,793b293c6c43b480bf060c2f98ca9240712f461e,Web APIs
+web/api/cssmathmin,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
+web/api/cssmathmin/cssmathmin,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/cssmathmin/values,793b293c6c43b480bf060c2f98ca9240712f461e,Web APIs
 web/api/cssmathnegate,3e9a4ed4d90d0b1793999940290293df7feebba2,Web APIs
 web/api/cssmathnegate/cssmathnegate,3e9a4ed4d90d0b1793999940290293df7feebba2,Web APIs
 web/api/cssmathnegate/value,3e9a4ed4d90d0b1793999940290293df7feebba2,Web APIs
-web/api/cssmathproduct,3e9a4ed4d90d0b1793999940290293df7feebba2,Web APIs
-web/api/cssmathproduct/cssmathproduct,793b293c6c43b480bf060c2f98ca9240712f461e,Web APIs
+web/api/cssmathproduct,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
+web/api/cssmathproduct/cssmathproduct,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/cssmathproduct/values,793b293c6c43b480bf060c2f98ca9240712f461e,Web APIs
-web/api/cssmathsum,793b293c6c43b480bf060c2f98ca9240712f461e,Web APIs
-web/api/cssmathsum/cssmathsum,793b293c6c43b480bf060c2f98ca9240712f461e,Web APIs
+web/api/cssmathsum,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
+web/api/cssmathsum/cssmathsum,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/cssmathsum/values,793b293c6c43b480bf060c2f98ca9240712f461e,Web APIs
 web/api/cssmathvalue,793b293c6c43b480bf060c2f98ca9240712f461e,Web APIs
 web/api/cssmathvalue/operator,793b293c6c43b480bf060c2f98ca9240712f461e,Web APIs
@@ -3837,8 +3837,8 @@ web/api/editcontext_api/guide,886f2641ae90a70858c5e7d0d20959c70ee44d9d,Web APIs
 web/api/element,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/element/activeviewtransition,361dd9caf4ac5db8a73cc33e4d8ee43fa2e35fcc,Web APIs
 web/api/element/after,83abbf83add0cd101b13f747bf52da0ff4b51bf8,Web APIs
-web/api/element/afterhtml,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
-web/api/element/afterhtmlunsafe,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/element/afterhtml,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
+web/api/element/afterhtmlunsafe,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/element/afterscriptexecute_event,195b87dbb0e63aab27700b606fc96c4cd7982f64,Web APIs
 web/api/element/animate,0c13af55e869cbc54830fd1a601fd05f60717375,Web APIs
 web/api/element/animationcancel_event,e1b44d1e4197102da109a563f343cf41ef06ca7c,Web APIs
@@ -3846,8 +3846,8 @@ web/api/element/animationend_event,e1b44d1e4197102da109a563f343cf41ef06ca7c,Web 
 web/api/element/animationiteration_event,e1b44d1e4197102da109a563f343cf41ef06ca7c,Web APIs
 web/api/element/animationstart_event,e1b44d1e4197102da109a563f343cf41ef06ca7c,Web APIs
 web/api/element/append,bd15d43260b7e72b1066c04d9d9f3b79129c619c,Web APIs
-web/api/element/appendhtml,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
-web/api/element/appendhtmlunsafe,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/element/appendhtml,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
+web/api/element/appendhtmlunsafe,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/element/ariaactivedescendantelement,a4fcf79b60471db6f148fa4ba36f2cdeafbbeb70,Web APIs
 web/api/element/ariaatomic,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27,Web APIs
 web/api/element/ariaautocomplete,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27,Web APIs
@@ -3905,8 +3905,8 @@ web/api/element/attachshadow,afcdfa050626bb7eb05ee693df8997020db9ff2e,Web APIs
 web/api/element/attributes,ae380dd2b211ab497e064d4074ff81e71cb91a00,Web APIs
 web/api/element/auxclick_event,5a6c35a18af0192c0de51d8d4e5283fb46ed16cc,Web APIs
 web/api/element/before,83abbf83add0cd101b13f747bf52da0ff4b51bf8,Web APIs
-web/api/element/beforehtml,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
-web/api/element/beforehtmlunsafe,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/element/beforehtml,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
+web/api/element/beforehtmlunsafe,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/element/beforeinput_event,195b87dbb0e63aab27700b606fc96c4cd7982f64,Web APIs
 web/api/element/beforematch_event,195b87dbb0e63aab27700b606fc96c4cd7982f64,Web APIs
 web/api/element/beforescriptexecute_event,195b87dbb0e63aab27700b606fc96c4cd7982f64,Web APIs
@@ -4002,8 +4002,8 @@ web/api/element/pointerrawupdate_event,195b87dbb0e63aab27700b606fc96c4cd7982f64,
 web/api/element/pointerup_event,e1b44d1e4197102da109a563f343cf41ef06ca7c,Web APIs
 web/api/element/prefix,68f3a6c1641c2524d291c9103589f3aa361e74a2,Web APIs
 web/api/element/prepend,bd15d43260b7e72b1066c04d9d9f3b79129c619c,Web APIs
-web/api/element/prependhtml,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
-web/api/element/prependhtmlunsafe,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/element/prependhtml,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
+web/api/element/prependhtmlunsafe,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/element/previouselementsibling,06bb5f22d50ff3579a12aebf7e8c9f02cfa2468b,Web APIs
 web/api/element/pseudo,1b1802abb7dc82aba2a13c429d25a34aaa945acf,Web APIs
 web/api/element/queryselector,f69b6693212029ce4b9fa0c753729044577af548,Web APIs
@@ -4015,8 +4015,8 @@ web/api/element/removeattributenode,f336c5b6795a562c64fe859aa9ee2becf223ad8a,Web
 web/api/element/removeattributens,20c51db7895b1b6f41d4fa90e71830f4b6678eea,Web APIs
 web/api/element/replacechildren,bd15d43260b7e72b1066c04d9d9f3b79129c619c,Web APIs
 web/api/element/replacewith,83abbf83add0cd101b13f747bf52da0ff4b51bf8,Web APIs
-web/api/element/replacewithhtml,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
-web/api/element/replacewithhtmlunsafe,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/element/replacewithhtml,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
+web/api/element/replacewithhtmlunsafe,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/element/requestfullscreen,9740186550ed818e727ecc9906b499cdbe951cfc,Web APIs
 web/api/element/requestpointerlock,a4fcf79b60471db6f148fa4ba36f2cdeafbbeb70,Web APIs
 web/api/element/role,0b9c68dc63f9c6803cced8d9a76c31012d87b530,Web APIs
@@ -4429,7 +4429,7 @@ web/api/fullscreen_api/guide,05b21c9303964f221febe77f053e5636f230afe9,Web APIs
 web/api/gainnode,fa1301aead2cee37516b7ad5a5ec2fb21e004227,Web APIs
 web/api/gainnode/gain,d8f04d843dd81ab8cea1cfc0577ae3c5c9b77d5c,Web APIs
 web/api/gainnode/gainnode,af6e47973201416260911ee6444cf315b2ba6d89,Web APIs
-web/api/gamepad,2eb93d648e77aba083dff71b6a2e3fa115fc41e3,Web APIs
+web/api/gamepad,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/gamepad/axes,118909727d715a42a27e3d368379bf959feca4af,Web APIs
 web/api/gamepad/buttons,118909727d715a42a27e3d368379bf959feca4af,Web APIs
 web/api/gamepad/connected,118909727d715a42a27e3d368379bf959feca4af,Web APIs
@@ -4451,13 +4451,13 @@ web/api/gamepadbutton/value,b9569fcd65bb09ea7e032ef0938185eccdc2d9c4,Web APIs
 web/api/gamepadevent,3020adac456187cf18edeb20613482fb73b38c1e,Web APIs
 web/api/gamepadevent/gamepad,89c435da452257b944b403cc9e45036fcb22590e,Web APIs
 web/api/gamepadevent/gamepadevent,89c435da452257b944b403cc9e45036fcb22590e,Web APIs
-web/api/gamepadhapticactuator,2eb93d648e77aba083dff71b6a2e3fa115fc41e3,Web APIs
+web/api/gamepadhapticactuator,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/gamepadhapticactuator/effects,d8f04d843dd81ab8cea1cfc0577ae3c5c9b77d5c,Web APIs
 web/api/gamepadhapticactuator/playeffect,2eb88572e8e972bb87a446f17a4a9a23de0108b5,Web APIs
 web/api/gamepadhapticactuator/pulse,2eb93d648e77aba083dff71b6a2e3fa115fc41e3,Web APIs
 web/api/gamepadhapticactuator/reset,874fc07211d1945d98849907eac6b563e241ae38,Web APIs
 web/api/gamepadhapticactuator/type,ca6052779ddca9f6d99665f12c39aa2d85d85733,Web APIs
-web/api/gamepadpose,2eb93d648e77aba083dff71b6a2e3fa115fc41e3,Web APIs
+web/api/gamepadpose,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/gamepadpose/angularacceleration,2eb93d648e77aba083dff71b6a2e3fa115fc41e3,Web APIs
 web/api/gamepadpose/angularvelocity,2eb93d648e77aba083dff71b6a2e3fa115fc41e3,Web APIs
 web/api/gamepadpose/hasorientation,2eb93d648e77aba083dff71b6a2e3fa115fc41e3,Web APIs
@@ -5314,12 +5314,12 @@ web/api/htmloptionscollection/add,a5e089d79bf681e27fc6bdb9e4026b2489ffa4d9,Web A
 web/api/htmloptionscollection/length,a5e089d79bf681e27fc6bdb9e4026b2489ffa4d9,Web APIs
 web/api/htmloptionscollection/remove,1c0dda60cb2b680a753264b538e2c46776ecd837,Web APIs
 web/api/htmloptionscollection/selectedindex,a5e089d79bf681e27fc6bdb9e4026b2489ffa4d9,Web APIs
-web/api/htmloutputelement,af9a8ff87cfa6563c9a082162ce4ed7ba0b204e1,Web APIs
+web/api/htmloutputelement,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/htmloutputelement/checkvalidity,e9b6cd1b7fa8612257b72b2a85a96dd7d45c0200,Web APIs
 web/api/htmloutputelement/defaultvalue,4c8b7533087b60fb75e98de28ac6bccc4139e735,Web APIs
 web/api/htmloutputelement/form,1ff044ac87e406eb23ae7181dd171bad87421b79,Web APIs
 web/api/htmloutputelement/htmlfor,752996f4695156431af4e19feb0542a4d372ce1e,Web APIs
-web/api/htmloutputelement/htmloutputelement,af9a8ff87cfa6563c9a082162ce4ed7ba0b204e1,Web APIs
+web/api/htmloutputelement/htmloutputelement,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/htmloutputelement/labels,116577234db1d6275c74a8bb879fce54d944f4ed,Web APIs
 web/api/htmloutputelement/name,e9b6cd1b7fa8612257b72b2a85a96dd7d45c0200,Web APIs
 web/api/htmloutputelement/reportvalidity,e9b6cd1b7fa8612257b72b2a85a96dd7d45c0200,Web APIs
@@ -6194,7 +6194,7 @@ web/api/midiport/type,11f58a4cd8758f89056900a6fb7c21e2d42fa6f1,Web APIs
 web/api/midiport/version,11f58a4cd8758f89056900a6fb7c21e2d42fa6f1,Web APIs
 web/api/mimetype,4ccd81240a6d531962fab92886631885a90bfa3c,Web APIs
 web/api/mimetypearray,4ccd81240a6d531962fab92886631885a90bfa3c,Web APIs
-web/api/mouseevent,15e1155ab8a0587405601cc4753bb789cd6ac47c,Web APIs
+web/api/mouseevent,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/mouseevent/altkey,cfb7587e3e3122630ad6cbd94d834ecadbe0a746,Web APIs
 web/api/mouseevent/button,d783c87acb536c6c142792d263f813c88808551b,Web APIs
 web/api/mouseevent/buttons,d783c87acb536c6c142792d263f813c88808551b,Web APIs
@@ -7265,13 +7265,13 @@ web/api/rsahashedimportparams,a84b606ffd77c40a7306be6c932a74ab9ce6ab96,Web APIs
 web/api/rsahashedkeygenparams,a84b606ffd77c40a7306be6c932a74ab9ce6ab96,Web APIs
 web/api/rsaoaepparams,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
 web/api/rsapssparams,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
-web/api/rtcaudiosourcestats,b2c48c8b7c097aeab4bc15a388c913f466f40e25,Web APIs
-web/api/rtcaudiosourcestats/audiolevel,802b6063046dffb7634d2138aadcd92cb22ed40c,Web APIs
+web/api/rtcaudiosourcestats,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
+web/api/rtcaudiosourcestats/audiolevel,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/rtcaudiosourcestats/id,fbbef300a9a819cdda1171355da5787ad7cdbb6d,Web APIs
 web/api/rtcaudiosourcestats/kind,d32ba6a7c5a4c43029b92fab2e78e3bedc00b63c,Web APIs
 web/api/rtcaudiosourcestats/timestamp,33e054640393bb70c43b0ef92c3017f0aec6c05e,Web APIs
-web/api/rtcaudiosourcestats/totalaudioenergy,802b6063046dffb7634d2138aadcd92cb22ed40c,Web APIs
-web/api/rtcaudiosourcestats/totalsamplesduration,802b6063046dffb7634d2138aadcd92cb22ed40c,Web APIs
+web/api/rtcaudiosourcestats/totalaudioenergy,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
+web/api/rtcaudiosourcestats/totalsamplesduration,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/rtcaudiosourcestats/trackidentifier,d32ba6a7c5a4c43029b92fab2e78e3bedc00b63c,Web APIs
 web/api/rtcaudiosourcestats/type,d32ba6a7c5a4c43029b92fab2e78e3bedc00b63c,Web APIs
 web/api/rtccertificate,8b6cec0ceff01e7a9d6865cf5306788e15cce4b8,Web APIs
@@ -7451,7 +7451,7 @@ web/api/rtcicetransport/statechange_event,ded0a8bc0b6622b4a95253e358c6a58a77ad23
 web/api/rtcidentityassertion,efb84732016b60b17f81358960f9d5ebf516c5fe,Web APIs
 web/api/rtcidentityassertion/idp,efb84732016b60b17f81358960f9d5ebf516c5fe,Web APIs
 web/api/rtcidentityassertion/name,efb84732016b60b17f81358960f9d5ebf516c5fe,Web APIs
-web/api/rtcinboundrtpstreamstats,74e7902b0875b6378d77df6d2d925a2d09d19f5d,Web APIs
+web/api/rtcinboundrtpstreamstats,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/rtcinboundrtpstreamstats/audiolevel,4c2c5febdf57cb0b5bdd5d55fc44b965ff41b10f,Web APIs
 web/api/rtcinboundrtpstreamstats/bytesreceived,a4fcf79b60471db6f148fa4ba36f2cdeafbbeb70,Web APIs
 web/api/rtcinboundrtpstreamstats/codecid,03b4a9d11d37c9d0be0804669467eadf2d72f2a3,Web APIs
@@ -7466,7 +7466,7 @@ web/api/rtcinboundrtpstreamstats/framesdecoded,a4fcf79b60471db6f148fa4ba36f2cdea
 web/api/rtcinboundrtpstreamstats/framespersecond,9dd28ca3964213e0564c80db0a7c39d8ad73ed72,Web APIs
 web/api/rtcinboundrtpstreamstats/framesreceived,9dd28ca3964213e0564c80db0a7c39d8ad73ed72,Web APIs
 web/api/rtcinboundrtpstreamstats/framewidth,9dd28ca3964213e0564c80db0a7c39d8ad73ed72,Web APIs
-web/api/rtcinboundrtpstreamstats/freezecount,5f8f306587fbe25beac0d0e9c9fbda366e372f14,Web APIs
+web/api/rtcinboundrtpstreamstats/freezecount,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/rtcinboundrtpstreamstats/headerbytesreceived,9dd28ca3964213e0564c80db0a7c39d8ad73ed72,Web APIs
 web/api/rtcinboundrtpstreamstats/id,fbbef300a9a819cdda1171355da5787ad7cdbb6d,Web APIs
 web/api/rtcinboundrtpstreamstats/insertedsamplesfordeceleration,9dd28ca3964213e0564c80db0a7c39d8ad73ed72,Web APIs
@@ -7483,7 +7483,7 @@ web/api/rtcinboundrtpstreamstats/nackcount,9dd28ca3964213e0564c80db0a7c39d8ad73e
 web/api/rtcinboundrtpstreamstats/packetsdiscarded,a4fcf79b60471db6f148fa4ba36f2cdeafbbeb70,Web APIs
 web/api/rtcinboundrtpstreamstats/packetslost,74e7902b0875b6378d77df6d2d925a2d09d19f5d,Web APIs
 web/api/rtcinboundrtpstreamstats/packetsreceived,9dd28ca3964213e0564c80db0a7c39d8ad73ed72,Web APIs
-web/api/rtcinboundrtpstreamstats/pausecount,a4fcf79b60471db6f148fa4ba36f2cdeafbbeb70,Web APIs
+web/api/rtcinboundrtpstreamstats/pausecount,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/rtcinboundrtpstreamstats/playoutid,5f8f306587fbe25beac0d0e9c9fbda366e372f14,Web APIs
 web/api/rtcinboundrtpstreamstats/qpsum,9dd28ca3964213e0564c80db0a7c39d8ad73ed72,Web APIs
 web/api/rtcinboundrtpstreamstats/remoteid,9dd28ca3964213e0564c80db0a7c39d8ad73ed72,Web APIs
@@ -7494,9 +7494,9 @@ web/api/rtcinboundrtpstreamstats/timestamp,fbbef300a9a819cdda1171355da5787ad7cdb
 web/api/rtcinboundrtpstreamstats/totalassemblytime,f06142077fabbb1e0fe791d74b856ae4f8d058b4,Web APIs
 web/api/rtcinboundrtpstreamstats/totalaudioenergy,9dd28ca3964213e0564c80db0a7c39d8ad73ed72,Web APIs
 web/api/rtcinboundrtpstreamstats/totaldecodetime,a4fcf79b60471db6f148fa4ba36f2cdeafbbeb70,Web APIs
-web/api/rtcinboundrtpstreamstats/totalfreezesduration,a4fcf79b60471db6f148fa4ba36f2cdeafbbeb70,Web APIs
+web/api/rtcinboundrtpstreamstats/totalfreezesduration,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/rtcinboundrtpstreamstats/totalinterframedelay,74e7902b0875b6378d77df6d2d925a2d09d19f5d,Web APIs
-web/api/rtcinboundrtpstreamstats/totalpausesduration,a4fcf79b60471db6f148fa4ba36f2cdeafbbeb70,Web APIs
+web/api/rtcinboundrtpstreamstats/totalpausesduration,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/rtcinboundrtpstreamstats/totalprocessingdelay,9dd28ca3964213e0564c80db0a7c39d8ad73ed72,Web APIs
 web/api/rtcinboundrtpstreamstats/totalsamplesduration,a4fcf79b60471db6f148fa4ba36f2cdeafbbeb70,Web APIs
 web/api/rtcinboundrtpstreamstats/totalsamplesreceived,a4fcf79b60471db6f148fa4ba36f2cdeafbbeb70,Web APIs
@@ -7728,14 +7728,14 @@ web/api/rtcvideosourcestats/timestamp,d32ba6a7c5a4c43029b92fab2e78e3bedc00b63c,W
 web/api/rtcvideosourcestats/trackidentifier,d32ba6a7c5a4c43029b92fab2e78e3bedc00b63c,Web APIs
 web/api/rtcvideosourcestats/type,d32ba6a7c5a4c43029b92fab2e78e3bedc00b63c,Web APIs
 web/api/rtcvideosourcestats/width,b2c48c8b7c097aeab4bc15a388c913f466f40e25,Web APIs
-web/api/sanitizer,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/sanitizer,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/sanitizer/allowattribute,ba886c384e385689ce8feffacf4f7ce1d8c5e736,Web APIs
 web/api/sanitizer/allowelement,ba886c384e385689ce8feffacf4f7ce1d8c5e736,Web APIs
-web/api/sanitizer/allowprocessinginstruction,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/sanitizer/allowprocessinginstruction,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/sanitizer/get,cda9415220ba812ba2ee24e0af1c8e8001ab9924,Web APIs
 web/api/sanitizer/removeattribute,db443a6062d0e858a62af2f9a3a7558335ffd2dd,Web APIs
 web/api/sanitizer/removeelement,ba886c384e385689ce8feffacf4f7ce1d8c5e736,Web APIs
-web/api/sanitizer/removeprocessinginstruction,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/sanitizer/removeprocessinginstruction,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/sanitizer/removeunsafe,cb84bb5393fe4ce7bf078210692e132e607766b3,Web APIs
 web/api/sanitizer/replaceelementwithchildren,3da04ec7191b2d04750d76aad2a59d6579fe43ba,Web APIs
 web/api/sanitizer/sanitizer,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
@@ -7932,8 +7932,8 @@ web/api/serviceworkerregistration/waiting,4de6f76bbfd76229db78ffb7d52cf6b4cb9f31
 web/api/shadowroot,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/shadowroot/activeelement,f2f9346c0c0e9f6676f2df9f1850933e274401de,Web APIs
 web/api/shadowroot/adoptedstylesheets,4f35a8237ee0842beb9cfef3354e05464ad7ce1a,Web APIs
-web/api/shadowroot/appendhtml,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
-web/api/shadowroot/appendhtmlunsafe,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/shadowroot/appendhtml,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
+web/api/shadowroot/appendhtmlunsafe,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/shadowroot/clonable,e9b6cd1b7fa8612257b72b2a85a96dd7d45c0200,Web APIs
 web/api/shadowroot/customelementregistry,57ea7eecce9dee3bd3a874ce184a48cf993c0699,Web APIs
 web/api/shadowroot/delegatesfocus,759102220c07fb140b3e06971cd5981d8f0f134f,Web APIs
@@ -7947,8 +7947,8 @@ web/api/shadowroot/innerhtml,41a472e5bad6c6d2698d6e85c1172909cb102fa1,Web APIs
 web/api/shadowroot/mode,4e2a9fb782fc314d8cc71dc93d8b31bdf4a4c3d6,Web APIs
 web/api/shadowroot/pictureinpictureelement,bb4d21e3c6e71db4e0ba983a450d6ed628e82670,Web APIs
 web/api/shadowroot/pointerlockelement,c99ff93a1b71e7d664509fdd3e0c168920be967a,Web APIs
-web/api/shadowroot/prependhtml,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
-web/api/shadowroot/prependhtmlunsafe,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/shadowroot/prependhtml,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
+web/api/shadowroot/prependhtmlunsafe,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/shadowroot/serializable,759102220c07fb140b3e06971cd5981d8f0f134f,Web APIs
 web/api/shadowroot/sethtml,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/shadowroot/sethtmlunsafe,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
@@ -10596,7 +10596,7 @@ web/css/guides/scroll-driven_animations/timeline_insets,72aed6ccb177c3121f989507
 web/css/guides/scroll-driven_animations/timeline_range_names,e5cd1cab36e2fdcf5dfe28e10b0a7cb235354e62,CSS|Guides
 web/css/guides/scroll-driven_animations/timelines,d78544a841b0e266a6efc169c044573f5e0b4e7d,CSS|Guides
 web/css/guides/scroll_anchoring,85fccefc8066bd49af4ddafc12c77f35265c7e2d,CSS|Guides
-web/css/guides/scroll_anchoring/overview,85fccefc8066bd49af4ddafc12c77f35265c7e2d,CSS|Guides
+web/css/guides/scroll_anchoring/overview,43036a83fff41db9f84a7f2e3b4b75203abbbeb0,CSS|Guides
 web/css/guides/scroll_snap,1474534461893381d54c502e655f334b5568e597,CSS|Guides
 web/css/guides/scroll_snap/basic_concepts,a14f56b06eabf3b182ae4bc0e02634a8ccc01f20,CSS|Guides
 web/css/guides/scroll_snap/using_scroll_snap_events,85fccefc8066bd49af4ddafc12c77f35265c7e2d,CSS|Guides
@@ -10683,7 +10683,7 @@ web/css/reference/at-rules/@font-face/font-stretch,7cabe7010a0ccfcf587ddac157196
 web/css/reference/at-rules/@font-face/font-style,91e08923c809ca8deded3e3294f49bbe1a4a00b3,CSS|At-rules
 web/css/reference/at-rules/@font-face/font-variation-settings,f0094356d3acb19475dde45508dfeac6abf596db,CSS|At-rules
 web/css/reference/at-rules/@font-face/font-weight,c66cecb0ec58ddea1bd624aa89dd355d9b90b5c3,CSS|At-rules
-web/css/reference/at-rules/@font-face/font-width,7cabe7010a0ccfcf587ddac1571963eba102090d,CSS|At-rules
+web/css/reference/at-rules/@font-face/font-width,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,CSS|At-rules
 web/css/reference/at-rules/@font-face/line-gap-override,f0094356d3acb19475dde45508dfeac6abf596db,CSS|At-rules
 web/css/reference/at-rules/@font-face/size-adjust,f0094356d3acb19475dde45508dfeac6abf596db,CSS|At-rules
 web/css/reference/at-rules/@font-face/src,b7e9f482c51817d3a885e26092f8219fd0d9d278,CSS|At-rules
@@ -11040,7 +11040,7 @@ web/css/reference/properties/hanging-punctuation,bcbb4bd6a80292c0663b723d5466759
 web/css/reference/properties/height,a8b7faffbd3fdeae5c0be97793d963d8a31cd1cf,CSS|Properties
 web/css/reference/properties/hyphenate-character,bcbb4bd6a80292c0663b723d5466759cfaaa8315,CSS|Properties
 web/css/reference/properties/hyphenate-limit-chars,2f5d0e19eb706f36f837b84855f581f4bd087d15,CSS|Properties
-web/css/reference/properties/hyphenate-limit-lines,2f5d0e19eb706f36f837b84855f581f4bd087d15,CSS|Properties
+web/css/reference/properties/hyphenate-limit-lines,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,CSS|Properties
 web/css/reference/properties/hyphens,c0c85c3dc0d6ff4247c85b0144149e584d74b625,CSS|Properties
 web/css/reference/properties/image-orientation,071fd0613b1b5728d2d83845ea11512cb615067a,CSS|Properties
 web/css/reference/properties/image-rendering,3fb9ea0187429234b47cb0385a9515a69757fe63,CSS|Properties
@@ -11273,7 +11273,7 @@ web/css/reference/properties/text-align,c0c85c3dc0d6ff4247c85b0144149e584d74b625
 web/css/reference/properties/text-align-last,071fd0613b1b5728d2d83845ea11512cb615067a,CSS|Properties
 web/css/reference/properties/text-anchor,071fd0613b1b5728d2d83845ea11512cb615067a,CSS|Properties
 web/css/reference/properties/text-autospace,a32e2ce750837a97815278ef91aa07d3d3f73719,CSS|Properties
-web/css/reference/properties/text-autospace-size,62d5bbb71d2ebf5522e48faf469b8fabfc1c1d0d,CSS|Properties
+web/css/reference/properties/text-autospace-size,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,CSS|Properties
 web/css/reference/properties/text-box,c4e64810ce10fb5cb1eebfcd8b6f526866fd0982,CSS|Properties
 web/css/reference/properties/text-box-edge,d1cf7346516383565b51a125c064ae3d5d893526,CSS|Properties
 web/css/reference/properties/text-box-trim,7cabe7010a0ccfcf587ddac1571963eba102090d,CSS|Properties
@@ -11349,7 +11349,7 @@ web/css/reference/properties/width,a8b7faffbd3fdeae5c0be97793d963d8a31cd1cf,CSS|
 web/css/reference/properties/will-change,d78544a841b0e266a6efc169c044573f5e0b4e7d,CSS|Properties
 web/css/reference/properties/word-break,5d36878cea385cee3a4823ffb00ba4cac04a5826,CSS|Properties
 web/css/reference/properties/word-spacing,c4e64810ce10fb5cb1eebfcd8b6f526866fd0982,CSS|Properties
-web/css/reference/properties/wrap-inside,eeebbb874aeb67641b37122adf7aac42c5b8f45a,CSS|Properties
+web/css/reference/properties/wrap-inside,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,CSS|Properties
 web/css/reference/properties/writing-mode,e57e3fdd4ab6fb372ddc3d78e5b428f318202426,CSS|Properties
 web/css/reference/properties/x,7cabe7010a0ccfcf587ddac1571963eba102090d,CSS|Properties
 web/css/reference/properties/y,7cabe7010a0ccfcf587ddac1571963eba102090d,CSS|Properties
@@ -11396,7 +11396,7 @@ web/css/reference/selectors/_colon_fullscreen,8fa3309a76fe8dc4cf5e8eed97ef596a91
 web/css/reference/selectors/_colon_future,b4f42a2037bcb8f2daec61f6b3d92bfdd13e5386,CSS|Selectors
 web/css/reference/selectors/_colon_has,ebc0a01b494e58ada6d89a5f94141cdcba7efbc7,CSS|Selectors
 web/css/reference/selectors/_colon_has-slotted,7cabe7010a0ccfcf587ddac1571963eba102090d,CSS|Selectors
-web/css/reference/selectors/_colon_heading,bf90d24ddf56e3f60df25fcbc0d4e3e084004794,CSS|Selectors
+web/css/reference/selectors/_colon_heading,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,CSS|Selectors
 web/css/reference/selectors/_colon_heading_function,bf90d24ddf56e3f60df25fcbc0d4e3e084004794,CSS|Selectors
 web/css/reference/selectors/_colon_host,bf90d24ddf56e3f60df25fcbc0d4e3e084004794,CSS|Selectors
 web/css/reference/selectors/_colon_host-context,ca6052779ddca9f6d99665f12c39aa2d85d85733,CSS|Selectors
@@ -11657,7 +11657,7 @@ web/css/reference/values/position_value,c88e03530319b73272fd4f9a9f6ebe878f026004
 web/css/reference/values/pow,b760560abe30bd69ca968dac38528102f423b5ea,CSS|Values
 web/css/reference/values/progress,7484d45816002fbf082a59c5d95c38a1eb2b2e4b,CSS|Values
 web/css/reference/values/random,8ccbb2a6a7f6df549f6e594c420051b3caa145e9,CSS|Values
-web/css/reference/values/random-item,8ccbb2a6a7f6df549f6e594c420051b3caa145e9,CSS|Values
+web/css/reference/values/random-item,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,CSS|Values
 web/css/reference/values/random-key,8ccbb2a6a7f6df549f6e594c420051b3caa145e9,CSS|Values
 web/css/reference/values/ratio,c88e03530319b73272fd4f9a9f6ebe878f026004,CSS|Values
 web/css/reference/values/ray,7cabe7010a0ccfcf587ddac1571963eba102090d,CSS|Values
@@ -11755,9 +11755,9 @@ web/html/reference/attributes/multiple,46afd57950146568819d0bf98175a2ffdbe079d7,
 web/html/reference/attributes/pattern,46afd57950146568819d0bf98175a2ffdbe079d7,HTML|Attributes
 web/html/reference/attributes/placeholder,46afd57950146568819d0bf98175a2ffdbe079d7,HTML|Attributes
 web/html/reference/attributes/readonly,c9f3d85f24d7839c9fe36a68d8042d088d906147,HTML|Attributes
-web/html/reference/attributes/rel,bf7ff749b987d530e9a6c07f23ac66f94d968e57,HTML|Attributes
+web/html/reference/attributes/rel,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,HTML|Attributes
 web/html/reference/attributes/rel/alternate_stylesheet,a516a9818e8cef06c626d436ee1d73fc6d87ec51,HTML|Attributes
-web/html/reference/attributes/rel/compression-dictionary,bf5017c389132af39b50106cf1763fa7106e87b4,HTML|Attributes
+web/html/reference/attributes/rel/compression-dictionary,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,HTML|Attributes
 web/html/reference/attributes/rel/dns-prefetch,bf5017c389132af39b50106cf1763fa7106e87b4,HTML|Attributes
 web/html/reference/attributes/rel/manifest,bf5017c389132af39b50106cf1763fa7106e87b4,HTML|Attributes
 web/html/reference/attributes/rel/me,bf5017c389132af39b50106cf1763fa7106e87b4,HTML|Attributes
@@ -11900,7 +11900,7 @@ web/html/reference/elements/samp,599ae8b7ad414e91df473d91983f4ffc5cafabb3,HTML|E
 web/html/reference/elements/script,696a0436bb4dd20eb4d30ac3f1d4fc5140d1eee9,HTML|Elements
 web/html/reference/elements/script/type,25abd448c8a088e9f333360dea0adbe8143e6b86,HTML|Elements
 web/html/reference/elements/script/type/importmap,696a0436bb4dd20eb4d30ac3f1d4fc5140d1eee9,HTML|Elements
-web/html/reference/elements/script/type/speculationrules,b75733c13882d6ec6df21bafd445551c9d77e470,HTML|Elements
+web/html/reference/elements/script/type/speculationrules,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,HTML|Elements
 web/html/reference/elements/search,46afd57950146568819d0bf98175a2ffdbe079d7,HTML|Elements
 web/html/reference/elements/section,599ae8b7ad414e91df473d91983f4ffc5cafabb3,HTML|Elements
 web/html/reference/elements/select,fd0b11ad5b5014a9333578adcc4bc98fb9024da3,HTML|Elements
@@ -11949,8 +11949,8 @@ web/html/reference/global_attributes/dir,0af116bebeb388d977338b4072664b4e1c06896
 web/html/reference/global_attributes/draggable,9c70c6ff09189cad43d40e241fbd2fe67349c3c2,HTML|Global Attributes
 web/html/reference/global_attributes/enterkeyhint,9c70c6ff09189cad43d40e241fbd2fe67349c3c2,HTML|Global Attributes
 web/html/reference/global_attributes/exportparts,7484d45816002fbf082a59c5d95c38a1eb2b2e4b,HTML|Global Attributes
-web/html/reference/global_attributes/headingoffset,f398f522d05bb8bfe739ac2417b00712b7888494,HTML|Global Attributes
-web/html/reference/global_attributes/headingreset,f398f522d05bb8bfe739ac2417b00712b7888494,HTML|Global Attributes
+web/html/reference/global_attributes/headingoffset,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,HTML|Global Attributes
+web/html/reference/global_attributes/headingreset,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,HTML|Global Attributes
 web/html/reference/global_attributes/hidden,7cabe7010a0ccfcf587ddac1571963eba102090d,HTML|Global Attributes
 web/html/reference/global_attributes/id,9c70c6ff09189cad43d40e241fbd2fe67349c3c2,HTML|Global Attributes
 web/html/reference/global_attributes/inert,9c70c6ff09189cad43d40e241fbd2fe67349c3c2,HTML|Global Attributes
@@ -11980,7 +11980,7 @@ web/http/guides/browser_detection_using_the_user_agent,6ad108adad746bd7ed79b5b32
 web/http/guides/caching,b13e73fdf1fedcb837aebdd842f1a9a6adc76e10,HTTP|Guides
 web/http/guides/client_hints,53d1a4810a69dc436badd5b73c1a66c8764c835b,HTTP|Guides
 web/http/guides/compression,27483a45834696d16c25960abf2035f5a451b297,HTTP|Guides
-web/http/guides/compression_dictionary_transport,57d3803b2ba01a8ac6cf51e796d6871e4e411ff1,HTTP|Guides
+web/http/guides/compression_dictionary_transport,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,HTTP|Guides
 web/http/guides/conditional_requests,56f3d7018159127dbe92842413fb45d0aa7e8193,HTTP|Guides
 web/http/guides/connection_management_in_http_1.x,f0311fa176576faf8be270e23eaf25b725740d87,HTTP|Guides
 web/http/guides/content_negotiation,013f3148c4e85038bd961c984e357da703d315e3,HTTP|Guides
@@ -12026,7 +12026,7 @@ web/http/reference,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP
 web/http/reference/headers,bd5271a96d814ed6876e974186c465f1b3959e07,HTTP|Headers
 web/http/reference/headers/accept,e3a2272d272f21ea38e5fff9bd6ccec2d0dfb1a8,HTTP|Headers
 web/http/reference/headers/accept-ch,013f3148c4e85038bd961c984e357da703d315e3,HTTP|Headers
-web/http/reference/headers/accept-encoding,a4c63d2855b2f557e7d1ee821dee65011d569a41,HTTP|Headers
+web/http/reference/headers/accept-encoding,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,HTTP|Headers
 web/http/reference/headers/accept-language,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Headers
 web/http/reference/headers/accept-patch,a4c63d2855b2f557e7d1ee821dee65011d569a41,HTTP|Headers
 web/http/reference/headers/accept-post,a4c63d2855b2f557e7d1ee821dee65011d569a41,HTTP|Headers
@@ -12049,14 +12049,14 @@ web/http/reference/headers/attribution-reporting-eligible,ca6052779ddca9f6d99665
 web/http/reference/headers/attribution-reporting-register-source,ca6052779ddca9f6d99665f12c39aa2d85d85733,HTTP|Headers
 web/http/reference/headers/attribution-reporting-register-trigger,ca6052779ddca9f6d99665f12c39aa2d85d85733,HTTP|Headers
 web/http/reference/headers/authorization,a4fcf79b60471db6f148fa4ba36f2cdeafbbeb70,HTTP|Headers
-web/http/reference/headers/available-dictionary,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Headers
+web/http/reference/headers/available-dictionary,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,HTTP|Headers
 web/http/reference/headers/cache-control,d15e4dc0a813a9accd0e36b818bdadc8ac3ab413,HTTP|Headers
 web/http/reference/headers/clear-site-data,7f6778934020a9b5b82b4dd8ca79a99bc9950c2a,HTTP|Headers
 web/http/reference/headers/connection,0e40ec22841891d42376ad8a6d29135953c5106c,HTTP|Headers
 web/http/reference/headers/content-digest,f4174abd45aefde55b6d45144c57ec3c2dc037a1,HTTP|Headers
 web/http/reference/headers/content-disposition,d8a98813a991199d24cf40bc74298850d8b41e37,HTTP|Headers
 web/http/reference/headers/content-dpr,ca6052779ddca9f6d99665f12c39aa2d85d85733,HTTP|Headers
-web/http/reference/headers/content-encoding,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Headers
+web/http/reference/headers/content-encoding,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,HTTP|Headers
 web/http/reference/headers/content-language,e7bc0ed5466f5834641d75d416fa81886cf6b37e,HTTP|Headers
 web/http/reference/headers/content-length,89835e4310224a4b87d97ed2214556aa5d5ccb1e,HTTP|Headers
 web/http/reference/headers/content-location,66b84361858a649275921a2414a2c25be54f0502,HTTP|Headers
@@ -12100,7 +12100,7 @@ web/http/reference/headers/cross-origin-opener-policy,d0b1c8fc4aa83c8c584a6593b0
 web/http/reference/headers/cross-origin-resource-policy,bd5271a96d814ed6876e974186c465f1b3959e07,HTTP|Headers
 web/http/reference/headers/date,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Headers
 web/http/reference/headers/device-memory,ca6052779ddca9f6d99665f12c39aa2d85d85733,HTTP|Headers
-web/http/reference/headers/dictionary-id,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Headers
+web/http/reference/headers/dictionary-id,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,HTTP|Headers
 web/http/reference/headers/dnt,ca6052779ddca9f6d99665f12c39aa2d85d85733,HTTP|Headers
 web/http/reference/headers/downlink,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Headers
 web/http/reference/headers/dpr,ca6052779ddca9f6d99665f12c39aa2d85d85733,HTTP|Headers
@@ -12131,7 +12131,7 @@ web/http/reference/headers/no-vary-search,d260e0bf3f2ba3091e71ba1a7d0427c7d396e6
 web/http/reference/headers/observe-browsing-topics,ca6052779ddca9f6d99665f12c39aa2d85d85733,HTTP|Headers
 web/http/reference/headers/origin,4db27688840b67e416373ea571d9e3a17bafa92d,HTTP|Headers
 web/http/reference/headers/origin-agent-cluster,43bd841296433b2c1adb8fa9d819212f86b37358,HTTP|Headers
-web/http/reference/headers/permissions-policy,9274067a31863bf4ce49bd8dc3a2623e1f3f7590,HTTP|Headers
+web/http/reference/headers/permissions-policy,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,HTTP|Headers
 web/http/reference/headers/permissions-policy-report-only,dd1e8282ab6621b62399d65cad46177d426d1d93,HTTP|Headers
 web/http/reference/headers/permissions-policy/accelerometer,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Headers
 web/http/reference/headers/permissions-policy/ambient-light-sensor,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Headers
@@ -12143,8 +12143,8 @@ web/http/reference/headers/permissions-policy/browsing-topics,ca6052779ddca9f6d9
 web/http/reference/headers/permissions-policy/camera,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Headers
 web/http/reference/headers/permissions-policy/captured-surface-control,b67c2be9feee1463ea5a27e5c7b3e0062162354f,HTTP|Headers
 web/http/reference/headers/permissions-policy/ch-ua-high-entropy-values,2dcdbed09ec5ca28a73d82e259601459c468508c,HTTP|Headers
-web/http/reference/headers/permissions-policy/clipboard-read,9274067a31863bf4ce49bd8dc3a2623e1f3f7590,HTTP|Headers
-web/http/reference/headers/permissions-policy/clipboard-write,9274067a31863bf4ce49bd8dc3a2623e1f3f7590,HTTP|Headers
+web/http/reference/headers/permissions-policy/clipboard-read,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,HTTP|Headers
+web/http/reference/headers/permissions-policy/clipboard-write,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,HTTP|Headers
 web/http/reference/headers/permissions-policy/compute-pressure,e1ba93217506c754efb52ff8e84cd7314e091211,HTTP|Headers
 web/http/reference/headers/permissions-policy/cross-origin-isolated,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Headers
 web/http/reference/headers/permissions-policy/deferred-fetch,8c1bc8d99fc8301fbbe874f6dcf8d41a9f4fe5fb,HTTP|Headers
@@ -12257,7 +12257,7 @@ web/http/reference/headers/trailer,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP
 web/http/reference/headers/transfer-encoding,dc18e207e48c04447d979a731129d1ae253a2109,HTTP|Headers
 web/http/reference/headers/upgrade,dd65cba1d9aafa2efd4432ab52bb1c034ef5a3b6,HTTP|Headers
 web/http/reference/headers/upgrade-insecure-requests,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Headers
-web/http/reference/headers/use-as-dictionary,57d3803b2ba01a8ac6cf51e796d6871e4e411ff1,HTTP|Headers
+web/http/reference/headers/use-as-dictionary,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,HTTP|Headers
 web/http/reference/headers/user-agent,0b852c3f5c46b69a57d23e860a833f6830951793,HTTP|Headers
 web/http/reference/headers/user-agent/firefox,0bd99260a605fec40b453f2e6178f15b0b2a6c03,HTTP|Headers
 web/http/reference/headers/vary,7f6778934020a9b5b82b4dd8ca79a99bc9950c2a,HTTP|Headers
@@ -13978,7 +13978,7 @@ web/svg/reference/attribute/diffuseconstant,a9063bb88f28dc2a9b32e39f060ab6930663
 web/svg/reference/attribute/direction,594ae0d4ffb6326a9529fe366d30ca633309ee30,SVG|Attribute
 web/svg/reference/attribute/display,3c83d88f02f33f4066224e9f624a17dd2a0b0d19,SVG|Attribute
 web/svg/reference/attribute/divisor,a9063bb88f28dc2a9b32e39f060ab6930663da52,SVG|Attribute
-web/svg/reference/attribute/dominant-baseline,85fccefc8066bd49af4ddafc12c77f35265c7e2d,SVG|Attribute
+web/svg/reference/attribute/dominant-baseline,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,SVG|Attribute
 web/svg/reference/attribute/download,94a841dba1498c685a18e72d041fd9057f302d6c,SVG|Attribute
 web/svg/reference/attribute/dur,c2fd97474834e061404b992c8397d4ccc4439a71,SVG|Attribute
 web/svg/reference/attribute/dx,09ba70170e8962533f9566c7c6b6b047ed0eb090,SVG|Attribute
