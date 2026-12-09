@@ -4001,7 +4001,7 @@ web/api/element/pointerout_event,0
 web/api/element/pointerover_event,0
 web/api/element/pointerrawupdate_event,0
 web/api/element/pointerup_event,0
-web/api/element/prefix,2
+web/api/element/prefix,0
 web/api/element/prepend,0
 web/api/element/prependhtml,null
 web/api/element/prependhtmlunsafe,null
@@ -4048,7 +4048,7 @@ web/api/element/setpointercapture,null
 web/api/element/shadowroot,null
 web/api/element/slot,0
 web/api/element/startviewtransition,null
-web/api/element/tagname,null
+web/api/element/tagname,0
 web/api/element/toggleattribute,1
 web/api/element/touchcancel_event,null
 web/api/element/touchend_event,4
