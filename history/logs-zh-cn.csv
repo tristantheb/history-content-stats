@@ -2674,7 +2674,7 @@ web/api/element/pointerout_event,e1b44d1e4197102da109a563f343cf41ef06ca7c
 web/api/element/pointerover_event,e1b44d1e4197102da109a563f343cf41ef06ca7c
 web/api/element/pointerrawupdate_event,195b87dbb0e63aab27700b606fc96c4cd7982f64
 web/api/element/pointerup_event,e1b44d1e4197102da109a563f343cf41ef06ca7c
-web/api/element/prefix,bbf7f25f9cf95fb154e2740a9fdc9c02818981bf
+web/api/element/prefix,68f3a6c1641c2524d291c9103589f3aa361e74a2
 web/api/element/prepend,bd15d43260b7e72b1066c04d9d9f3b79129c619c
 web/api/element/previouselementsibling,no_hash_commit
 web/api/element/pseudo,1b1802abb7dc82aba2a13c429d25a34aaa945acf
@@ -2710,7 +2710,7 @@ web/api/element/setcapture,acfe8c9f1f4145f77653a2bc64a9744b001358dc
 web/api/element/setpointercapture,no_hash_commit
 web/api/element/shadowroot,no_hash_commit
 web/api/element/slot,88c33ab5f4ccd88d13a0a5272de45d4d33f9f636
-web/api/element/tagname,no_hash_commit
+web/api/element/tagname,bc7e82aa6db60568d7146ee285918550bbe4b8ce
 web/api/element/toggleattribute,990ab6637bb4d44f059597262cbf3c51abae79eb
 web/api/element/touchcancel_event,no_hash_commit
 web/api/element/touchend_event,55847a077ad70782d775374c7f55679ef8d26657
