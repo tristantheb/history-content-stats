@@ -3454,7 +3454,6 @@ web/api/delaynode,null
 web/api/delaynode/delaynode,null
 web/api/delaynode/delaytime,0
 web/api/delegatedinktrailpresenter,null
-web/api/delegatedinktrailpresenter/expectedimprovement,2
 web/api/delegatedinktrailpresenter/presentationarea,null
 web/api/delegatedinktrailpresenter/updateinktrailstartpoint,null
 web/api/deprecationreport,null
@@ -10648,7 +10647,7 @@ web/css/how_to/layout_cookbook/breadcrumb_navigation,null
 web/css/how_to/layout_cookbook/card,null
 web/css/how_to/layout_cookbook/center_an_element,null
 web/css/how_to/layout_cookbook/column_layouts,2
-web/css/how_to/layout_cookbook/contribute_a_recipe,2
+web/css/how_to/layout_cookbook/contribute_a_recipe,3
 web/css/how_to/layout_cookbook/contribute_a_recipe/cookbook_template,1
 web/css/how_to/layout_cookbook/grid_wrapper,null
 web/css/how_to/layout_cookbook/list_group_with_badges,null
@@ -12354,7 +12353,7 @@ web/http/reference/status/510,3
 web/http/reference/status/511,4
 web/javascript,10
 web/javascript/guide,null
-web/javascript/guide/agent_communication_and_coordination,null
+web/javascript/guide/agent_communication_and_coordination,0
 web/javascript/guide/closures,10
 web/javascript/guide/control_flow_and_error_handling,7
 web/javascript/guide/data_structures,3
