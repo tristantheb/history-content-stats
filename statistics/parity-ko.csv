@@ -784,7 +784,7 @@ learn_web_development/core/scripting/what_went_wrong,9
 learn_web_development/core/structuring_content,null
 learn_web_development/core/structuring_content/advanced_text_features,10
 learn_web_development/core/structuring_content/basic_html_syntax,null
-learn_web_development/core/structuring_content/creating_links,17
+learn_web_development/core/structuring_content/creating_links,18
 learn_web_development/core/structuring_content/debugging_html,null
 learn_web_development/core/structuring_content/emphasis_and_importance,null
 learn_web_development/core/structuring_content/forms_challenge,null
@@ -845,7 +845,7 @@ learn_web_development/core/styling_basics/values_and_units,24
 learn_web_development/core/styling_basics/what_is_css,15
 learn_web_development/core/text_styling,null
 learn_web_development/core/text_styling/fundamentals,null
-learn_web_development/core/text_styling/styling_links,7
+learn_web_development/core/text_styling/styling_links,8
 learn_web_development/core/text_styling/styling_lists,null
 learn_web_development/core/text_styling/typesetting_a_homepage,10
 learn_web_development/core/text_styling/web_fonts,15
@@ -10920,6 +10920,7 @@ web/css/reference/properties/column-height,null
 web/css/reference/properties/column-rule,null
 web/css/reference/properties/column-rule-break,null
 web/css/reference/properties/column-rule-color,null
+web/css/reference/properties/column-rule-inset,null
 web/css/reference/properties/column-rule-inset-cap,null
 web/css/reference/properties/column-rule-inset-cap-end,null
 web/css/reference/properties/column-rule-inset-cap-start,null
@@ -11193,6 +11194,7 @@ web/css/reference/properties/row-gap,null
 web/css/reference/properties/row-rule,null
 web/css/reference/properties/row-rule-break,null
 web/css/reference/properties/row-rule-color,null
+web/css/reference/properties/row-rule-inset,null
 web/css/reference/properties/row-rule-inset-cap,null
 web/css/reference/properties/row-rule-inset-cap-end,null
 web/css/reference/properties/row-rule-inset-cap-start,null

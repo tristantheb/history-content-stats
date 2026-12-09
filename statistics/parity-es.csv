@@ -784,7 +784,7 @@ learn_web_development/core/scripting/what_went_wrong,null
 learn_web_development/core/structuring_content,1
 learn_web_development/core/structuring_content/advanced_text_features,0
 learn_web_development/core/structuring_content/basic_html_syntax,0
-learn_web_development/core/structuring_content/creating_links,0
+learn_web_development/core/structuring_content/creating_links,1
 learn_web_development/core/structuring_content/debugging_html,0
 learn_web_development/core/structuring_content/emphasis_and_importance,null
 learn_web_development/core/structuring_content/forms_challenge,null
@@ -1086,7 +1086,7 @@ mdn/writing_guidelines/page_structures/page_types/api_method_subpage_template,0
 mdn/writing_guidelines/page_structures/page_types/api_property_subpage_template,0
 mdn/writing_guidelines/page_structures/page_types/api_reference_page_template,0
 mdn/writing_guidelines/page_structures/page_types/aria_page_template,1
-mdn/writing_guidelines/page_structures/page_types/css_function_page_template,1
+mdn/writing_guidelines/page_structures/page_types/css_function_page_template,2
 mdn/writing_guidelines/page_structures/page_types/css_module_page_template,0
 mdn/writing_guidelines/page_structures/page_types/css_property_page_template,2
 mdn/writing_guidelines/page_structures/page_types/css_selector_page_template,0
@@ -10920,6 +10920,7 @@ web/css/reference/properties/column-height,null
 web/css/reference/properties/column-rule,null
 web/css/reference/properties/column-rule-break,null
 web/css/reference/properties/column-rule-color,null
+web/css/reference/properties/column-rule-inset,null
 web/css/reference/properties/column-rule-inset-cap,null
 web/css/reference/properties/column-rule-inset-cap-end,null
 web/css/reference/properties/column-rule-inset-cap-start,null
@@ -11193,6 +11194,7 @@ web/css/reference/properties/row-gap,null
 web/css/reference/properties/row-rule,null
 web/css/reference/properties/row-rule-break,null
 web/css/reference/properties/row-rule-color,null
+web/css/reference/properties/row-rule-inset,null
 web/css/reference/properties/row-rule-inset-cap,null
 web/css/reference/properties/row-rule-inset-cap-end,null
 web/css/reference/properties/row-rule-inset-cap-start,null

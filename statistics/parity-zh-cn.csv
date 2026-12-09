@@ -845,7 +845,7 @@ learn_web_development/core/styling_basics/values_and_units,17
 learn_web_development/core/styling_basics/what_is_css,6
 learn_web_development/core/text_styling,null
 learn_web_development/core/text_styling/fundamentals,null
-learn_web_development/core/text_styling/styling_links,7
+learn_web_development/core/text_styling/styling_links,8
 learn_web_development/core/text_styling/styling_lists,2
 learn_web_development/core/text_styling/typesetting_a_homepage,null
 learn_web_development/core/text_styling/web_fonts,null
@@ -10920,6 +10920,7 @@ web/css/reference/properties/column-height,null
 web/css/reference/properties/column-rule,null
 web/css/reference/properties/column-rule-break,null
 web/css/reference/properties/column-rule-color,null
+web/css/reference/properties/column-rule-inset,null
 web/css/reference/properties/column-rule-inset-cap,null
 web/css/reference/properties/column-rule-inset-cap-end,null
 web/css/reference/properties/column-rule-inset-cap-start,null
@@ -11193,6 +11194,7 @@ web/css/reference/properties/row-gap,7
 web/css/reference/properties/row-rule,null
 web/css/reference/properties/row-rule-break,null
 web/css/reference/properties/row-rule-color,null
+web/css/reference/properties/row-rule-inset,null
 web/css/reference/properties/row-rule-inset-cap,null
 web/css/reference/properties/row-rule-inset-cap-end,null
 web/css/reference/properties/row-rule-inset-cap-start,null
