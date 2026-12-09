@@ -3454,7 +3454,6 @@ web/api/delaynode,null
 web/api/delaynode/delaynode,null
 web/api/delaynode/delaytime,null
 web/api/delegatedinktrailpresenter,null
-web/api/delegatedinktrailpresenter/expectedimprovement,null
 web/api/delegatedinktrailpresenter/presentationarea,null
 web/api/delegatedinktrailpresenter/updateinktrailstartpoint,null
 web/api/deprecationreport,null
