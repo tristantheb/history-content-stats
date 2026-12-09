@@ -1898,7 +1898,7 @@ mozilla/add-ons/webextensions/working_with_the_tabs_api,3116241f515352d336d2edb4
 mozilla/add-ons/webextensions/your_first_webextension,3116241f515352d336d2edb460cebfe99d43aea7,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/your_second_webextension,3116241f515352d336d2edb460cebfe99d43aea7,Mozilla|Firefox Add-ons
 mozilla/firefox,7b8768d410a281446b0b95627c531d852e624353,Mozilla|Firefox
-mozilla/firefox/experimental_features,2aa4bedae1086065908914c08bc2bd4228144509,Mozilla|Firefox
+mozilla/firefox/experimental_features,b0e2d5667cc416443c5c3913115d006fe8a38812,Mozilla|Firefox
 mozilla/firefox/releases,1d3d0c10ebf5c8c55f75b9adce74d1e5001866c6,Mozilla|Firefox|Versions
 mozilla/firefox/releases/1.5,85fccefc8066bd49af4ddafc12c77f35265c7e2d,Mozilla|Firefox|Versions
 mozilla/firefox/releases/1.5/changing_the_priority_of_http_requests,594ae0d4ffb6326a9529fe366d30ca633309ee30,Mozilla|Firefox|Versions
@@ -1974,7 +1974,7 @@ mozilla/firefox/releases/159,4bf4746470a4d0bd53e4ae7d320849d0c912bb10,Mozilla|Fi
 mozilla/firefox/releases/16,e3a2272d272f21ea38e5fff9bd6ccec2d0dfb1a8,Mozilla|Firefox|Versions
 mozilla/firefox/releases/160,5b678632840c829c7f0ac157372e46cfcb60bc91,Mozilla|Firefox|Versions
 mozilla/firefox/releases/161,162155a37a57fc2ac6fab1f70d51ecd2d7e0b53d,Mozilla|Firefox|Versions
-mozilla/firefox/releases/162,2aa4bedae1086065908914c08bc2bd4228144509,Mozilla|Firefox|Versions
+mozilla/firefox/releases/162,5196867523acfb4f89480ddee12c35d0f5fd9a5e,Mozilla|Firefox|Versions
 mozilla/firefox/releases/163,162155a37a57fc2ac6fab1f70d51ecd2d7e0b53d,Mozilla|Firefox|Versions
 mozilla/firefox/releases/164,162155a37a57fc2ac6fab1f70d51ecd2d7e0b53d,Mozilla|Firefox|Versions
 mozilla/firefox/releases/17,83f4e64da466670c3700110da364546253eae127,Mozilla|Firefox|Versions
@@ -3453,8 +3453,7 @@ web/api/deferredrequestinit,2eb88572e8e972bb87a446f17a4a9a23de0108b5,Web APIs
 web/api/delaynode,a4fcf79b60471db6f148fa4ba36f2cdeafbbeb70,Web APIs
 web/api/delaynode/delaynode,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
 web/api/delaynode/delaytime,be8f7f155a48e11b30c240f8731afb1845f85378,Web APIs
-web/api/delegatedinktrailpresenter,f336c5b6795a562c64fe859aa9ee2becf223ad8a,Web APIs
-web/api/delegatedinktrailpresenter/expectedimprovement,ca6052779ddca9f6d99665f12c39aa2d85d85733,Web APIs
+web/api/delegatedinktrailpresenter,582aff2ccdae0b5b3a2256d394cae821f4e840b2,Web APIs
 web/api/delegatedinktrailpresenter/presentationarea,0c81cbce5f95a0be935724bcd936f5592774eb3a,Web APIs
 web/api/delegatedinktrailpresenter/updateinktrailstartpoint,aba807125c2353106efb38decb31def1c5236224,Web APIs
 web/api/deprecationreport,09d8ff096be97b28ea415fc4c68fb1cff0ff8af9,Web APIs
@@ -10648,7 +10647,7 @@ web/css/how_to/layout_cookbook/breadcrumb_navigation,85fccefc8066bd49af4ddafc12c
 web/css/how_to/layout_cookbook/card,85fccefc8066bd49af4ddafc12c77f35265c7e2d,CSS|How To
 web/css/how_to/layout_cookbook/center_an_element,85fccefc8066bd49af4ddafc12c77f35265c7e2d,CSS|How To
 web/css/how_to/layout_cookbook/column_layouts,85fccefc8066bd49af4ddafc12c77f35265c7e2d,CSS|How To
-web/css/how_to/layout_cookbook/contribute_a_recipe,55326f330a6ae829494c7606b1bd47b2c0f9d888,CSS|How To
+web/css/how_to/layout_cookbook/contribute_a_recipe,c2e454dac293b285512568e79cb30ed83f14b327,CSS|How To
 web/css/how_to/layout_cookbook/contribute_a_recipe/cookbook_template,f3bf4e2bd456159093d3820253be9f266ace070a,CSS|How To
 web/css/how_to/layout_cookbook/grid_wrapper,0ab262675372b83fc870accf3dc46d6a367c451c,CSS|How To
 web/css/how_to/layout_cookbook/list_group_with_badges,85fccefc8066bd49af4ddafc12c77f35265c7e2d,CSS|How To
