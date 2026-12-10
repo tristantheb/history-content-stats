@@ -5154,6 +5154,13 @@ web/api/htmlinputelement/webkitdirectory,null
 web/api/htmlinputelement/webkitentries,null
 web/api/htmlinputelement/width,null
 web/api/htmlinputelement/willvalidate,null
+web/api/htmlinstallelement,null
+web/api/htmlinstallelement/installresult_event,null
+web/api/htmlinstallelement/invalidreason,null
+web/api/htmlinstallelement/isvalid,null
+web/api/htmlinstallelement/manifest,null
+web/api/htmlinstallelement/manifestid,null
+web/api/htmlinstallelement/validationstatuschange_event,null
 web/api/htmllabelelement,null
 web/api/htmllabelelement/control,null
 web/api/htmllabelelement/form,null
@@ -5735,6 +5742,9 @@ web/api/insertable_streams_for_mediastreamtrack_api,null
 web/api/installevent,null
 web/api/installevent/addroutes,null
 web/api/installevent/installevent,null
+web/api/installresultevent,null
+web/api/installresultevent/installresultevent,null
+web/api/installresultevent/result,null
 web/api/integrityviolationreport,null
 web/api/interactioncontentfulpaint,null
 web/api/interactioncontentfulpaint/interactionid,null
@@ -6356,6 +6366,7 @@ web/api/navigator/gpu,null
 web/api/navigator/hardwareconcurrency,null
 web/api/navigator/hid,null
 web/api/navigator/ink,null
+web/api/navigator/install,null
 web/api/navigator/javaenabled,1
 web/api/navigator/keyboard,null
 web/api/navigator/language,5
@@ -11726,6 +11737,7 @@ web/html/guides/content_categories,null
 web/html/guides/date_and_time_formats,null
 web/html/guides/microdata,null
 web/html/guides/microformats,null
+web/html/guides/permission_elements,null
 web/html/guides/quirks_mode_and_standards_mode,null
 web/html/guides/responsive_images,null
 web/html/how_to,null
@@ -11854,6 +11866,7 @@ web/html/reference/elements/input/time,null
 web/html/reference/elements/input/url,null
 web/html/reference/elements/input/week,null
 web/html/reference/elements/ins,null
+web/html/reference/elements/install,null
 web/html/reference/elements/kbd,null
 web/html/reference/elements/label,null
 web/html/reference/elements/legend,null
@@ -12185,6 +12198,7 @@ web/http/reference/headers/permissions-policy/summarizer,null
 web/http/reference/headers/permissions-policy/translator,null
 web/http/reference/headers/permissions-policy/unload,null
 web/http/reference/headers/permissions-policy/usb,null
+web/http/reference/headers/permissions-policy/web-app-installation,null
 web/http/reference/headers/permissions-policy/web-share,null
 web/http/reference/headers/permissions-policy/window-management,null
 web/http/reference/headers/permissions-policy/xr-spatial-tracking,null
