@@ -1898,7 +1898,7 @@ mozilla/add-ons/webextensions/working_with_the_tabs_api,null
 mozilla/add-ons/webextensions/your_first_webextension,null
 mozilla/add-ons/webextensions/your_second_webextension,8
 mozilla/firefox,0
-mozilla/firefox/experimental_features,34
+mozilla/firefox/experimental_features,35
 mozilla/firefox/releases,0
 mozilla/firefox/releases/1.5,0
 mozilla/firefox/releases/1.5/changing_the_priority_of_http_requests,0
@@ -1974,7 +1974,7 @@ mozilla/firefox/releases/159,0
 mozilla/firefox/releases/16,0
 mozilla/firefox/releases/160,0
 mozilla/firefox/releases/161,1
-mozilla/firefox/releases/162,10
+mozilla/firefox/releases/162,11
 mozilla/firefox/releases/163,null
 mozilla/firefox/releases/164,null
 mozilla/firefox/releases/17,0
@@ -5021,19 +5021,19 @@ web/api/htmlformelement/submit,0
 web/api/htmlformelement/submit_event,1
 web/api/htmlformelement/target,0
 web/api/htmlframesetelement,0
-web/api/htmlgeolocationelement,1
+web/api/htmlgeolocationelement,2
 web/api/htmlgeolocationelement/autolocate,0
 web/api/htmlgeolocationelement/error,0
 web/api/htmlgeolocationelement/htmlgeolocationelement,1
 web/api/htmlgeolocationelement/initialpermissionstatus,1
-web/api/htmlgeolocationelement/invalidreason,0
-web/api/htmlgeolocationelement/isvalid,0
+web/api/htmlgeolocationelement/invalidreason,1
+web/api/htmlgeolocationelement/isvalid,1
 web/api/htmlgeolocationelement/location_event,1
 web/api/htmlgeolocationelement/permissionstatus,0
 web/api/htmlgeolocationelement/position,0
 web/api/htmlgeolocationelement/promptaction_event,1
 web/api/htmlgeolocationelement/promptdismiss_event,1
-web/api/htmlgeolocationelement/validationstatuschange_event,1
+web/api/htmlgeolocationelement/validationstatuschange_event,2
 web/api/htmlgeolocationelement/watch,0
 web/api/htmlheadelement,0
 web/api/htmlheadingelement,0
@@ -5154,6 +5154,13 @@ web/api/htmlinputelement/webkitdirectory,0
 web/api/htmlinputelement/webkitentries,0
 web/api/htmlinputelement/width,0
 web/api/htmlinputelement/willvalidate,0
+web/api/htmlinstallelement,null
+web/api/htmlinstallelement/installresult_event,null
+web/api/htmlinstallelement/invalidreason,null
+web/api/htmlinstallelement/isvalid,null
+web/api/htmlinstallelement/manifest,null
+web/api/htmlinstallelement/manifestid,null
+web/api/htmlinstallelement/validationstatuschange_event,null
 web/api/htmllabelelement,0
 web/api/htmllabelelement/control,0
 web/api/htmllabelelement/form,0
@@ -5735,6 +5742,9 @@ web/api/insertable_streams_for_mediastreamtrack_api,null
 web/api/installevent,null
 web/api/installevent/addroutes,null
 web/api/installevent/installevent,null
+web/api/installresultevent,null
+web/api/installresultevent/installresultevent,null
+web/api/installresultevent/result,null
 web/api/integrityviolationreport,null
 web/api/interactioncontentfulpaint,null
 web/api/interactioncontentfulpaint/interactionid,null
@@ -6356,6 +6366,7 @@ web/api/navigator/gpu,null
 web/api/navigator/hardwareconcurrency,null
 web/api/navigator/hid,null
 web/api/navigator/ink,null
+web/api/navigator/install,null
 web/api/navigator/javaenabled,null
 web/api/navigator/keyboard,null
 web/api/navigator/language,null
@@ -9832,7 +9843,7 @@ web/api/window/afterprint_event,1
 web/api/window/alert,0
 web/api/window/appinstalled_event,1
 web/api/window/atob,1
-web/api/window/beforeinstallprompt_event,1
+web/api/window/beforeinstallprompt_event,2
 web/api/window/beforeprint_event,1
 web/api/window/beforeunload_event,3
 web/api/window/blur,0
@@ -10732,7 +10743,7 @@ web/css/reference/at-rules/@media/pointer,0
 web/css/reference/at-rules/@media/prefers-color-scheme,1
 web/css/reference/at-rules/@media/prefers-contrast,0
 web/css/reference/at-rules/@media/prefers-reduced-data,0
-web/css/reference/at-rules/@media/prefers-reduced-motion,0
+web/css/reference/at-rules/@media/prefers-reduced-motion,1
 web/css/reference/at-rules/@media/prefers-reduced-transparency,0
 web/css/reference/at-rules/@media/resolution,0
 web/css/reference/at-rules/@media/scan,0
@@ -11532,7 +11543,7 @@ web/css/reference/values/acos,0
 web/css/reference/values/alpha-value,2
 web/css/reference/values/anchor,0
 web/css/reference/values/anchor-size,0
-web/css/reference/values/angle,1
+web/css/reference/values/angle,2
 web/css/reference/values/angle-percentage,1
 web/css/reference/values/animation-action,null
 web/css/reference/values/asin,0
@@ -11726,6 +11737,7 @@ web/html/guides/content_categories,0
 web/html/guides/date_and_time_formats,0
 web/html/guides/microdata,0
 web/html/guides/microformats,0
+web/html/guides/permission_elements,null
 web/html/guides/quirks_mode_and_standards_mode,0
 web/html/guides/responsive_images,0
 web/html/how_to,0
@@ -11820,7 +11832,7 @@ web/html/reference/elements/footer,0
 web/html/reference/elements/form,0
 web/html/reference/elements/frame,0
 web/html/reference/elements/frameset,0
-web/html/reference/elements/geolocation,0
+web/html/reference/elements/geolocation,1
 web/html/reference/elements/head,0
 web/html/reference/elements/header,1
 web/html/reference/elements/heading_elements,0
@@ -11854,6 +11866,7 @@ web/html/reference/elements/input/time,0
 web/html/reference/elements/input/url,0
 web/html/reference/elements/input/week,0
 web/html/reference/elements/ins,0
+web/html/reference/elements/install,null
 web/html/reference/elements/kbd,1
 web/html/reference/elements/label,1
 web/html/reference/elements/legend,0
@@ -12133,7 +12146,7 @@ web/http/reference/headers/no-vary-search,0
 web/http/reference/headers/observe-browsing-topics,0
 web/http/reference/headers/origin,0
 web/http/reference/headers/origin-agent-cluster,1
-web/http/reference/headers/permissions-policy,3
+web/http/reference/headers/permissions-policy,4
 web/http/reference/headers/permissions-policy-report-only,0
 web/http/reference/headers/permissions-policy/accelerometer,0
 web/http/reference/headers/permissions-policy/ambient-light-sensor,0
@@ -12185,6 +12198,7 @@ web/http/reference/headers/permissions-policy/summarizer,0
 web/http/reference/headers/permissions-policy/translator,0
 web/http/reference/headers/permissions-policy/unload,0
 web/http/reference/headers/permissions-policy/usb,0
+web/http/reference/headers/permissions-policy/web-app-installation,null
 web/http/reference/headers/permissions-policy/web-share,0
 web/http/reference/headers/permissions-policy/window-management,0
 web/http/reference/headers/permissions-policy/xr-spatial-tracking,0
@@ -13877,7 +13891,7 @@ web/progressive_web_apps/tutorials,4
 web/progressive_web_apps/tutorials/cycletracker,9
 web/progressive_web_apps/tutorials/cycletracker/html_and_css,2
 web/progressive_web_apps/tutorials/cycletracker/javascript_functionality,14
-web/progressive_web_apps/tutorials/cycletracker/manifest_file,27
+web/progressive_web_apps/tutorials/cycletracker/manifest_file,28
 web/progressive_web_apps/tutorials/cycletracker/secure_connection,17
 web/progressive_web_apps/tutorials/cycletracker/service_workers,null
 web/progressive_web_apps/tutorials/js13kgames,5

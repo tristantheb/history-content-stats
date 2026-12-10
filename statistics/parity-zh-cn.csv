@@ -5154,6 +5154,13 @@ web/api/htmlinputelement/webkitdirectory,null
 web/api/htmlinputelement/webkitentries,null
 web/api/htmlinputelement/width,null
 web/api/htmlinputelement/willvalidate,null
+web/api/htmlinstallelement,null
+web/api/htmlinstallelement/installresult_event,null
+web/api/htmlinstallelement/invalidreason,null
+web/api/htmlinstallelement/isvalid,null
+web/api/htmlinstallelement/manifest,null
+web/api/htmlinstallelement/manifestid,null
+web/api/htmlinstallelement/validationstatuschange_event,null
 web/api/htmllabelelement,1
 web/api/htmllabelelement/control,1
 web/api/htmllabelelement/form,3
@@ -5735,6 +5742,9 @@ web/api/insertable_streams_for_mediastreamtrack_api,null
 web/api/installevent,null
 web/api/installevent/addroutes,null
 web/api/installevent/installevent,null
+web/api/installresultevent,null
+web/api/installresultevent/installresultevent,null
+web/api/installresultevent/result,null
 web/api/integrityviolationreport,null
 web/api/interactioncontentfulpaint,null
 web/api/interactioncontentfulpaint/interactionid,null
@@ -6325,7 +6335,7 @@ web/api/navigationtransition/finished,2
 web/api/navigationtransition/from,2
 web/api/navigationtransition/navigationtype,2
 web/api/navigationtransition/to,null
-web/api/navigator,6
+web/api/navigator,7
 web/api/navigator/activevrdisplays,5
 web/api/navigator/appcodename,4
 web/api/navigator/appname,4
@@ -6356,6 +6366,7 @@ web/api/navigator/gpu,3
 web/api/navigator/hardwareconcurrency,1
 web/api/navigator/hid,1
 web/api/navigator/ink,2
+web/api/navigator/install,null
 web/api/navigator/javaenabled,1
 web/api/navigator/keyboard,0
 web/api/navigator/language,2
@@ -6930,7 +6941,7 @@ web/api/periodicwave/periodicwave,null
 web/api/permissions,0
 web/api/permissions/query,2
 web/api/permissions/revoke,3
-web/api/permissions_api,6
+web/api/permissions_api,7
 web/api/permissions_api/using_the_permissions_api,0
 web/api/permissionspolicyviolationreport,null
 web/api/permissionstatus,0
@@ -11532,7 +11543,7 @@ web/css/reference/values/acos,null
 web/css/reference/values/alpha-value,8
 web/css/reference/values/anchor,null
 web/css/reference/values/anchor-size,null
-web/css/reference/values/angle,8
+web/css/reference/values/angle,9
 web/css/reference/values/angle-percentage,7
 web/css/reference/values/animation-action,null
 web/css/reference/values/asin,null
@@ -11726,6 +11737,7 @@ web/html/guides/content_categories,7
 web/html/guides/date_and_time_formats,null
 web/html/guides/microdata,null
 web/html/guides/microformats,4
+web/html/guides/permission_elements,null
 web/html/guides/quirks_mode_and_standards_mode,null
 web/html/guides/responsive_images,6
 web/html/how_to,0
@@ -11854,6 +11866,7 @@ web/html/reference/elements/input/time,null
 web/html/reference/elements/input/url,2
 web/html/reference/elements/input/week,null
 web/html/reference/elements/ins,null
+web/html/reference/elements/install,null
 web/html/reference/elements/kbd,null
 web/html/reference/elements/label,null
 web/html/reference/elements/legend,5
@@ -12133,7 +12146,7 @@ web/http/reference/headers/no-vary-search,null
 web/http/reference/headers/observe-browsing-topics,null
 web/http/reference/headers/origin,null
 web/http/reference/headers/origin-agent-cluster,null
-web/http/reference/headers/permissions-policy,6
+web/http/reference/headers/permissions-policy,7
 web/http/reference/headers/permissions-policy-report-only,null
 web/http/reference/headers/permissions-policy/accelerometer,3
 web/http/reference/headers/permissions-policy/ambient-light-sensor,3
@@ -12185,6 +12198,7 @@ web/http/reference/headers/permissions-policy/summarizer,null
 web/http/reference/headers/permissions-policy/translator,null
 web/http/reference/headers/permissions-policy/unload,null
 web/http/reference/headers/permissions-policy/usb,null
+web/http/reference/headers/permissions-policy/web-app-installation,null
 web/http/reference/headers/permissions-policy/web-share,2
 web/http/reference/headers/permissions-policy/window-management,null
 web/http/reference/headers/permissions-policy/xr-spatial-tracking,null
@@ -13832,7 +13846,7 @@ web/progressive_web_apps/guides,0
 web/progressive_web_apps/guides/best_practices,null
 web/progressive_web_apps/guides/caching,null
 web/progressive_web_apps/guides/installing,null
-web/progressive_web_apps/guides/making_pwas_installable,19
+web/progressive_web_apps/guides/making_pwas_installable,20
 web/progressive_web_apps/guides/offline_and_background_operation,null
 web/progressive_web_apps/guides/what_is_a_progressive_web_app,null
 web/progressive_web_apps/how_to,0

@@ -5154,6 +5154,13 @@ web/api/htmlinputelement/webkitdirectory,0
 web/api/htmlinputelement/webkitentries,0
 web/api/htmlinputelement/width,0
 web/api/htmlinputelement/willvalidate,0
+web/api/htmlinstallelement,0
+web/api/htmlinstallelement/installresult_event,0
+web/api/htmlinstallelement/invalidreason,0
+web/api/htmlinstallelement/isvalid,0
+web/api/htmlinstallelement/manifest,0
+web/api/htmlinstallelement/manifestid,0
+web/api/htmlinstallelement/validationstatuschange_event,0
 web/api/htmllabelelement,0
 web/api/htmllabelelement/control,0
 web/api/htmllabelelement/form,0
@@ -5735,6 +5742,9 @@ web/api/insertable_streams_for_mediastreamtrack_api,0
 web/api/installevent,0
 web/api/installevent/addroutes,0
 web/api/installevent/installevent,0
+web/api/installresultevent,0
+web/api/installresultevent/installresultevent,0
+web/api/installresultevent/result,0
 web/api/integrityviolationreport,0
 web/api/interactioncontentfulpaint,0
 web/api/interactioncontentfulpaint/interactionid,0
@@ -6356,6 +6366,7 @@ web/api/navigator/gpu,0
 web/api/navigator/hardwareconcurrency,0
 web/api/navigator/hid,0
 web/api/navigator/ink,0
+web/api/navigator/install,0
 web/api/navigator/javaenabled,0
 web/api/navigator/keyboard,0
 web/api/navigator/language,0
@@ -11726,6 +11737,7 @@ web/html/guides/content_categories,0
 web/html/guides/date_and_time_formats,0
 web/html/guides/microdata,0
 web/html/guides/microformats,0
+web/html/guides/permission_elements,0
 web/html/guides/quirks_mode_and_standards_mode,0
 web/html/guides/responsive_images,0
 web/html/how_to,0
@@ -11854,6 +11866,7 @@ web/html/reference/elements/input/time,0
 web/html/reference/elements/input/url,0
 web/html/reference/elements/input/week,0
 web/html/reference/elements/ins,0
+web/html/reference/elements/install,0
 web/html/reference/elements/kbd,0
 web/html/reference/elements/label,0
 web/html/reference/elements/legend,0
@@ -12185,6 +12198,7 @@ web/http/reference/headers/permissions-policy/summarizer,0
 web/http/reference/headers/permissions-policy/translator,0
 web/http/reference/headers/permissions-policy/unload,0
 web/http/reference/headers/permissions-policy/usb,0
+web/http/reference/headers/permissions-policy/web-app-installation,0
 web/http/reference/headers/permissions-policy/web-share,0
 web/http/reference/headers/permissions-policy/window-management,0
 web/http/reference/headers/permissions-policy/xr-spatial-tracking,0
