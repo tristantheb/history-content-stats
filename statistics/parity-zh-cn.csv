@@ -11135,7 +11135,7 @@ web/css/reference/properties/order,3
 web/css/reference/properties/orphans,4
 web/css/reference/properties/outline,null
 web/css/reference/properties/outline-color,null
-web/css/reference/properties/outline-offset,3
+web/css/reference/properties/outline-offset,4
 web/css/reference/properties/outline-style,null
 web/css/reference/properties/outline-width,5
 web/css/reference/properties/overflow,null
@@ -11966,7 +11966,7 @@ web/html/reference/global_attributes/itemtype,null
 web/html/reference/global_attributes/lang,null
 web/html/reference/global_attributes/nonce,6
 web/html/reference/global_attributes/part,0
-web/html/reference/global_attributes/popover,14
+web/html/reference/global_attributes/popover,15
 web/html/reference/global_attributes/slot,null
 web/html/reference/global_attributes/spellcheck,5
 web/html/reference/global_attributes/style,5
