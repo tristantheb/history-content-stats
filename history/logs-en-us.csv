@@ -1975,7 +1975,7 @@ mozilla/firefox/releases/16,e3a2272d272f21ea38e5fff9bd6ccec2d0dfb1a8,Mozilla|Fir
 mozilla/firefox/releases/160,5b678632840c829c7f0ac157372e46cfcb60bc91,Mozilla|Firefox|Versions
 mozilla/firefox/releases/161,162155a37a57fc2ac6fab1f70d51ecd2d7e0b53d,Mozilla|Firefox|Versions
 mozilla/firefox/releases/162,85a328c457e09389f5aa49e6df077fdebf695ae5,Mozilla|Firefox|Versions
-mozilla/firefox/releases/163,162155a37a57fc2ac6fab1f70d51ecd2d7e0b53d,Mozilla|Firefox|Versions
+mozilla/firefox/releases/163,1d69b64680209a5da4cf9e0a93f5575f9c595143,Mozilla|Firefox|Versions
 mozilla/firefox/releases/164,162155a37a57fc2ac6fab1f70d51ecd2d7e0b53d,Mozilla|Firefox|Versions
 mozilla/firefox/releases/17,83f4e64da466670c3700110da364546253eae127,Mozilla|Firefox|Versions
 mozilla/firefox/releases/18,83f4e64da466670c3700110da364546253eae127,Mozilla|Firefox|Versions
@@ -6969,8 +6969,8 @@ web/api/pointerevent/tiltx,f336c5b6795a562c64fe859aa9ee2becf223ad8a,Web APIs
 web/api/pointerevent/tilty,f336c5b6795a562c64fe859aa9ee2becf223ad8a,Web APIs
 web/api/pointerevent/twist,2ccbd062264d0a2a34f185a3386cb272f42c50f5,Web APIs
 web/api/pointerevent/width,2ccbd062264d0a2a34f185a3386cb272f42c50f5,Web APIs
-web/api/popover_api,f81527232ae480626f8cec10a7d2775a698be30a,Web APIs
-web/api/popover_api/using,93149226b6b94a770731d262508f5c4aa10bcbed,Web APIs
+web/api/popover_api,37eba6a9979b52d21f6874f11b72488916a5eff8,Web APIs
+web/api/popover_api/using,37eba6a9979b52d21f6874f11b72488916a5eff8,Web APIs
 web/api/popover_api/using_interest_invokers,995f8bcede5aa8ca40921b030deef7524ce9e1a3,Web APIs
 web/api/popstateevent,082221e2a29b7bea7a3029cd71442c8f294a8422,Web APIs
 web/api/popstateevent/hasuavisualtransition,0496643fbc14a6bad2bf46c94ab27c541f6928ff,Web APIs
@@ -11135,7 +11135,7 @@ web/css/reference/properties/order,bcbb4bd6a80292c0663b723d5466759cfaaa8315,CSS|
 web/css/reference/properties/orphans,e4ed2e4bfb88dab98ae65c44c134e3359b623d9b,CSS|Properties
 web/css/reference/properties/outline,d1cf7346516383565b51a125c064ae3d5d893526,CSS|Properties
 web/css/reference/properties/outline-color,4371d98674430c6693a5111df85438e7f5aa8fb7,CSS|Properties
-web/css/reference/properties/outline-offset,f382f345d642cdf970530cf1db6bde8c4da33398,CSS|Properties
+web/css/reference/properties/outline-offset,8e384c737e5c3e7424d364b7fd1f75f7c72b20d9,CSS|Properties
 web/css/reference/properties/outline-style,3fb9ea0187429234b47cb0385a9515a69757fe63,CSS|Properties
 web/css/reference/properties/outline-width,3fb9ea0187429234b47cb0385a9515a69757fe63,CSS|Properties
 web/css/reference/properties/overflow,0e4db835c8abee4ec3813eb29414edd1189d463c,CSS|Properties
@@ -11966,7 +11966,7 @@ web/html/reference/global_attributes/itemtype,9c70c6ff09189cad43d40e241fbd2fe673
 web/html/reference/global_attributes/lang,8ed465762d06fa17f7cc6adb3e2be9b57df03e9b,HTML|Global Attributes
 web/html/reference/global_attributes/nonce,9c70c6ff09189cad43d40e241fbd2fe67349c3c2,HTML|Global Attributes
 web/html/reference/global_attributes/part,9c70c6ff09189cad43d40e241fbd2fe67349c3c2,HTML|Global Attributes
-web/html/reference/global_attributes/popover,d16355b5ec024c990cff93dc36232c95d944bfce,HTML|Global Attributes
+web/html/reference/global_attributes/popover,37eba6a9979b52d21f6874f11b72488916a5eff8,HTML|Global Attributes
 web/html/reference/global_attributes/slot,9c70c6ff09189cad43d40e241fbd2fe67349c3c2,HTML|Global Attributes
 web/html/reference/global_attributes/spellcheck,8d9cda4e9080e9c324a521f40c7e0704ef94ce07,HTML|Global Attributes
 web/html/reference/global_attributes/style,bcb7d4dde9f0a43664c64587d9d70b8835286eb7,HTML|Global Attributes

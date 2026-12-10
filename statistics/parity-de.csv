@@ -1975,7 +1975,7 @@ mozilla/firefox/releases/16,0
 mozilla/firefox/releases/160,0
 mozilla/firefox/releases/161,0
 mozilla/firefox/releases/162,0
-mozilla/firefox/releases/163,0
+mozilla/firefox/releases/163,1
 mozilla/firefox/releases/164,0
 mozilla/firefox/releases/17,0
 mozilla/firefox/releases/18,0
@@ -6969,8 +6969,8 @@ web/api/pointerevent/tiltx,0
 web/api/pointerevent/tilty,0
 web/api/pointerevent/twist,0
 web/api/pointerevent/width,0
-web/api/popover_api,0
-web/api/popover_api/using,0
+web/api/popover_api,1
+web/api/popover_api/using,1
 web/api/popover_api/using_interest_invokers,0
 web/api/popstateevent,0
 web/api/popstateevent/hasuavisualtransition,0
@@ -11135,7 +11135,7 @@ web/css/reference/properties/order,0
 web/css/reference/properties/orphans,0
 web/css/reference/properties/outline,0
 web/css/reference/properties/outline-color,0
-web/css/reference/properties/outline-offset,0
+web/css/reference/properties/outline-offset,1
 web/css/reference/properties/outline-style,0
 web/css/reference/properties/outline-width,0
 web/css/reference/properties/overflow,0
@@ -11966,7 +11966,7 @@ web/html/reference/global_attributes/itemtype,0
 web/html/reference/global_attributes/lang,0
 web/html/reference/global_attributes/nonce,0
 web/html/reference/global_attributes/part,0
-web/html/reference/global_attributes/popover,0
+web/html/reference/global_attributes/popover,1
 web/html/reference/global_attributes/slot,0
 web/html/reference/global_attributes/spellcheck,0
 web/html/reference/global_attributes/style,0
