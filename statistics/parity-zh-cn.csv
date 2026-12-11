@@ -5755,7 +5755,7 @@ web/api/interactioncontentfulpaint/tojson,null
 web/api/interestevent,null
 web/api/interestevent/interestevent,null
 web/api/interestevent/source,null
-web/api/intersection_observer_api,1
+web/api/intersection_observer_api,2
 web/api/intersection_observer_api/timing_element_visibility,null
 web/api/intersectionobserver,null
 web/api/intersectionobserver/delay,null
@@ -6335,7 +6335,7 @@ web/api/navigationtransition/finished,2
 web/api/navigationtransition/from,2
 web/api/navigationtransition/navigationtype,2
 web/api/navigationtransition/to,null
-web/api/navigator,7
+web/api/navigator,8
 web/api/navigator/activevrdisplays,5
 web/api/navigator/appcodename,4
 web/api/navigator/appname,4
