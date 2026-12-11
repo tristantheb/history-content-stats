@@ -12038,7 +12038,7 @@ web/http/guides/redirections,0
 web/http/guides/session,0
 web/http/guides/user-agent_reduction,0
 web/http/reference,0
-web/http/reference/headers,1
+web/http/reference/headers,2
 web/http/reference/headers/accept,0
 web/http/reference/headers/accept-ch,0
 web/http/reference/headers/accept-encoding,2
@@ -12110,7 +12110,7 @@ web/http/reference/headers/content-type,0
 web/http/reference/headers/cookie,0
 web/http/reference/headers/critical-ch,0
 web/http/reference/headers/cross-origin-embedder-policy,0
-web/http/reference/headers/cross-origin-embedder-policy-report-only,0
+web/http/reference/headers/cross-origin-embedder-policy-report-only,1
 web/http/reference/headers/cross-origin-opener-policy,0
 web/http/reference/headers/cross-origin-resource-policy,0
 web/http/reference/headers/date,0

@@ -12038,7 +12038,7 @@ web/http/guides/redirections,6
 web/http/guides/session,null
 web/http/guides/user-agent_reduction,null
 web/http/reference,1
-web/http/reference/headers,24
+web/http/reference/headers,25
 web/http/reference/headers/accept,1
 web/http/reference/headers/accept-ch,5
 web/http/reference/headers/accept-encoding,8
