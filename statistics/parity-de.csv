@@ -1898,7 +1898,7 @@ mozilla/add-ons/webextensions/working_with_the_tabs_api,0
 mozilla/add-ons/webextensions/your_first_webextension,0
 mozilla/add-ons/webextensions/your_second_webextension,0
 mozilla/firefox,0
-mozilla/firefox/experimental_features,1
+mozilla/firefox/experimental_features,0
 mozilla/firefox/releases,0
 mozilla/firefox/releases/1.5,0
 mozilla/firefox/releases/1.5/changing_the_priority_of_http_requests,0
@@ -1974,7 +1974,7 @@ mozilla/firefox/releases/159,0
 mozilla/firefox/releases/16,0
 mozilla/firefox/releases/160,0
 mozilla/firefox/releases/161,0
-mozilla/firefox/releases/162,1
+mozilla/firefox/releases/162,0
 mozilla/firefox/releases/163,0
 mozilla/firefox/releases/164,0
 mozilla/firefox/releases/17,0
@@ -2296,7 +2296,7 @@ web/api/abortsignal/throwifaborted,0
 web/api/abortsignal/timeout_static,0
 web/api/absoluteorientationsensor,0
 web/api/absoluteorientationsensor/absoluteorientationsensor,0
-web/api/abstractrange,1
+web/api/abstractrange,0
 web/api/abstractrange/collapsed,0
 web/api/abstractrange/endcontainer,0
 web/api/abstractrange/endoffset,0
@@ -5742,9 +5742,9 @@ web/api/insertable_streams_for_mediastreamtrack_api,0
 web/api/installevent,0
 web/api/installevent/addroutes,0
 web/api/installevent/installevent,0
-web/api/installresultevent,1
-web/api/installresultevent/installresultevent,1
-web/api/installresultevent/result,1
+web/api/installresultevent,0
+web/api/installresultevent/installresultevent,0
+web/api/installresultevent/result,0
 web/api/integrityviolationreport,0
 web/api/interactioncontentfulpaint,0
 web/api/interactioncontentfulpaint/interactionid,0
@@ -5755,10 +5755,10 @@ web/api/interactioncontentfulpaint/tojson,0
 web/api/interestevent,0
 web/api/interestevent/interestevent,0
 web/api/interestevent/source,0
-web/api/intersection_observer_api,1
+web/api/intersection_observer_api,0
 web/api/intersection_observer_api/timing_element_visibility,0
-web/api/intersectionobserver,1
-web/api/intersectionobserver/delay,1
+web/api/intersectionobserver,0
+web/api/intersectionobserver/delay,0
 web/api/intersectionobserver/disconnect,0
 web/api/intersectionobserver/intersectionobserver,0
 web/api/intersectionobserver/observe,0
@@ -6335,7 +6335,7 @@ web/api/navigationtransition/finished,0
 web/api/navigationtransition/from,0
 web/api/navigationtransition/navigationtype,0
 web/api/navigationtransition/to,0
-web/api/navigator,1
+web/api/navigator,0
 web/api/navigator/activevrdisplays,0
 web/api/navigator/appcodename,0
 web/api/navigator/appname,0
@@ -6366,7 +6366,7 @@ web/api/navigator/gpu,0
 web/api/navigator/hardwareconcurrency,0
 web/api/navigator/hid,0
 web/api/navigator/ink,0
-web/api/navigator/install,1
+web/api/navigator/install,0
 web/api/navigator/javaenabled,0
 web/api/navigator/keyboard,0
 web/api/navigator/language,0
