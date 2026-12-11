@@ -1898,7 +1898,7 @@ mozilla/add-ons/webextensions/working_with_the_tabs_api,null
 mozilla/add-ons/webextensions/your_first_webextension,0
 mozilla/add-ons/webextensions/your_second_webextension,0
 mozilla/firefox,0
-mozilla/firefox/experimental_features,7
+mozilla/firefox/experimental_features,8
 mozilla/firefox/releases,0
 mozilla/firefox/releases/1.5,0
 mozilla/firefox/releases/1.5/changing_the_priority_of_http_requests,0
@@ -2296,7 +2296,7 @@ web/api/abortsignal/throwifaborted,1
 web/api/abortsignal/timeout_static,1
 web/api/absoluteorientationsensor,3
 web/api/absoluteorientationsensor/absoluteorientationsensor,2
-web/api/abstractrange,1
+web/api/abstractrange,2
 web/api/abstractrange/collapsed,0
 web/api/abstractrange/endcontainer,1
 web/api/abstractrange/endoffset,1
@@ -5755,10 +5755,10 @@ web/api/interactioncontentfulpaint/tojson,null
 web/api/interestevent,0
 web/api/interestevent/interestevent,0
 web/api/interestevent/source,0
-web/api/intersection_observer_api,8
+web/api/intersection_observer_api,9
 web/api/intersection_observer_api/timing_element_visibility,5
-web/api/intersectionobserver,0
-web/api/intersectionobserver/delay,0
+web/api/intersectionobserver,1
+web/api/intersectionobserver/delay,1
 web/api/intersectionobserver/disconnect,0
 web/api/intersectionobserver/intersectionobserver,1
 web/api/intersectionobserver/observe,1
@@ -6335,7 +6335,7 @@ web/api/navigationtransition/finished,null
 web/api/navigationtransition/from,null
 web/api/navigationtransition/navigationtype,null
 web/api/navigationtransition/to,null
-web/api/navigator,4
+web/api/navigator,5
 web/api/navigator/activevrdisplays,6
 web/api/navigator/appcodename,4
 web/api/navigator/appname,4
