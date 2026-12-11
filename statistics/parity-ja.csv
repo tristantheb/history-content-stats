@@ -163,8 +163,8 @@ glossary/color_wheel,6
 glossary/compile,3
 glossary/compile_time,0
 glossary/composite_operation,6
-glossary/compression_dictionary_transport,0
-glossary/computationally_independent,null
+glossary/compression_dictionary_transport,1
+glossary/computationally_independent,0
 glossary/computer_programming,0
 glossary/conditional,0
 glossary/constant,0
@@ -9028,7 +9028,7 @@ web/api/trustedtypepolicy/createscript,0
 web/api/trustedtypepolicy/createscripturl,0
 web/api/trustedtypepolicy/name,0
 web/api/trustedtypepolicyfactory,0
-web/api/trustedtypepolicyfactory/createpolicy,0
+web/api/trustedtypepolicyfactory/createpolicy,1
 web/api/trustedtypepolicyfactory/defaultpolicy,0
 web/api/trustedtypepolicyfactory/emptyhtml,0
 web/api/trustedtypepolicyfactory/emptyscript,0
@@ -11991,8 +11991,8 @@ web/html/reference/global_attributes/writingsuggestions,2
 web/http,2
 web/http/guides,0
 web/http/guides/authentication,4
-web/http/guides/browser_detection_using_the_user_agent,5
-web/http/guides/caching,5
+web/http/guides/browser_detection_using_the_user_agent,0
+web/http/guides/caching,0
 web/http/guides/client_hints,4
 web/http/guides/compression,2
 web/http/guides/compression_dictionary_transport,6
@@ -12000,7 +12000,7 @@ web/http/guides/conditional_requests,1
 web/http/guides/connection_management_in_http_1.x,2
 web/http/guides/content_negotiation,1
 web/http/guides/content_negotiation/list_of_default_accept_values,3
-web/http/guides/cookies,6
+web/http/guides/cookies,0
 web/http/guides/cors,2
 web/http/guides/cors/errors,2
 web/http/guides/cors/errors/corsalloworiginnotmatchingorigin,1
@@ -12025,7 +12025,7 @@ web/http/guides/evolution_of_http,3
 web/http/guides/fetch_metadata,null
 web/http/guides/iframe_credentialless,1
 web/http/guides/messages,2
-web/http/guides/mime_types,6
+web/http/guides/mime_types,0
 web/http/guides/mime_types/common_types,5
 web/http/guides/network_error_logging,1
 web/http/guides/overview,4
@@ -12038,10 +12038,10 @@ web/http/guides/redirections,1
 web/http/guides/session,2
 web/http/guides/user-agent_reduction,0
 web/http/reference,1
-web/http/reference/headers,0
+web/http/reference/headers,1
 web/http/reference/headers/accept,1
 web/http/reference/headers/accept-ch,0
-web/http/reference/headers/accept-encoding,2
+web/http/reference/headers/accept-encoding,3
 web/http/reference/headers/accept-language,0
 web/http/reference/headers/accept-patch,1
 web/http/reference/headers/accept-post,1
@@ -12071,7 +12071,7 @@ web/http/reference/headers/connection,0
 web/http/reference/headers/content-digest,0
 web/http/reference/headers/content-disposition,1
 web/http/reference/headers/content-dpr,1
-web/http/reference/headers/content-encoding,1
+web/http/reference/headers/content-encoding,2
 web/http/reference/headers/content-language,0
 web/http/reference/headers/content-length,0
 web/http/reference/headers/content-location,1
@@ -12158,8 +12158,8 @@ web/http/reference/headers/permissions-policy/browsing-topics,4
 web/http/reference/headers/permissions-policy/camera,2
 web/http/reference/headers/permissions-policy/captured-surface-control,null
 web/http/reference/headers/permissions-policy/ch-ua-high-entropy-values,null
-web/http/reference/headers/permissions-policy/clipboard-read,null
-web/http/reference/headers/permissions-policy/clipboard-write,null
+web/http/reference/headers/permissions-policy/clipboard-read,1
+web/http/reference/headers/permissions-policy/clipboard-write,1
 web/http/reference/headers/permissions-policy/compute-pressure,3
 web/http/reference/headers/permissions-policy/cross-origin-isolated,2
 web/http/reference/headers/permissions-policy/deferred-fetch,5

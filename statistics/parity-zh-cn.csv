@@ -163,7 +163,7 @@ glossary/color_wheel,4
 glossary/compile,3
 glossary/compile_time,1
 glossary/composite_operation,5
-glossary/compression_dictionary_transport,1
+glossary/compression_dictionary_transport,2
 glossary/computationally_independent,null
 glossary/computer_programming,2
 glossary/conditional,3
@@ -12038,10 +12038,10 @@ web/http/guides/redirections,6
 web/http/guides/session,null
 web/http/guides/user-agent_reduction,null
 web/http/reference,1
-web/http/reference/headers,23
+web/http/reference/headers,24
 web/http/reference/headers/accept,1
 web/http/reference/headers/accept-ch,5
-web/http/reference/headers/accept-encoding,7
+web/http/reference/headers/accept-encoding,8
 web/http/reference/headers/accept-language,3
 web/http/reference/headers/accept-patch,6
 web/http/reference/headers/accept-post,5
@@ -12071,7 +12071,7 @@ web/http/reference/headers/connection,null
 web/http/reference/headers/content-digest,13
 web/http/reference/headers/content-disposition,null
 web/http/reference/headers/content-dpr,6
-web/http/reference/headers/content-encoding,7
+web/http/reference/headers/content-encoding,8
 web/http/reference/headers/content-language,5
 web/http/reference/headers/content-length,4
 web/http/reference/headers/content-location,5
