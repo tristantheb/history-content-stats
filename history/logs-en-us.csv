@@ -1898,7 +1898,7 @@ mozilla/add-ons/webextensions/working_with_the_tabs_api,3116241f515352d336d2edb4
 mozilla/add-ons/webextensions/your_first_webextension,3116241f515352d336d2edb460cebfe99d43aea7,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/your_second_webextension,3116241f515352d336d2edb460cebfe99d43aea7,Mozilla|Firefox Add-ons
 mozilla/firefox,7b8768d410a281446b0b95627c531d852e624353,Mozilla|Firefox
-mozilla/firefox/experimental_features,51ccae984b3bf6f48837c32843a671a33e367969,Mozilla|Firefox
+mozilla/firefox/experimental_features,f329cfb8fa2861363dbd76f686f69ceef91142f0,Mozilla|Firefox
 mozilla/firefox/releases,1d3d0c10ebf5c8c55f75b9adce74d1e5001866c6,Mozilla|Firefox|Versions
 mozilla/firefox/releases/1.5,85fccefc8066bd49af4ddafc12c77f35265c7e2d,Mozilla|Firefox|Versions
 mozilla/firefox/releases/1.5/changing_the_priority_of_http_requests,594ae0d4ffb6326a9529fe366d30ca633309ee30,Mozilla|Firefox|Versions
@@ -1974,7 +1974,7 @@ mozilla/firefox/releases/159,4bf4746470a4d0bd53e4ae7d320849d0c912bb10,Mozilla|Fi
 mozilla/firefox/releases/16,e3a2272d272f21ea38e5fff9bd6ccec2d0dfb1a8,Mozilla|Firefox|Versions
 mozilla/firefox/releases/160,5b678632840c829c7f0ac157372e46cfcb60bc91,Mozilla|Firefox|Versions
 mozilla/firefox/releases/161,162155a37a57fc2ac6fab1f70d51ecd2d7e0b53d,Mozilla|Firefox|Versions
-mozilla/firefox/releases/162,fbf2d4e774702b252bc1bbb96864c8f325906437,Mozilla|Firefox|Versions
+mozilla/firefox/releases/162,f329cfb8fa2861363dbd76f686f69ceef91142f0,Mozilla|Firefox|Versions
 mozilla/firefox/releases/163,1d69b64680209a5da4cf9e0a93f5575f9c595143,Mozilla|Firefox|Versions
 mozilla/firefox/releases/164,162155a37a57fc2ac6fab1f70d51ecd2d7e0b53d,Mozilla|Firefox|Versions
 mozilla/firefox/releases/17,83f4e64da466670c3700110da364546253eae127,Mozilla|Firefox|Versions
@@ -2296,7 +2296,7 @@ web/api/abortsignal/throwifaborted,e1e7e2ac2cb1e40293c32c24bc0667905e9a7a04,Web 
 web/api/abortsignal/timeout_static,9bda33365e40b6c609fa5190a0af9b5dc6438cf0,Web APIs
 web/api/absoluteorientationsensor,4d929bb0a021c7130d5a71a4bf505bcb8070378d,Web APIs
 web/api/absoluteorientationsensor/absoluteorientationsensor,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
-web/api/abstractrange,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
+web/api/abstractrange,832482e02d94d0a0fa864620c922366c09522ae1,Web APIs
 web/api/abstractrange/collapsed,f314991b236fce81b712a6df59e4643de0f98449,Web APIs
 web/api/abstractrange/endcontainer,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/abstractrange/endoffset,ae380dd2b211ab497e064d4074ff81e71cb91a00,Web APIs
@@ -5742,9 +5742,9 @@ web/api/insertable_streams_for_mediastreamtrack_api,0d0ccc861fa024fa10836fbf0cc2
 web/api/installevent,513146a616213fee548fdcf72dc1359030eb3395,Web APIs
 web/api/installevent/addroutes,2eb88572e8e972bb87a446f17a4a9a23de0108b5,Web APIs
 web/api/installevent/installevent,513146a616213fee548fdcf72dc1359030eb3395,Web APIs
-web/api/installresultevent,bc2f6d4665ee18bf7d2b6eba69b29a92f7245894,Web APIs
-web/api/installresultevent/installresultevent,bc2f6d4665ee18bf7d2b6eba69b29a92f7245894,Web APIs
-web/api/installresultevent/result,bc2f6d4665ee18bf7d2b6eba69b29a92f7245894,Web APIs
+web/api/installresultevent,832482e02d94d0a0fa864620c922366c09522ae1,Web APIs
+web/api/installresultevent/installresultevent,832482e02d94d0a0fa864620c922366c09522ae1,Web APIs
+web/api/installresultevent/result,832482e02d94d0a0fa864620c922366c09522ae1,Web APIs
 web/api/integrityviolationreport,ea7722e995404f47bfaa0d7d0c011472d85aa972,Web APIs
 web/api/interactioncontentfulpaint,1c5c84aed1c144e69427aa81d65b95180f58fbee,Web APIs
 web/api/interactioncontentfulpaint/interactionid,f8759faac983abbcd8276fd45ae881bb39efdf7a,Web APIs
@@ -5755,10 +5755,10 @@ web/api/interactioncontentfulpaint/tojson,2f3bc982aa82fe341afb61f09f8fa1599d319c
 web/api/interestevent,0563b7d83916b234fa637483211889e573df9440,Web APIs
 web/api/interestevent/interestevent,7e14795a6ef2bf5e760c315ce64800dd1cd98c29,Web APIs
 web/api/interestevent/source,7e14795a6ef2bf5e760c315ce64800dd1cd98c29,Web APIs
-web/api/intersection_observer_api,9f46f08d20b21498293cbf6b84f508103272ec6f,Web APIs
+web/api/intersection_observer_api,832482e02d94d0a0fa864620c922366c09522ae1,Web APIs
 web/api/intersection_observer_api/timing_element_visibility,85fccefc8066bd49af4ddafc12c77f35265c7e2d,Web APIs
-web/api/intersectionobserver,1b61fe3aa68b972468514d5ab13ed93497b13a96,Web APIs
-web/api/intersectionobserver/delay,707183bfb6cffe53650c03e7e7c369ad089f55ae,Web APIs
+web/api/intersectionobserver,832482e02d94d0a0fa864620c922366c09522ae1,Web APIs
+web/api/intersectionobserver/delay,832482e02d94d0a0fa864620c922366c09522ae1,Web APIs
 web/api/intersectionobserver/disconnect,fe47429d64ffaacb24f5130523442aeaabf26ac6,Web APIs
 web/api/intersectionobserver/intersectionobserver,3f28b1c89f45ef4faac97b673a6d83c324738612,Web APIs
 web/api/intersectionobserver/observe,927cb5fccfc817e0c1e4063aec476e57f978265d,Web APIs
@@ -6335,7 +6335,7 @@ web/api/navigationtransition/finished,7e14795a6ef2bf5e760c315ce64800dd1cd98c29,W
 web/api/navigationtransition/from,7e14795a6ef2bf5e760c315ce64800dd1cd98c29,Web APIs
 web/api/navigationtransition/navigationtype,7e14795a6ef2bf5e760c315ce64800dd1cd98c29,Web APIs
 web/api/navigationtransition/to,25abd448c8a088e9f333360dea0adbe8143e6b86,Web APIs
-web/api/navigator,bc2f6d4665ee18bf7d2b6eba69b29a92f7245894,Web APIs
+web/api/navigator,832482e02d94d0a0fa864620c922366c09522ae1,Web APIs
 web/api/navigator/activevrdisplays,892eb917bee599a9d6cae7d33ed783129dbb39b3,Web APIs
 web/api/navigator/appcodename,ae380dd2b211ab497e064d4074ff81e71cb91a00,Web APIs
 web/api/navigator/appname,ae380dd2b211ab497e064d4074ff81e71cb91a00,Web APIs
@@ -6366,7 +6366,7 @@ web/api/navigator/gpu,a4fcf79b60471db6f148fa4ba36f2cdeafbbeb70,Web APIs
 web/api/navigator/hardwareconcurrency,d47348199a379f68bea876a403eb510628ec4ccb,Web APIs
 web/api/navigator/hid,4d929bb0a021c7130d5a71a4bf505bcb8070378d,Web APIs
 web/api/navigator/ink,bcc977bc3e79a87edd64cd9ef977b515f63daa2c,Web APIs
-web/api/navigator/install,bc2f6d4665ee18bf7d2b6eba69b29a92f7245894,Web APIs
+web/api/navigator/install,832482e02d94d0a0fa864620c922366c09522ae1,Web APIs
 web/api/navigator/javaenabled,9cbfa7fc0051724913e92958b712425db77291a8,Web APIs
 web/api/navigator/keyboard,89c435da452257b944b403cc9e45036fcb22590e,Web APIs
 web/api/navigator/language,e7bc0ed5466f5834641d75d416fa81886cf6b37e,Web APIs
