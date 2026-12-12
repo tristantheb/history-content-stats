@@ -12018,7 +12018,7 @@ web/http/guides/cors/errors/corsnotsupportingcredentials,1
 web/http/guides/cors/errors/corsoriginheadernotadded,1
 web/http/guides/cors/errors/corspreflightdidnotsucceed,2
 web/http/guides/cors/errors/corsrequestnothttp,2
-web/http/guides/csp,0
+web/http/guides/csp,1
 web/http/guides/csp/errors,0
 web/http/guides/csp/errors/cspviolation,0
 web/http/guides/evolution_of_http,3
@@ -12065,7 +12065,7 @@ web/http/reference/headers/attribution-reporting-register-source,null
 web/http/reference/headers/attribution-reporting-register-trigger,null
 web/http/reference/headers/authorization,1
 web/http/reference/headers/available-dictionary,null
-web/http/reference/headers/cache-control,0
+web/http/reference/headers/cache-control,1
 web/http/reference/headers/clear-site-data,0
 web/http/reference/headers/connection,0
 web/http/reference/headers/content-digest,0
