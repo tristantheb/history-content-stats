@@ -985,7 +985,7 @@ learn_web_development/getting_started/soft_skills/workflows_and_processes,15e115
 learn_web_development/getting_started/web_standards,48d220a8cffdfd5f088f8ca89724a9a92e34d8c0,Learn|Getting Started
 learn_web_development/getting_started/web_standards/how_browsers_load_websites,7cabe7010a0ccfcf587ddac1571963eba102090d,Learn|Getting Started
 learn_web_development/getting_started/web_standards/how_the_web_works,b5ee197a87ea18acbc4dd9544efa8c0e46253785,Learn|Getting Started
-learn_web_development/getting_started/web_standards/the_web_standards_model,077d3774b2de6f345b8552fe59ff9deb8b67ebd5,Learn|Getting Started
+learn_web_development/getting_started/web_standards/the_web_standards_model,5f52e6e5e700a2c3bc519606dfb8f98a823e16b5,Learn|Getting Started
 learn_web_development/getting_started/your_first_website,400b4d3d81d0ab35f3cc035234b754ead18faad9,Learn|Getting Started
 learn_web_development/getting_started/your_first_website/adding_interactivity,b5a6d8bc5fd751032f70b88e7ec1ec61339937de,Learn|Getting Started
 learn_web_development/getting_started/your_first_website/creating_the_content,400b4d3d81d0ab35f3cc035234b754ead18faad9,Learn|Getting Started
@@ -10993,7 +10993,7 @@ web/css/reference/properties/filter,d19dec85109590176f946fcceef48c787d578b1e,CSS
 web/css/reference/properties/flex,880c2c4b113c6fe127ca3ae3603a56ef7a2eb9a6,CSS|Properties
 web/css/reference/properties/flex-basis,bcbb4bd6a80292c0663b723d5466759cfaaa8315,CSS|Properties
 web/css/reference/properties/flex-direction,c965bd5938085b2dab7d19734adbe3db0914ba5d,CSS|Properties
-web/css/reference/properties/flex-flow,6354422058e438a2599e4eab71eaec8eb40850fa,CSS|Properties
+web/css/reference/properties/flex-flow,06dfc38cc06d4d3ee2cfec09e16cf453e76e4065,CSS|Properties
 web/css/reference/properties/flex-grow,d78544a841b0e266a6efc169c044573f5e0b4e7d,CSS|Properties
 web/css/reference/properties/flex-line-count,d78544a841b0e266a6efc169c044573f5e0b4e7d,CSS|Properties
 web/css/reference/properties/flex-shrink,efbef0da1dbe29be125eb7db0b831a4e4bd9220d,CSS|Properties
@@ -11008,7 +11008,7 @@ web/css/reference/properties/font-kerning,071fd0613b1b5728d2d83845ea11512cb61506
 web/css/reference/properties/font-language-override,737b931225e92e0cba47e57a150878b1a78ee45a,CSS|Properties
 web/css/reference/properties/font-optical-sizing,03e93e0948768ea78474e77a53795698ebca5836,CSS|Properties
 web/css/reference/properties/font-palette,737b931225e92e0cba47e57a150878b1a78ee45a,CSS|Properties
-web/css/reference/properties/font-palette/palette-mix,b760560abe30bd69ca968dac38528102f423b5ea,CSS|Properties
+web/css/reference/properties/font-palette/palette-mix,06dfc38cc06d4d3ee2cfec09e16cf453e76e4065,CSS|Properties
 web/css/reference/properties/font-size,7484d45816002fbf082a59c5d95c38a1eb2b2e4b,CSS|Properties
 web/css/reference/properties/font-size-adjust,880c2c4b113c6fe127ca3ae3603a56ef7a2eb9a6,CSS|Properties
 web/css/reference/properties/font-smooth,bcbb4bd6a80292c0663b723d5466759cfaaa8315,CSS|Properties
@@ -11358,7 +11358,7 @@ web/css/reference/properties/visibility,3fb9ea0187429234b47cb0385a9515a69757fe63
 web/css/reference/properties/white-space,5381238460a48ff323a93e652d15cb62598f0262,CSS|Properties
 web/css/reference/properties/white-space-collapse,bcbb4bd6a80292c0663b723d5466759cfaaa8315,CSS|Properties
 web/css/reference/properties/widows,e4ed2e4bfb88dab98ae65c44c134e3359b623d9b,CSS|Properties
-web/css/reference/properties/width,a8b7faffbd3fdeae5c0be97793d963d8a31cd1cf,CSS|Properties
+web/css/reference/properties/width,06dfc38cc06d4d3ee2cfec09e16cf453e76e4065,CSS|Properties
 web/css/reference/properties/will-change,d78544a841b0e266a6efc169c044573f5e0b4e7d,CSS|Properties
 web/css/reference/properties/word-break,5d36878cea385cee3a4823ffb00ba4cac04a5826,CSS|Properties
 web/css/reference/properties/word-spacing,c4e64810ce10fb5cb1eebfcd8b6f526866fd0982,CSS|Properties
@@ -11541,7 +11541,7 @@ web/css/reference/values/abs,b760560abe30bd69ca968dac38528102f423b5ea,CSS|Values
 web/css/reference/values/absolute-size,1c750f4aaa4462d570112a79df5e779d892e9a8d,CSS|Values
 web/css/reference/values/acos,daa035392f8466e6d75f290d9ffa4317adca4070,CSS|Values
 web/css/reference/values/alpha-value,bb5ced11c285b1039e5ee64484ca5609e45a2e93,CSS|Values
-web/css/reference/values/anchor,93149226b6b94a770731d262508f5c4aa10bcbed,CSS|Values
+web/css/reference/values/anchor,06dfc38cc06d4d3ee2cfec09e16cf453e76e4065,CSS|Values
 web/css/reference/values/anchor-size,b760560abe30bd69ca968dac38528102f423b5ea,CSS|Values
 web/css/reference/values/angle,d5b923bd7b03aedd6a6e980ce8b5c9dd8a6dc712,CSS|Values
 web/css/reference/values/angle-percentage,7a7d0af85d7ae05b27fff6f5903dfae9fd0a1c51,CSS|Values
