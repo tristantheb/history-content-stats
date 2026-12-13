@@ -2000,10 +2000,10 @@ mozilla/firefox/releases/3.5/icc_color_correction_in_firefox,0
 mozilla/firefox/releases/3.5/security_changes,0
 mozilla/firefox/releases/3.5/updating_extensions,0
 mozilla/firefox/releases/3.6,0
-mozilla/firefox/releases/3.6/interfaces_moved,null
-mozilla/firefox/releases/3.6/updating_extensions,null
-mozilla/firefox/releases/3.6/updating_plug-ins,null
-mozilla/firefox/releases/3.6/updating_themes,null
+mozilla/firefox/releases/3.6/interfaces_moved,0
+mozilla/firefox/releases/3.6/updating_extensions,0
+mozilla/firefox/releases/3.6/updating_plug-ins,0
+mozilla/firefox/releases/3.6/updating_themes,0
 mozilla/firefox/releases/3/dom_improvements,0
 mozilla/firefox/releases/3/full_page_zoom,0
 mozilla/firefox/releases/3/notable_bugs_fixed,0
@@ -2027,7 +2027,7 @@ mozilla/firefox/releases/38,null
 mozilla/firefox/releases/39,null
 mozilla/firefox/releases/4,0
 mozilla/firefox/releases/4/the_add-on_bar,null
-mozilla/firefox/releases/4/updating_extensions_for_firefox_4,null
+mozilla/firefox/releases/4/updating_extensions_for_firefox_4,0
 mozilla/firefox/releases/40,1
 mozilla/firefox/releases/41,null
 mozilla/firefox/releases/42,1
@@ -10603,7 +10603,7 @@ web/css/guides/round_display,null
 web/css/guides/ruby_layout,0
 web/css/guides/scoping,0
 web/css/guides/scroll-driven_animations,0
-web/css/guides/scroll-driven_animations/timeline_insets,4
+web/css/guides/scroll-driven_animations/timeline_insets,0
 web/css/guides/scroll-driven_animations/timeline_range_names,null
 web/css/guides/scroll-driven_animations/timelines,3
 web/css/guides/scroll_anchoring,0
@@ -10773,7 +10773,7 @@ web/css/reference/properties/--_star_,1
 web/css/reference/properties/-moz-float-edge,2
 web/css/reference/properties/-moz-force-broken-image-icon,0
 web/css/reference/properties/-moz-orient,1
-web/css/reference/properties/-moz-user-focus,4
+web/css/reference/properties/-moz-user-focus,0
 web/css/reference/properties/-moz-user-input,3
 web/css/reference/properties/-webkit-border-before,2
 web/css/reference/properties/-webkit-box-reflect,1
@@ -11525,7 +11525,7 @@ web/css/reference/selectors/column_combinator,0
 web/css/reference/selectors/combinators,2
 web/css/reference/selectors/descendant_combinator,0
 web/css/reference/selectors/id_selectors,0
-web/css/reference/selectors/keyframe_selectors,3
+web/css/reference/selectors/keyframe_selectors,0
 web/css/reference/selectors/namespace_separator,0
 web/css/reference/selectors/nesting_selector,2
 web/css/reference/selectors/next-sibling_combinator,0
