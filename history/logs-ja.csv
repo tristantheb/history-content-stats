@@ -1347,6 +1347,10 @@ mozilla/firefox/releases/3.5,85fccefc8066bd49af4ddafc12c77f35265c7e2d
 mozilla/firefox/releases/3.5/security_changes,2591a9b59de88401a2ef0fb7d0b8d0281e3f5376
 mozilla/firefox/releases/3.5/updating_extensions,886f2641ae90a70858c5e7d0d20959c70ee44d9d
 mozilla/firefox/releases/3.6,85fccefc8066bd49af4ddafc12c77f35265c7e2d
+mozilla/firefox/releases/3.6/interfaces_moved,1d3d0c10ebf5c8c55f75b9adce74d1e5001866c6
+mozilla/firefox/releases/3.6/updating_extensions,2591a9b59de88401a2ef0fb7d0b8d0281e3f5376
+mozilla/firefox/releases/3.6/updating_plug-ins,1d3d0c10ebf5c8c55f75b9adce74d1e5001866c6
+mozilla/firefox/releases/3.6/updating_themes,2591a9b59de88401a2ef0fb7d0b8d0281e3f5376
 mozilla/firefox/releases/3/dom_improvements,0c81cbce5f95a0be935724bcd936f5592774eb3a
 mozilla/firefox/releases/3/full_page_zoom,0c81cbce5f95a0be935724bcd936f5592774eb3a
 mozilla/firefox/releases/3,61912f53d01e935aea926a2226130fb4587414a9
@@ -1371,6 +1375,7 @@ mozilla/firefox/releases/38,no_hash_commit
 mozilla/firefox/releases/39,no_hash_commit
 mozilla/firefox/releases/4,85fccefc8066bd49af4ddafc12c77f35265c7e2d
 mozilla/firefox/releases/4/the_add-on_bar,no_hash_commit
+mozilla/firefox/releases/4/updating_extensions_for_firefox_4,e3a2272d272f21ea38e5fff9bd6ccec2d0dfb1a8
 mozilla/firefox/releases/40,83f4e64da466670c3700110da364546253eae127
 mozilla/firefox/releases/41,no_hash_commit
 mozilla/firefox/releases/42,83f4e64da466670c3700110da364546253eae127
@@ -7131,7 +7136,7 @@ web/css/guides/pseudo-elements,33094d735e90b4dcae5733331b79c51fee997410
 web/css/guides/ruby_layout,85fccefc8066bd49af4ddafc12c77f35265c7e2d
 web/css/guides/scoping,33094d735e90b4dcae5733331b79c51fee997410
 web/css/guides/scroll-driven_animations,4aba58b4ad2745a73054f60b6d649d8e29b7b44d
-web/css/guides/scroll-driven_animations/timeline_insets,7f138099644a02640a903b2abc39e685ca8ca7cd
+web/css/guides/scroll-driven_animations/timeline_insets,72aed6ccb177c3121f9895079173a7be7d8977f0
 web/css/guides/scroll-driven_animations/timelines,11d748f9e217b6a9fd16291d7815a6f803f0136d
 web/css/guides/scroll_anchoring,85fccefc8066bd49af4ddafc12c77f35265c7e2d
 web/css/guides/scroll_anchoring/overview,85fccefc8066bd49af4ddafc12c77f35265c7e2d
@@ -7299,7 +7304,7 @@ web/css/reference/properties/--_star_,33094d735e90b4dcae5733331b79c51fee997410
 web/css/reference/properties/-moz-float-edge,bcbb4bd6a80292c0663b723d5466759cfaaa8315
 web/css/reference/properties/-moz-force-broken-image-icon,c4e64810ce10fb5cb1eebfcd8b6f526866fd0982
 web/css/reference/properties/-moz-orient,bcbb4bd6a80292c0663b723d5466759cfaaa8315
-web/css/reference/properties/-moz-user-focus,2d78abb3e793352e24e976ce0e68c08d817bd7f3
+web/css/reference/properties/-moz-user-focus,47def3151aadab22b9438c2eedba276d51f65f25
 web/css/reference/properties/-moz-user-input,2d78abb3e793352e24e976ce0e68c08d817bd7f3
 web/css/reference/properties/-webkit-border-before,bcbb4bd6a80292c0663b723d5466759cfaaa8315
 web/css/reference/properties/-webkit-box-reflect,bcbb4bd6a80292c0663b723d5466759cfaaa8315
@@ -8037,7 +8042,7 @@ web/css/reference/selectors/combinators,c52ed787442db9d65b21f5c2874fa6bfd08a253a
 web/css/reference/selectors/descendant_combinator,7484d45816002fbf082a59c5d95c38a1eb2b2e4b
 web/css/reference/selectors/id_selectors,85fccefc8066bd49af4ddafc12c77f35265c7e2d
 web/css/reference/selectors,c52ed787442db9d65b21f5c2874fa6bfd08a253a
-web/css/reference/selectors/keyframe_selectors,f8ef875113a7d3e9952f41de68be1e3a3a1e6988
+web/css/reference/selectors/keyframe_selectors,72aed6ccb177c3121f9895079173a7be7d8977f0
 web/css/reference/selectors/namespace_separator,7484d45816002fbf082a59c5d95c38a1eb2b2e4b
 web/css/reference/selectors/nesting_selector,33094d735e90b4dcae5733331b79c51fee997410
 web/css/reference/selectors/next-sibling_combinator,7484d45816002fbf082a59c5d95c38a1eb2b2e4b
