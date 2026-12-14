@@ -2309,7 +2309,7 @@ web/api/decompressionstream/readable,no_hash_commit
 web/api/decompressionstream/writable,no_hash_commit
 web/api/dedicatedworkerglobalscope,no_hash_commit
 web/api/delaynode/delaytime,be8f7f155a48e11b30c240f8731afb1845f85378
-web/api/delegatedinktrailpresenter/expectedimprovement,bcc977bc3e79a87edd64cd9ef977b515f63daa2c
+web/api/delegatedinktrailpresenter,582aff2ccdae0b5b3a2256d394cae821f4e840b2
 web/api/device_memory_api,ca577adc00ddc882765c131739ad2ed25edd2285
 web/api/device_orientation_events/detecting_device_orientation,no_hash_commit
 web/api/device_orientation_events,6d4f585b94068dc0dfd733047fb2229dca38b1eb
@@ -5841,6 +5841,7 @@ web/css/reference/values/hex-color,no_hash_commit
 web/css/reference/values/hue-interpolation-method,no_hash_commit
 web/css/reference/values/hypot,no_hash_commit
 web/css/reference/values/image,no_hash_commit
+web/css/reference/values/important,d93983dfe60b65633f67fffe04676c241ff92960
 web/css/reference/values,93b85a5bc2b4589d93185263fd2c14381c36f821
 web/css/reference/values/inherit,0cc9980e3b21c83d1800a428bc402ae1865326b2
 web/css/reference/values/initial,no_hash_commit
