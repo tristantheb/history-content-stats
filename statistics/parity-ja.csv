@@ -2766,7 +2766,7 @@ web/api/canvas_api/tutorial/compositing,2
 web/api/canvas_api/tutorial/drawing_shapes,3
 web/api/canvas_api/tutorial/drawing_text,2
 web/api/canvas_api/tutorial/finale,0
-web/api/canvas_api/tutorial/optimizing_canvas,1
+web/api/canvas_api/tutorial/optimizing_canvas,2
 web/api/canvas_api/tutorial/pixel_manipulation_with_canvas,0
 web/api/canvas_api/tutorial/transformations,2
 web/api/canvas_api/tutorial/using_images,3
@@ -11769,9 +11769,9 @@ web/html/reference/attributes/multiple,0
 web/html/reference/attributes/pattern,0
 web/html/reference/attributes/placeholder,0
 web/html/reference/attributes/readonly,0
-web/html/reference/attributes/rel,2
+web/html/reference/attributes/rel,0
 web/html/reference/attributes/rel/alternate_stylesheet,0
-web/html/reference/attributes/rel/compression-dictionary,1
+web/html/reference/attributes/rel/compression-dictionary,0
 web/html/reference/attributes/rel/dns-prefetch,0
 web/html/reference/attributes/rel/manifest,0
 web/html/reference/attributes/rel/me,0
@@ -11915,7 +11915,7 @@ web/html/reference/elements/samp,0
 web/html/reference/elements/script,1
 web/html/reference/elements/script/type,2
 web/html/reference/elements/script/type/importmap,2
-web/html/reference/elements/script/type/speculationrules,1
+web/html/reference/elements/script/type/speculationrules,0
 web/html/reference/elements/search,0
 web/html/reference/elements/section,1
 web/html/reference/elements/select,0
@@ -11964,8 +11964,8 @@ web/html/reference/global_attributes/dir,1
 web/html/reference/global_attributes/draggable,1
 web/html/reference/global_attributes/enterkeyhint,1
 web/html/reference/global_attributes/exportparts,1
-web/html/reference/global_attributes/headingoffset,null
-web/html/reference/global_attributes/headingreset,null
+web/html/reference/global_attributes/headingoffset,0
+web/html/reference/global_attributes/headingreset,0
 web/html/reference/global_attributes/hidden,1
 web/html/reference/global_attributes/id,0
 web/html/reference/global_attributes/inert,0
@@ -12258,7 +12258,7 @@ web/http/reference/headers/sec-websocket-version,null
 web/http/reference/headers/server,2
 web/http/reference/headers/server-timing,1
 web/http/reference/headers/service-worker,null
-web/http/reference/headers/service-worker-allowed,null
+web/http/reference/headers/service-worker-allowed,0
 web/http/reference/headers/service-worker-navigation-preload,null
 web/http/reference/headers/set-cookie,0
 web/http/reference/headers/set-login,null

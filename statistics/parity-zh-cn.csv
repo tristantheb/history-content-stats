@@ -3453,7 +3453,7 @@ web/api/deferredrequestinit,null
 web/api/delaynode,null
 web/api/delaynode/delaynode,null
 web/api/delaynode/delaytime,0
-web/api/delegatedinktrailpresenter,null
+web/api/delegatedinktrailpresenter,0
 web/api/delegatedinktrailpresenter/presentationarea,null
 web/api/delegatedinktrailpresenter/updateinktrailstartpoint,null
 web/api/deprecationreport,null
@@ -11644,7 +11644,7 @@ web/css/reference/values/image,null
 web/css/reference/values/image/image,null
 web/css/reference/values/image/image-set,null
 web/css/reference/values/image/paint,null
-web/css/reference/values/important,null
+web/css/reference/values/important,0
 web/css/reference/values/inherit,6
 web/css/reference/values/initial,null
 web/css/reference/values/integer,2
