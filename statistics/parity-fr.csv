@@ -1898,7 +1898,7 @@ mozilla/add-ons/webextensions/working_with_the_tabs_api,null
 mozilla/add-ons/webextensions/your_first_webextension,null
 mozilla/add-ons/webextensions/your_second_webextension,8
 mozilla/firefox,0
-mozilla/firefox/experimental_features,36
+mozilla/firefox/experimental_features,37
 mozilla/firefox/releases,0
 mozilla/firefox/releases/1.5,0
 mozilla/firefox/releases/1.5/changing_the_priority_of_http_requests,0
@@ -1974,7 +1974,7 @@ mozilla/firefox/releases/159,0
 mozilla/firefox/releases/16,0
 mozilla/firefox/releases/160,0
 mozilla/firefox/releases/161,1
-mozilla/firefox/releases/162,12
+mozilla/firefox/releases/162,13
 mozilla/firefox/releases/163,null
 mozilla/firefox/releases/164,null
 mozilla/firefox/releases/17,0
@@ -11312,7 +11312,7 @@ web/css/reference/properties/text-rendering,0
 web/css/reference/properties/text-shadow,0
 web/css/reference/properties/text-size-adjust,0
 web/css/reference/properties/text-spacing-trim,0
-web/css/reference/properties/text-transform,1
+web/css/reference/properties/text-transform,2
 web/css/reference/properties/text-underline-offset,0
 web/css/reference/properties/text-underline-position,0
 web/css/reference/properties/text-wrap,0
