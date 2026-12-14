@@ -1898,7 +1898,7 @@ mozilla/add-ons/webextensions/working_with_the_tabs_api,3116241f515352d336d2edb4
 mozilla/add-ons/webextensions/your_first_webextension,3116241f515352d336d2edb460cebfe99d43aea7,Mozilla|Firefox Add-ons
 mozilla/add-ons/webextensions/your_second_webextension,3116241f515352d336d2edb460cebfe99d43aea7,Mozilla|Firefox Add-ons
 mozilla/firefox,7b8768d410a281446b0b95627c531d852e624353,Mozilla|Firefox
-mozilla/firefox/experimental_features,f329cfb8fa2861363dbd76f686f69ceef91142f0,Mozilla|Firefox
+mozilla/firefox/experimental_features,4cdad53ab878d7611668cdfc83be3c3e914e35a6,Mozilla|Firefox
 mozilla/firefox/releases,1d3d0c10ebf5c8c55f75b9adce74d1e5001866c6,Mozilla|Firefox|Versions
 mozilla/firefox/releases/1.5,85fccefc8066bd49af4ddafc12c77f35265c7e2d,Mozilla|Firefox|Versions
 mozilla/firefox/releases/1.5/changing_the_priority_of_http_requests,594ae0d4ffb6326a9529fe366d30ca633309ee30,Mozilla|Firefox|Versions
@@ -1974,7 +1974,7 @@ mozilla/firefox/releases/159,4bf4746470a4d0bd53e4ae7d320849d0c912bb10,Mozilla|Fi
 mozilla/firefox/releases/16,e3a2272d272f21ea38e5fff9bd6ccec2d0dfb1a8,Mozilla|Firefox|Versions
 mozilla/firefox/releases/160,5b678632840c829c7f0ac157372e46cfcb60bc91,Mozilla|Firefox|Versions
 mozilla/firefox/releases/161,162155a37a57fc2ac6fab1f70d51ecd2d7e0b53d,Mozilla|Firefox|Versions
-mozilla/firefox/releases/162,f329cfb8fa2861363dbd76f686f69ceef91142f0,Mozilla|Firefox|Versions
+mozilla/firefox/releases/162,4cdad53ab878d7611668cdfc83be3c3e914e35a6,Mozilla|Firefox|Versions
 mozilla/firefox/releases/163,1d69b64680209a5da4cf9e0a93f5575f9c595143,Mozilla|Firefox|Versions
 mozilla/firefox/releases/164,162155a37a57fc2ac6fab1f70d51ecd2d7e0b53d,Mozilla|Firefox|Versions
 mozilla/firefox/releases/17,83f4e64da466670c3700110da364546253eae127,Mozilla|Firefox|Versions
@@ -5742,7 +5742,7 @@ web/api/insertable_streams_for_mediastreamtrack_api,0d0ccc861fa024fa10836fbf0cc2
 web/api/installevent,513146a616213fee548fdcf72dc1359030eb3395,Web APIs
 web/api/installevent/addroutes,2eb88572e8e972bb87a446f17a4a9a23de0108b5,Web APIs
 web/api/installevent/installevent,513146a616213fee548fdcf72dc1359030eb3395,Web APIs
-web/api/installresultevent,832482e02d94d0a0fa864620c922366c09522ae1,Web APIs
+web/api/installresultevent,5dc5c4318de74fc4b62261d87ce29fbde7a64fda,Web APIs
 web/api/installresultevent/installresultevent,832482e02d94d0a0fa864620c922366c09522ae1,Web APIs
 web/api/installresultevent/result,832482e02d94d0a0fa864620c922366c09522ae1,Web APIs
 web/api/integrityviolationreport,ea7722e995404f47bfaa0d7d0c011472d85aa972,Web APIs
@@ -11312,7 +11312,7 @@ web/css/reference/properties/text-rendering,7cabe7010a0ccfcf587ddac1571963eba102
 web/css/reference/properties/text-shadow,bcbb4bd6a80292c0663b723d5466759cfaaa8315,CSS|Properties
 web/css/reference/properties/text-size-adjust,c0c85c3dc0d6ff4247c85b0144149e584d74b625,CSS|Properties
 web/css/reference/properties/text-spacing-trim,e976b4bf6b9e0c68b4321904560df47804d8cc48,CSS|Properties
-web/css/reference/properties/text-transform,8cabac65af6de8faa8ef7af3389d4b6b601a4cb4,CSS|Properties
+web/css/reference/properties/text-transform,7e96a92b2cc0e21df7df4e8b76d2fcffed9f98bf,CSS|Properties
 web/css/reference/properties/text-underline-offset,3fb9ea0187429234b47cb0385a9515a69757fe63,CSS|Properties
 web/css/reference/properties/text-underline-position,071fd0613b1b5728d2d83845ea11512cb615067a,CSS|Properties
 web/css/reference/properties/text-wrap,5381238460a48ff323a93e652d15cb62598f0262,CSS|Properties
@@ -11737,7 +11737,7 @@ web/html/guides/content_categories,b58d84c261b9cfa66d46a070ba205c53e18ee3e0,HTML
 web/html/guides/date_and_time_formats,0754cd805a8e010d2e3a2a065f634a3bcf358252,HTML|Guides
 web/html/guides/microdata,057d13e47e8335a52d3c687cf27231527ef758c1,HTML|Guides
 web/html/guides/microformats,0754cd805a8e010d2e3a2a065f634a3bcf358252,HTML|Guides
-web/html/guides/permission_elements,bc2f6d4665ee18bf7d2b6eba69b29a92f7245894,HTML|Guides
+web/html/guides/permission_elements,5dc5c4318de74fc4b62261d87ce29fbde7a64fda,HTML|Guides
 web/html/guides/quirks_mode_and_standards_mode,0754cd805a8e010d2e3a2a065f634a3bcf358252,HTML|Guides
 web/html/guides/responsive_images,f69b6693212029ce4b9fa0c753729044577af548,HTML|Guides
 web/html/how_to,f08eb478696946da474cf5c5ecdead4f5955f1b4,HTML|How To
@@ -11866,7 +11866,7 @@ web/html/reference/elements/input/time,46afd57950146568819d0bf98175a2ffdbe079d7,
 web/html/reference/elements/input/url,46afd57950146568819d0bf98175a2ffdbe079d7,HTML|Elements
 web/html/reference/elements/input/week,46afd57950146568819d0bf98175a2ffdbe079d7,HTML|Elements
 web/html/reference/elements/ins,32eceacf42b6bff41d9605298eba143cb7e199a1,HTML|Elements
-web/html/reference/elements/install,bc2f6d4665ee18bf7d2b6eba69b29a92f7245894,HTML|Elements
+web/html/reference/elements/install,5dc5c4318de74fc4b62261d87ce29fbde7a64fda,HTML|Elements
 web/html/reference/elements/kbd,7484d45816002fbf082a59c5d95c38a1eb2b2e4b,HTML|Elements
 web/html/reference/elements/label,7cabe7010a0ccfcf587ddac1571963eba102090d,HTML|Elements
 web/html/reference/elements/legend,599ae8b7ad414e91df473d91983f4ffc5cafabb3,HTML|Elements
