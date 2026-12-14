@@ -10444,7 +10444,7 @@ web/css/guides/animation_triggers/using_scroll-triggered_animations,0
 web/css/guides/animations,1
 web/css/guides/animations/animatable_properties,0
 web/css/guides/animations/using,1
-web/css/guides/backgrounds_and_borders,2
+web/css/guides/backgrounds_and_borders,0
 web/css/guides/backgrounds_and_borders/border-image_generator,0
 web/css/guides/backgrounds_and_borders/border-radius_generator,0
 web/css/guides/backgrounds_and_borders/box-shadow_generator,1
@@ -10826,10 +10826,10 @@ web/css/reference/properties/background-clip,1
 web/css/reference/properties/background-color,3
 web/css/reference/properties/background-image,3
 web/css/reference/properties/background-origin,3
-web/css/reference/properties/background-position,3
+web/css/reference/properties/background-position,0
 web/css/reference/properties/background-position-x,2
 web/css/reference/properties/background-position-y,2
-web/css/reference/properties/background-repeat,1
+web/css/reference/properties/background-repeat,0
 web/css/reference/properties/background-size,2
 web/css/reference/properties/baseline-shift,2
 web/css/reference/properties/baseline-source,1
