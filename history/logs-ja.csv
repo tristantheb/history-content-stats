@@ -8286,9 +8286,9 @@ web/html/reference/attributes/pattern,46afd57950146568819d0bf98175a2ffdbe079d7
 web/html/reference/attributes/placeholder,46afd57950146568819d0bf98175a2ffdbe079d7
 web/html/reference/attributes/readonly,c9f3d85f24d7839c9fe36a68d8042d088d906147
 web/html/reference/attributes/rel/alternate_stylesheet,a516a9818e8cef06c626d436ee1d73fc6d87ec51
-web/html/reference/attributes/rel/compression-dictionary,bf5017c389132af39b50106cf1763fa7106e87b4
+web/html/reference/attributes/rel/compression-dictionary,dbd34c7e56c48d4b23dc1fe27a3afe1182942881
 web/html/reference/attributes/rel/dns-prefetch,bf5017c389132af39b50106cf1763fa7106e87b4
-web/html/reference/attributes/rel,a4c63d2855b2f557e7d1ee821dee65011d569a41
+web/html/reference/attributes/rel,dbd34c7e56c48d4b23dc1fe27a3afe1182942881
 web/html/reference/attributes/rel/manifest,bf5017c389132af39b50106cf1763fa7106e87b4
 web/html/reference/attributes/rel/me,bf5017c389132af39b50106cf1763fa7106e87b4
 web/html/reference/attributes/rel/modulepreload,fc7c0c6df803d5ce26e7b2a72725a7d021ed0694
@@ -8430,7 +8430,7 @@ web/html/reference/elements/samp,599ae8b7ad414e91df473d91983f4ffc5cafabb3
 web/html/reference/elements/script,44a5fa2aace490e0114349d9d683675b2f5cacce
 web/html/reference/elements/script/type/importmap,bf5017c389132af39b50106cf1763fa7106e87b4
 web/html/reference/elements/script/type,b50ed7ac1c2ca21b4b5cfb594474a17da3f2e6c2
-web/html/reference/elements/script/type/speculationrules,b75733c13882d6ec6df21bafd445551c9d77e470
+web/html/reference/elements/script/type/speculationrules,dbd34c7e56c48d4b23dc1fe27a3afe1182942881
 web/html/reference/elements/search,46afd57950146568819d0bf98175a2ffdbe079d7
 web/html/reference/elements/section,0754cd805a8e010d2e3a2a065f634a3bcf358252
 web/html/reference/elements/select,fd0b11ad5b5014a9333578adcc4bc98fb9024da3
@@ -8478,6 +8478,8 @@ web/html/reference/global_attributes/dir,8ed465762d06fa17f7cc6adb3e2be9b57df03e9
 web/html/reference/global_attributes/draggable,0754cd805a8e010d2e3a2a065f634a3bcf358252
 web/html/reference/global_attributes/enterkeyhint,0754cd805a8e010d2e3a2a065f634a3bcf358252
 web/html/reference/global_attributes/exportparts,9c70c6ff09189cad43d40e241fbd2fe67349c3c2
+web/html/reference/global_attributes/headingoffset,dbd34c7e56c48d4b23dc1fe27a3afe1182942881
+web/html/reference/global_attributes/headingreset,dbd34c7e56c48d4b23dc1fe27a3afe1182942881
 web/html/reference/global_attributes/hidden,9c70c6ff09189cad43d40e241fbd2fe67349c3c2
 web/html/reference/global_attributes/id,9c70c6ff09189cad43d40e241fbd2fe67349c3c2
 web/html/reference/global_attributes,dc788bf0ea36cb1ebe809c82aaae2c77cb3e18c0
@@ -8722,6 +8724,7 @@ web/http/reference/headers/sec-purpose,ad5b5e31f81795d692e66dadb7818ba8b220ad15
 web/http/reference/headers/sec-websocket-protocol,ad5b5e31f81795d692e66dadb7818ba8b220ad15
 web/http/reference/headers/server-timing,7f6778934020a9b5b82b4dd8ca79a99bc9950c2a
 web/http/reference/headers/server,7f6778934020a9b5b82b4dd8ca79a99bc9950c2a
+web/http/reference/headers/service-worker-allowed,7f6778934020a9b5b82b4dd8ca79a99bc9950c2a
 web/http/reference/headers/set-cookie,d8b9ef6d4342a26e188204a479eede5f057aceab
 web/http/reference/headers/sourcemap,no_hash_commit
 web/http/reference/headers/strict-transport-security,8b0250d2e2bd4676046dbb441da91f7cefc32507
