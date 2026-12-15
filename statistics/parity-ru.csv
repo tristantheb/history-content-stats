@@ -13021,7 +13021,7 @@ web/javascript/reference/global_objects/number/parseint,null
 web/javascript/reference/global_objects/number/positive_infinity,null
 web/javascript/reference/global_objects/number/toexponential,null
 web/javascript/reference/global_objects/number/tofixed,null
-web/javascript/reference/global_objects/number/tolocalestring,10
+web/javascript/reference/global_objects/number/tolocalestring,11
 web/javascript/reference/global_objects/number/toprecision,null
 web/javascript/reference/global_objects/number/tostring,null
 web/javascript/reference/global_objects/number/valueof,null
@@ -13188,7 +13188,7 @@ web/javascript/reference/global_objects/string/fontcolor,null
 web/javascript/reference/global_objects/string/fontsize,null
 web/javascript/reference/global_objects/string/fromcharcode,null
 web/javascript/reference/global_objects/string/fromcodepoint,null
-web/javascript/reference/global_objects/string/includes,6
+web/javascript/reference/global_objects/string/includes,7
 web/javascript/reference/global_objects/string/indexof,null
 web/javascript/reference/global_objects/string/iswellformed,null
 web/javascript/reference/global_objects/string/italics,null

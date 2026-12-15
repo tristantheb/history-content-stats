@@ -12727,12 +12727,12 @@ web/javascript/reference/global_objects/date/now,2
 web/javascript/reference/global_objects/date/parse,1
 web/javascript/reference/global_objects/date/setdate,null
 web/javascript/reference/global_objects/date/setfullyear,null
-web/javascript/reference/global_objects/date/sethours,1
+web/javascript/reference/global_objects/date/sethours,2
 web/javascript/reference/global_objects/date/setmilliseconds,null
 web/javascript/reference/global_objects/date/setminutes,null
 web/javascript/reference/global_objects/date/setmonth,null
 web/javascript/reference/global_objects/date/setseconds,null
-web/javascript/reference/global_objects/date/settime,0
+web/javascript/reference/global_objects/date/settime,1
 web/javascript/reference/global_objects/date/setutcdate,null
 web/javascript/reference/global_objects/date/setutcfullyear,null
 web/javascript/reference/global_objects/date/setutchours,0
