@@ -1388,6 +1388,7 @@ mozilla/firefox/releases/47,83f4e64da466670c3700110da364546253eae127
 mozilla/firefox/releases/48,83f4e64da466670c3700110da364546253eae127
 mozilla/firefox/releases/49,83f4e64da466670c3700110da364546253eae127
 mozilla/firefox/releases/5,85fccefc8066bd49af4ddafc12c77f35265c7e2d
+mozilla/firefox/releases/5/updating_add-ons,21ed9a1338b207e8a39064583c19d9f720235235
 mozilla/firefox/releases/50,83f4e64da466670c3700110da364546253eae127
 mozilla/firefox/releases/51,83f4e64da466670c3700110da364546253eae127
 mozilla/firefox/releases/52,cc7f29133a331628d623e8cd705394b538d4368c
@@ -8666,7 +8667,7 @@ web/http/reference/headers/permissions-policy/gyroscope,4d929bb0a021c7130d5a71a4
 web/http/reference/headers/permissions-policy/hid,4d929bb0a021c7130d5a71a4bf505bcb8070378d
 web/http/reference/headers/permissions-policy/identity-credentials-get,4d929bb0a021c7130d5a71a4bf505bcb8070378d
 web/http/reference/headers/permissions-policy/idle-detection,4d929bb0a021c7130d5a71a4bf505bcb8070378d
-web/http/reference/headers/permissions-policy,dd1e8282ab6621b62399d65cad46177d426d1d93
+web/http/reference/headers/permissions-policy,bc2f6d4665ee18bf7d2b6eba69b29a92f7245894
 web/http/reference/headers/permissions-policy/local-fonts,4d929bb0a021c7130d5a71a4bf505bcb8070378d
 web/http/reference/headers/permissions-policy/magnetometer,4d929bb0a021c7130d5a71a4bf505bcb8070378d
 web/http/reference/headers/permissions-policy/microphone,4d929bb0a021c7130d5a71a4bf505bcb8070378d
@@ -8682,6 +8683,7 @@ web/http/reference/headers/permissions-policy/speaker-selection,4d929bb0a021c713
 web/http/reference/headers/permissions-policy/storage-access,4d929bb0a021c7130d5a71a4bf505bcb8070378d
 web/http/reference/headers/permissions-policy/unload,75b6c08573c39a7d6557c911502912f1a3c7da9f
 web/http/reference/headers/permissions-policy/usb,4d929bb0a021c7130d5a71a4bf505bcb8070378d
+web/http/reference/headers/permissions-policy/web-app-installation,bc2f6d4665ee18bf7d2b6eba69b29a92f7245894
 web/http/reference/headers/permissions-policy/web-share,4d929bb0a021c7130d5a71a4bf505bcb8070378d
 web/http/reference/headers/permissions-policy/window-management,4d929bb0a021c7130d5a71a4bf505bcb8070378d
 web/http/reference/headers/permissions-policy/xr-spatial-tracking,4d929bb0a021c7130d5a71a4bf505bcb8070378d

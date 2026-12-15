@@ -1974,7 +1974,7 @@ mozilla/firefox/releases/159,4bf4746470a4d0bd53e4ae7d320849d0c912bb10,Mozilla|Fi
 mozilla/firefox/releases/16,e3a2272d272f21ea38e5fff9bd6ccec2d0dfb1a8,Mozilla|Firefox|Versions
 mozilla/firefox/releases/160,5b678632840c829c7f0ac157372e46cfcb60bc91,Mozilla|Firefox|Versions
 mozilla/firefox/releases/161,162155a37a57fc2ac6fab1f70d51ecd2d7e0b53d,Mozilla|Firefox|Versions
-mozilla/firefox/releases/162,619a0c041c31862c893bfc2c5d10ee8eea7fd51d,Mozilla|Firefox|Versions
+mozilla/firefox/releases/162,fb043377390f0e0613a7e10629dad3a1da46b0d0,Mozilla|Firefox|Versions
 mozilla/firefox/releases/163,aa36a6e20809649a5d24f933aeeb50eff6a6cb01,Mozilla|Firefox|Versions
 mozilla/firefox/releases/164,162155a37a57fc2ac6fab1f70d51ecd2d7e0b53d,Mozilla|Firefox|Versions
 mozilla/firefox/releases/17,83f4e64da466670c3700110da364546253eae127,Mozilla|Firefox|Versions
@@ -12082,7 +12082,7 @@ web/http/reference/headers/content-security-policy/base-uri,ad5b5e31f81795d692e6
 web/http/reference/headers/content-security-policy/block-all-mixed-content,ca6052779ddca9f6d99665f12c39aa2d85d85733,HTTP|Headers
 web/http/reference/headers/content-security-policy/child-src,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Headers
 web/http/reference/headers/content-security-policy/connect-src,8d9cda4e9080e9c324a521f40c7e0704ef94ce07,HTTP|Headers
-web/http/reference/headers/content-security-policy/default-src,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Headers
+web/http/reference/headers/content-security-policy/default-src,5a50d7535f75ed08d808fd8e4060d0b1cd9eff2b,HTTP|Headers
 web/http/reference/headers/content-security-policy/fenced-frame-src,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Headers
 web/http/reference/headers/content-security-policy/font-src,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Headers
 web/http/reference/headers/content-security-policy/form-action,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Headers
@@ -12306,7 +12306,7 @@ web/http/reference/methods/put,87ca9db1ebe56eb20c1f20b91fca43955d8f0e26,HTTP|Met
 web/http/reference/methods/query,2a973f388561148f5a8001e572dac8143c5a5914,HTTP|Methods
 web/http/reference/methods/trace,13ef67a4ffbdb929415dfa1b3d65ab1aa9ebe5da,HTTP|Methods
 web/http/reference/resources_and_specifications,f0311fa176576faf8be270e23eaf25b725740d87,HTTP
-web/http/reference/status,a4c63d2855b2f557e7d1ee821dee65011d569a41,HTTP|Status
+web/http/reference/status,77bc3cd58bad9a95a48ed5aff36c32f25448d590,HTTP|Status
 web/http/reference/status/100,87ca9db1ebe56eb20c1f20b91fca43955d8f0e26,HTTP|Status
 web/http/reference/status/101,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Status
 web/http/reference/status/103,87ca9db1ebe56eb20c1f20b91fca43955d8f0e26,HTTP|Status
@@ -12348,7 +12348,7 @@ web/http/reference/status/417,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Stat
 web/http/reference/status/418,87ca9db1ebe56eb20c1f20b91fca43955d8f0e26,HTTP|Status
 web/http/reference/status/421,87ca9db1ebe56eb20c1f20b91fca43955d8f0e26,HTTP|Status
 web/http/reference/status/422,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Status
-web/http/reference/status/423,87ca9db1ebe56eb20c1f20b91fca43955d8f0e26,HTTP|Status
+web/http/reference/status/423,fd83713d75ce357d3f75067180ab79f017bbc2f2,HTTP|Status
 web/http/reference/status/424,87ca9db1ebe56eb20c1f20b91fca43955d8f0e26,HTTP|Status
 web/http/reference/status/425,74109a487250280f5f4c1595e91dfb43efef544a,HTTP|Status
 web/http/reference/status/426,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Status
