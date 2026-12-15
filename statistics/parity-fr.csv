@@ -1974,7 +1974,7 @@ mozilla/firefox/releases/159,0
 mozilla/firefox/releases/16,0
 mozilla/firefox/releases/160,0
 mozilla/firefox/releases/161,1
-mozilla/firefox/releases/162,14
+mozilla/firefox/releases/162,15
 mozilla/firefox/releases/163,null
 mozilla/firefox/releases/164,null
 mozilla/firefox/releases/17,0
@@ -12082,7 +12082,7 @@ web/http/reference/headers/content-security-policy/base-uri,0
 web/http/reference/headers/content-security-policy/block-all-mixed-content,0
 web/http/reference/headers/content-security-policy/child-src,0
 web/http/reference/headers/content-security-policy/connect-src,0
-web/http/reference/headers/content-security-policy/default-src,0
+web/http/reference/headers/content-security-policy/default-src,1
 web/http/reference/headers/content-security-policy/fenced-frame-src,0
 web/http/reference/headers/content-security-policy/font-src,0
 web/http/reference/headers/content-security-policy/form-action,0
@@ -12306,7 +12306,7 @@ web/http/reference/methods/put,0
 web/http/reference/methods/query,0
 web/http/reference/methods/trace,0
 web/http/reference/resources_and_specifications,0
-web/http/reference/status,0
+web/http/reference/status,1
 web/http/reference/status/100,0
 web/http/reference/status/101,0
 web/http/reference/status/103,0
@@ -12348,7 +12348,7 @@ web/http/reference/status/417,0
 web/http/reference/status/418,0
 web/http/reference/status/421,0
 web/http/reference/status/422,0
-web/http/reference/status/423,0
+web/http/reference/status/423,1
 web/http/reference/status/424,0
 web/http/reference/status/425,0
 web/http/reference/status/426,0
