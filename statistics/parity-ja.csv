@@ -2039,7 +2039,7 @@ mozilla/firefox/releases/47,1
 mozilla/firefox/releases/48,1
 mozilla/firefox/releases/49,1
 mozilla/firefox/releases/5,0
-mozilla/firefox/releases/5/updating_add-ons,null
+mozilla/firefox/releases/5/updating_add-ons,0
 mozilla/firefox/releases/50,1
 mozilla/firefox/releases/51,1
 mozilla/firefox/releases/52,2
@@ -12082,7 +12082,7 @@ web/http/reference/headers/content-security-policy/base-uri,3
 web/http/reference/headers/content-security-policy/block-all-mixed-content,0
 web/http/reference/headers/content-security-policy/child-src,4
 web/http/reference/headers/content-security-policy/connect-src,1
-web/http/reference/headers/content-security-policy/default-src,4
+web/http/reference/headers/content-security-policy/default-src,5
 web/http/reference/headers/content-security-policy/fenced-frame-src,3
 web/http/reference/headers/content-security-policy/font-src,3
 web/http/reference/headers/content-security-policy/form-action,4
@@ -12146,7 +12146,7 @@ web/http/reference/headers/no-vary-search,null
 web/http/reference/headers/observe-browsing-topics,null
 web/http/reference/headers/origin,1
 web/http/reference/headers/origin-agent-cluster,null
-web/http/reference/headers/permissions-policy,8
+web/http/reference/headers/permissions-policy,0
 web/http/reference/headers/permissions-policy-report-only,null
 web/http/reference/headers/permissions-policy/accelerometer,2
 web/http/reference/headers/permissions-policy/ambient-light-sensor,2
@@ -12198,7 +12198,7 @@ web/http/reference/headers/permissions-policy/summarizer,null
 web/http/reference/headers/permissions-policy/translator,null
 web/http/reference/headers/permissions-policy/unload,0
 web/http/reference/headers/permissions-policy/usb,2
-web/http/reference/headers/permissions-policy/web-app-installation,null
+web/http/reference/headers/permissions-policy/web-app-installation,0
 web/http/reference/headers/permissions-policy/web-share,2
 web/http/reference/headers/permissions-policy/window-management,2
 web/http/reference/headers/permissions-policy/xr-spatial-tracking,2
@@ -12306,7 +12306,7 @@ web/http/reference/methods/put,1
 web/http/reference/methods/query,0
 web/http/reference/methods/trace,2
 web/http/reference/resources_and_specifications,3
-web/http/reference/status,2
+web/http/reference/status,3
 web/http/reference/status/100,0
 web/http/reference/status/101,0
 web/http/reference/status/103,0
@@ -12348,7 +12348,7 @@ web/http/reference/status/417,0
 web/http/reference/status/418,0
 web/http/reference/status/421,0
 web/http/reference/status/422,0
-web/http/reference/status/423,0
+web/http/reference/status/423,1
 web/http/reference/status/424,0
 web/http/reference/status/425,0
 web/http/reference/status/426,0
