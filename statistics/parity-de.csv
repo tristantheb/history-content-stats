@@ -844,7 +844,7 @@ learn_web_development/core/styling_basics/test_your_skills/values,0
 learn_web_development/core/styling_basics/values_and_units,0
 learn_web_development/core/styling_basics/what_is_css,0
 learn_web_development/core/text_styling,0
-learn_web_development/core/text_styling/fundamentals,1
+learn_web_development/core/text_styling/fundamentals,0
 learn_web_development/core/text_styling/styling_links,0
 learn_web_development/core/text_styling/styling_lists,0
 learn_web_development/core/text_styling/typesetting_a_homepage,0
@@ -969,7 +969,7 @@ learn_web_development/extensions/testing/feature_detection,0
 learn_web_development/extensions/testing/html_and_css,0
 learn_web_development/extensions/testing/introduction,0
 learn_web_development/extensions/testing/testing_strategies,0
-learn_web_development/extensions/testing/your_own_automation_environment,1
+learn_web_development/extensions/testing/your_own_automation_environment,0
 learn_web_development/getting_started,0
 learn_web_development/getting_started/environment_setup,0
 learn_web_development/getting_started/environment_setup/browsing_the_web,0
@@ -1898,7 +1898,7 @@ mozilla/add-ons/webextensions/working_with_the_tabs_api,0
 mozilla/add-ons/webextensions/your_first_webextension,0
 mozilla/add-ons/webextensions/your_second_webextension,0
 mozilla/firefox,0
-mozilla/firefox/experimental_features,1
+mozilla/firefox/experimental_features,0
 mozilla/firefox/releases,0
 mozilla/firefox/releases/1.5,0
 mozilla/firefox/releases/1.5/changing_the_priority_of_http_requests,0
@@ -1975,7 +1975,7 @@ mozilla/firefox/releases/16,0
 mozilla/firefox/releases/160,0
 mozilla/firefox/releases/161,0
 mozilla/firefox/releases/162,0
-mozilla/firefox/releases/163,1
+mozilla/firefox/releases/163,0
 mozilla/firefox/releases/164,0
 mozilla/firefox/releases/17,0
 mozilla/firefox/releases/18,0

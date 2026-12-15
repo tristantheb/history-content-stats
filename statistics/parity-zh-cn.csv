@@ -12412,7 +12412,7 @@ web/javascript/reference/classes/constructor,9
 web/javascript/reference/classes/extends,7
 web/javascript/reference/classes/private_elements,2
 web/javascript/reference/classes/public_class_fields,6
-web/javascript/reference/classes/static,7
+web/javascript/reference/classes/static,8
 web/javascript/reference/classes/static_initialization_blocks,8
 web/javascript/reference/deprecated_and_obsolete_features,null
 web/javascript/reference/errors,null
@@ -12849,7 +12849,7 @@ web/javascript/reference/global_objects/intl/durationformat/format,null
 web/javascript/reference/global_objects/intl/durationformat/formattoparts,null
 web/javascript/reference/global_objects/intl/durationformat/resolvedoptions,null
 web/javascript/reference/global_objects/intl/durationformat/supportedlocalesof,null
-web/javascript/reference/global_objects/intl/getcanonicallocales,0
+web/javascript/reference/global_objects/intl/getcanonicallocales,1
 web/javascript/reference/global_objects/intl/listformat,null
 web/javascript/reference/global_objects/intl/listformat/format,null
 web/javascript/reference/global_objects/intl/listformat/formattoparts,null
@@ -12900,13 +12900,13 @@ web/javascript/reference/global_objects/intl/relativetimeformat/formattoparts,nu
 web/javascript/reference/global_objects/intl/relativetimeformat/relativetimeformat,null
 web/javascript/reference/global_objects/intl/relativetimeformat/resolvedoptions,null
 web/javascript/reference/global_objects/intl/relativetimeformat/supportedlocalesof,null
-web/javascript/reference/global_objects/intl/segmenter,0
+web/javascript/reference/global_objects/intl/segmenter,1
 web/javascript/reference/global_objects/intl/segmenter/resolvedoptions,1
-web/javascript/reference/global_objects/intl/segmenter/segment,0
+web/javascript/reference/global_objects/intl/segmenter/segment,1
 web/javascript/reference/global_objects/intl/segmenter/segment/segments,0
-web/javascript/reference/global_objects/intl/segmenter/segment/segments/containing,0
+web/javascript/reference/global_objects/intl/segmenter/segment/segments/containing,1
 web/javascript/reference/global_objects/intl/segmenter/segment/segments/symbol.iterator,0
-web/javascript/reference/global_objects/intl/segmenter/segmenter,0
+web/javascript/reference/global_objects/intl/segmenter/segmenter,1
 web/javascript/reference/global_objects/intl/segmenter/supportedlocalesof,0
 web/javascript/reference/global_objects/intl/supportedvaluesof,null
 web/javascript/reference/global_objects/isfinite,null
@@ -13071,7 +13071,7 @@ web/javascript/reference/global_objects/promise/allsettled,null
 web/javascript/reference/global_objects/promise/allsettledkeyed,null
 web/javascript/reference/global_objects/promise/any,null
 web/javascript/reference/global_objects/promise/catch,10
-web/javascript/reference/global_objects/promise/finally,11
+web/javascript/reference/global_objects/promise/finally,12
 web/javascript/reference/global_objects/promise/promise,10
 web/javascript/reference/global_objects/promise/race,null
 web/javascript/reference/global_objects/promise/reject,null
@@ -13188,7 +13188,7 @@ web/javascript/reference/global_objects/string/fontcolor,null
 web/javascript/reference/global_objects/string/fontsize,null
 web/javascript/reference/global_objects/string/fromcharcode,null
 web/javascript/reference/global_objects/string/fromcodepoint,null
-web/javascript/reference/global_objects/string/includes,6
+web/javascript/reference/global_objects/string/includes,7
 web/javascript/reference/global_objects/string/indexof,null
 web/javascript/reference/global_objects/string/iswellformed,null
 web/javascript/reference/global_objects/string/italics,null
@@ -13514,7 +13514,7 @@ web/javascript/reference/global_objects/typedarray/findindex,null
 web/javascript/reference/global_objects/typedarray/findlast,null
 web/javascript/reference/global_objects/typedarray/findlastindex,null
 web/javascript/reference/global_objects/typedarray/foreach,null
-web/javascript/reference/global_objects/typedarray/from,4
+web/javascript/reference/global_objects/typedarray/from,5
 web/javascript/reference/global_objects/typedarray/includes,null
 web/javascript/reference/global_objects/typedarray/indexof,null
 web/javascript/reference/global_objects/typedarray/join,null
@@ -13680,7 +13680,7 @@ web/javascript/reference/regular_expressions/unicode_character_class_escape,2
 web/javascript/reference/regular_expressions/wildcard,0
 web/javascript/reference/regular_expressions/word_boundary_assertion,0
 web/javascript/reference/statements,10
-web/javascript/reference/statements/async_function,7
+web/javascript/reference/statements/async_function,8
 web/javascript/reference/statements/async_function_star_,8
 web/javascript/reference/statements/await_using,null
 web/javascript/reference/statements/block,4
