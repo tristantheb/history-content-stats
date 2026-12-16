@@ -12017,7 +12017,7 @@ web/http/guides/cors/errors,a8b5a77bb154e0c3a124fb4af441d11e4259836e
 web/http/guides/cors,210eb1d964922bbae94774dc6676ce92056e0423
 web/http/guides/csp/errors/cspviolation,ad5b5e31f81795d692e66dadb7818ba8b220ad15
 web/http/guides/csp/errors,dc788bf0ea36cb1ebe809c82aaae2c77cb3e18c0
-web/http/guides/csp,4c2dd661f375a02207fb78c49b876193224b400b
+web/http/guides/csp,5594ad425195a36bf2d0eafcedaedc0cb08f54d3
 web/http/guides/evolution_of_http,f9a9e52d36680ee55fb9f3f1dfc41ca3cdce046f
 web/http/guides/fetch_metadata,7e4e8954972d77196e4beedca4a3f8610da34dc9
 web/http/guides/iframe_credentialless,11a5944cd0a3bf015b2ee9c7ee4c55025dd878ca
@@ -12062,7 +12062,7 @@ web/http/reference/headers/attribution-reporting-register-source,ca6052779ddca9f
 web/http/reference/headers/attribution-reporting-register-trigger,ca6052779ddca9f6d99665f12c39aa2d85d85733
 web/http/reference/headers/authorization,a4fcf79b60471db6f148fa4ba36f2cdeafbbeb70
 web/http/reference/headers/available-dictionary,dbd34c7e56c48d4b23dc1fe27a3afe1182942881
-web/http/reference/headers/cache-control,4c2dd661f375a02207fb78c49b876193224b400b
+web/http/reference/headers/cache-control,5594ad425195a36bf2d0eafcedaedc0cb08f54d3
 web/http/reference/headers/clear-site-data,7f6778934020a9b5b82b4dd8ca79a99bc9950c2a
 web/http/reference/headers/connection,0e40ec22841891d42376ad8a6d29135953c5106c
 web/http/reference/headers/content-digest,f4174abd45aefde55b6d45144c57ec3c2dc037a1
@@ -14309,8 +14309,10 @@ web/webdriver/reference/bidi/modules/browsingcontext/stopscreencast,076ee5b53d5e
 web/webdriver/reference/bidi/modules/browsingcontext/traversehistory,e5999f9b30c19ca727cbf28ec254f2111f7d36c8
 web/webdriver/reference/bidi/modules/browsingcontext/userpromptclosed,6cb739dac09c71c59f78190a43d13247835f878e
 web/webdriver/reference/bidi/modules/browsingcontext/userpromptopened,6cb739dac09c71c59f78190a43d13247835f878e
-web/webdriver/reference/bidi/modules/emulation,fbe036d8f9c91c2b781e523e20b0c6dad10b2247
+web/webdriver/reference/bidi/modules/emulation,b21d008561e3e4873a315555275f66ba8df3dd5c
 web/webdriver/reference/bidi/modules/emulation/setgeolocationoverride,fbe036d8f9c91c2b781e523e20b0c6dad10b2247
+web/webdriver/reference/bidi/modules/emulation/setlocaleoverride,b21d008561e3e4873a315555275f66ba8df3dd5c
+web/webdriver/reference/bidi/modules/emulation/settimezoneoverride,b21d008561e3e4873a315555275f66ba8df3dd5c
 web/webdriver/reference/bidi/modules,253bed3def8e1680475ea75987d24ca62ee9f989
 web/webdriver/reference/bidi/modules/input/filedialogopened,a3d6e24e23dccd757487d9ed97b0eb241f107d96
 web/webdriver/reference/bidi/modules/input,0e3eb297658e3fff3be9bbe2a09cb6721ed1979b

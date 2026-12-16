@@ -14311,10 +14311,10 @@ web/webdriver/reference/bidi/modules/browsingcontext/stopscreencast,0
 web/webdriver/reference/bidi/modules/browsingcontext/traversehistory,0
 web/webdriver/reference/bidi/modules/browsingcontext/userpromptclosed,0
 web/webdriver/reference/bidi/modules/browsingcontext/userpromptopened,0
-web/webdriver/reference/bidi/modules/emulation,1
+web/webdriver/reference/bidi/modules/emulation,0
 web/webdriver/reference/bidi/modules/emulation/setgeolocationoverride,0
-web/webdriver/reference/bidi/modules/emulation/setlocaleoverride,null
-web/webdriver/reference/bidi/modules/emulation/settimezoneoverride,null
+web/webdriver/reference/bidi/modules/emulation/setlocaleoverride,0
+web/webdriver/reference/bidi/modules/emulation/settimezoneoverride,0
 web/webdriver/reference/bidi/modules/input,0
 web/webdriver/reference/bidi/modules/input/filedialogopened,0
 web/webdriver/reference/bidi/modules/input/performactions,0
