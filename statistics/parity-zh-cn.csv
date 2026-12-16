@@ -2779,7 +2779,7 @@ web/api/canvaspattern,0
 web/api/canvaspattern/settransform,2
 web/api/canvasrenderingcontext2d,7
 web/api/canvasrenderingcontext2d/arc,2
-web/api/canvasrenderingcontext2d/arcto,13
+web/api/canvasrenderingcontext2d/arcto,14
 web/api/canvasrenderingcontext2d/beginpath,1
 web/api/canvasrenderingcontext2d/beziercurveto,1
 web/api/canvasrenderingcontext2d/canvas,2
@@ -10477,7 +10477,7 @@ web/css/guides/color_adjustment,1
 web/css/guides/colors,10
 web/css/guides/colors/applying_color,7
 web/css/guides/colors/color_format_converter,0
-web/css/guides/colors/color_mixer,2
+web/css/guides/colors/color_mixer,3
 web/css/guides/colors/color_values,2
 web/css/guides/colors/using_color_wisely,1
 web/css/guides/colors/using_relative_colors,null
@@ -13780,7 +13780,7 @@ web/mathml/tutorials/for_beginners/three_famous_mathematical_formulas,null
 web/media,null
 web/media/guides,0
 web/media/guides/audio_and_video_delivery,null
-web/media/guides/audio_and_video_delivery/adding_captions_and_subtitles_to_html5_video,1
+web/media/guides/audio_and_video_delivery/adding_captions_and_subtitles_to_html5_video,2
 web/media/guides/audio_and_video_delivery/buffering_seeking_time_ranges,7
 web/media/guides/audio_and_video_delivery/cross-browser_audio_basics,null
 web/media/guides/audio_and_video_delivery/cross_browser_video_player,null
