@@ -12018,7 +12018,7 @@ web/http/guides/cors/errors/corsnotsupportingcredentials,ad5b5e31f81795d692e66da
 web/http/guides/cors/errors/corsoriginheadernotadded,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Guides
 web/http/guides/cors/errors/corspreflightdidnotsucceed,92396cf8979e107c3ac42c2b9fc382013ea1c234,HTTP|Guides
 web/http/guides/cors/errors/corsrequestnothttp,ca26363fcc6fc861103d40ac0205e5c5b79eb2fa,HTTP|Guides
-web/http/guides/csp,4c2dd661f375a02207fb78c49b876193224b400b,HTTP|Guides
+web/http/guides/csp,5594ad425195a36bf2d0eafcedaedc0cb08f54d3,HTTP|Guides
 web/http/guides/csp/errors,dc788bf0ea36cb1ebe809c82aaae2c77cb3e18c0,HTTP|Guides
 web/http/guides/csp/errors/cspviolation,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Guides
 web/http/guides/evolution_of_http,f9a9e52d36680ee55fb9f3f1dfc41ca3cdce046f,HTTP|Guides
@@ -12065,7 +12065,7 @@ web/http/reference/headers/attribution-reporting-register-source,ca6052779ddca9f
 web/http/reference/headers/attribution-reporting-register-trigger,ca6052779ddca9f6d99665f12c39aa2d85d85733,HTTP|Headers
 web/http/reference/headers/authorization,a4fcf79b60471db6f148fa4ba36f2cdeafbbeb70,HTTP|Headers
 web/http/reference/headers/available-dictionary,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,HTTP|Headers
-web/http/reference/headers/cache-control,4c2dd661f375a02207fb78c49b876193224b400b,HTTP|Headers
+web/http/reference/headers/cache-control,5594ad425195a36bf2d0eafcedaedc0cb08f54d3,HTTP|Headers
 web/http/reference/headers/clear-site-data,7f6778934020a9b5b82b4dd8ca79a99bc9950c2a,HTTP|Headers
 web/http/reference/headers/connection,0e40ec22841891d42376ad8a6d29135953c5106c,HTTP|Headers
 web/http/reference/headers/content-digest,f4174abd45aefde55b6d45144c57ec3c2dc037a1,HTTP|Headers
