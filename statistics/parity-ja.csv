@@ -12059,7 +12059,7 @@ web/http/reference/headers/activate-storage-access,null
 web/http/reference/headers/age,0
 web/http/reference/headers/allow,0
 web/http/reference/headers/alt-svc,0
-web/http/reference/headers/alt-used,null
+web/http/reference/headers/alt-used,0
 web/http/reference/headers/attribution-reporting-eligible,null
 web/http/reference/headers/attribution-reporting-register-source,null
 web/http/reference/headers/attribution-reporting-register-trigger,null
@@ -12204,7 +12204,7 @@ web/http/reference/headers/permissions-policy/window-management,2
 web/http/reference/headers/permissions-policy/xr-spatial-tracking,2
 web/http/reference/headers/pragma,1
 web/http/reference/headers/prefer,null
-web/http/reference/headers/preference-applied,null
+web/http/reference/headers/preference-applied,0
 web/http/reference/headers/priority,1
 web/http/reference/headers/proxy-authenticate,1
 web/http/reference/headers/proxy-authorization,1
