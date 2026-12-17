@@ -113,9 +113,9 @@ glossary/block/css,null
 glossary/block/scripting,0
 glossary/block_cipher_mode_of_operation,0
 glossary/boolean,0
-glossary/boolean/aria,null
+glossary/boolean/aria,0
 glossary/boolean/html,null
-glossary/boolean/javascript,null
+glossary/boolean/javascript,0
 glossary/bounding_box,0
 glossary/box_fragment,0
 glossary/breadcrumb,null
@@ -126,7 +126,7 @@ glossary/buffer,null
 glossary/bun,0
 glossary/cache,null
 glossary/cacheable,null
-glossary/caldav,null
+glossary/caldav,0
 glossary/call_stack,null
 glossary/callback_function,null
 glossary/camel_case,0
@@ -136,7 +136,7 @@ glossary/card_sorting,null
 glossary/carddav,null
 glossary/caret,null
 glossary/cdn,null
-glossary/certificate_authority,null
+glossary/certificate_authority,0
 glossary/certified,null
 glossary/challenge,null
 glossary/character,null
@@ -154,7 +154,7 @@ glossary/cloud,0
 glossary/cloud_computing,0
 glossary/cls,null
 glossary/cms,null
-glossary/code_point,null
+glossary/code_point,0
 glossary/code_splitting,null
 glossary/code_unit,null
 glossary/codec,null
@@ -180,7 +180,7 @@ glossary/cors,null
 glossary/cors-safelisted_request_header,null
 glossary/cors-safelisted_response_header,null
 glossary/crawler,null
-glossary/credential,null
+glossary/credential,0
 glossary/crlf,null
 glossary/cross-site_scripting,null
 glossary/cross_axis,null
@@ -188,14 +188,14 @@ glossary/crud,null
 glossary/cryptanalysis,null
 glossary/cryptography,null
 glossary/csp,null
-glossary/csr,null
+glossary/csr,0
 glossary/csrf,null
 glossary/css,null
 glossary/css_descriptor,null
 glossary/css_pixel,null
 glossary/css_preprocessor,null
 glossary/css_selector,null
-glossary/cssom,null
+glossary/cssom,0
 glossary/data_structure,null
 glossary/database,null
 glossary/debounce,null
@@ -763,7 +763,7 @@ learn_web_development/core/scripting/loops,0
 learn_web_development/core/scripting/math,null
 learn_web_development/core/scripting/network_requests,0
 learn_web_development/core/scripting/object_basics,null
-learn_web_development/core/scripting/return_values,2
+learn_web_development/core/scripting/return_values,0
 learn_web_development/core/scripting/silly_story_generator,0
 learn_web_development/core/scripting/strings,null
 learn_web_development/core/scripting/test_your_skills,null

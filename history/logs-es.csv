@@ -85,7 +85,9 @@ glossary/block/css,no_hash_commit
 glossary/block,no_hash_commit
 glossary/block/scripting,2547f622337d6cbf8c3794776b17ed377d6aad57
 glossary/block_cipher_mode_of_operation,2547f622337d6cbf8c3794776b17ed377d6aad57
+glossary/boolean/aria,2547f622337d6cbf8c3794776b17ed377d6aad57
 glossary/boolean,2547f622337d6cbf8c3794776b17ed377d6aad57
+glossary/boolean/javascript,2547f622337d6cbf8c3794776b17ed377d6aad57
 glossary/bounding_box,13839b2979cc244034ffb1fe243240778b0cd23f
 glossary/box_fragment,3a04f324f1fb55e3c073c32d0ead28b5803a6284
 glossary/breadcrumb,no_hash_commit
@@ -96,6 +98,7 @@ glossary/buffer,no_hash_commit
 glossary/bun,0d155984425e8964c889efb63ec39593e11bbc14
 glossary/cache,no_hash_commit
 glossary/cacheable,no_hash_commit
+glossary/caldav,2547f622337d6cbf8c3794776b17ed377d6aad57
 glossary/call_stack,no_hash_commit
 glossary/callback_function,no_hash_commit
 glossary/camel_case,2547f622337d6cbf8c3794776b17ed377d6aad57
@@ -103,6 +106,7 @@ glossary/canonical_order,85fccefc8066bd49af4ddafc12c77f35265c7e2d
 glossary/canvas,no_hash_commit
 glossary/card_sorting,no_hash_commit
 glossary/cdn,no_hash_commit
+glossary/certificate_authority,2547f622337d6cbf8c3794776b17ed377d6aad57
 glossary/challenge,no_hash_commit
 glossary/character,no_hash_commit
 glossary/character_encoding,no_hash_commit
@@ -116,6 +120,7 @@ glossary/closure,no_hash_commit
 glossary/cloud,2547f622337d6cbf8c3794776b17ed377d6aad57
 glossary/cloud_computing,2547f622337d6cbf8c3794776b17ed377d6aad57
 glossary/cms,no_hash_commit
+glossary/code_point,2547f622337d6cbf8c3794776b17ed377d6aad57
 glossary/codec,no_hash_commit
 glossary/color_space,423161782178b119c64cd0b41bff8df20dc84a56
 glossary/compile,ed947b2c608428b62a60f07d09dc543f732dc09b
@@ -128,13 +133,16 @@ glossary/cookie,no_hash_commit
 glossary/copyleft,no_hash_commit
 glossary/cors-safelisted_request_header,no_hash_commit
 glossary/cors,no_hash_commit
+glossary/credential,2547f622337d6cbf8c3794776b17ed377d6aad57
 glossary/cross-site_scripting,no_hash_commit
 glossary/crud,no_hash_commit
 glossary/cryptanalysis,no_hash_commit
 glossary/cryptography,no_hash_commit
+glossary/csr,b6de98eb9cd52ce7e37f22a340352f0af4c9d597
 glossary/csrf,no_hash_commit
 glossary/css,no_hash_commit
 glossary/css_preprocessor,no_hash_commit
+glossary/cssom,2547f622337d6cbf8c3794776b17ed377d6aad57
 glossary/data_structure,no_hash_commit
 glossary/decryption,no_hash_commit
 glossary/doctype,no_hash_commit
@@ -327,7 +335,7 @@ learn_web_development/core/scripting/loops,c529f2672b3541cc28ea687ff9266f98b1734
 learn_web_development/core/scripting/math,no_hash_commit
 learn_web_development/core/scripting/network_requests,952d0a3a076d16f0cf7566040e5cbe059996138d
 learn_web_development/core/scripting/object_basics,no_hash_commit
-learn_web_development/core/scripting/return_values,b8c317e606fff19152e9431be45986c50846b0ac
+learn_web_development/core/scripting/return_values,1a2a5b56a689b441ebf3be91b90f15746c5a5a01
 learn_web_development/core/scripting/silly_story_generator,7ff752fba26e0bb950998bb5476157ff96c7d314
 learn_web_development/core/scripting/strings,no_hash_commit
 learn_web_development/core/scripting/test_your_skills/math,no_hash_commit
