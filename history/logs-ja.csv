@@ -8592,6 +8592,7 @@ web/http/reference/headers/access-control-request-method,ad5b5e31f81795d692e66da
 web/http/reference/headers/age,7f6778934020a9b5b82b4dd8ca79a99bc9950c2a
 web/http/reference/headers/allow,7f6778934020a9b5b82b4dd8ca79a99bc9950c2a
 web/http/reference/headers/alt-svc,c53bfa01f3bf436d486f4032c16f592855a2af2c
+web/http/reference/headers/alt-used,ad5b5e31f81795d692e66dadb7818ba8b220ad15
 web/http/reference/headers/authorization,ad5b5e31f81795d692e66dadb7818ba8b220ad15
 web/http/reference/headers/available-dictionary,dbd34c7e56c48d4b23dc1fe27a3afe1182942881
 web/http/reference/headers/cache-control,d15e4dc0a813a9accd0e36b818bdadc8ac3ab413
@@ -8711,6 +8712,7 @@ web/http/reference/headers/permissions-policy/web-share,4d929bb0a021c7130d5a71a4
 web/http/reference/headers/permissions-policy/window-management,4d929bb0a021c7130d5a71a4bf505bcb8070378d
 web/http/reference/headers/permissions-policy/xr-spatial-tracking,4d929bb0a021c7130d5a71a4bf505bcb8070378d
 web/http/reference/headers/pragma,ad5b5e31f81795d692e66dadb7818ba8b220ad15
+web/http/reference/headers/preference-applied,87ca9db1ebe56eb20c1f20b91fca43955d8f0e26
 web/http/reference/headers/priority,ad5b5e31f81795d692e66dadb7818ba8b220ad15
 web/http/reference/headers/proxy-authenticate,7f6778934020a9b5b82b4dd8ca79a99bc9950c2a
 web/http/reference/headers/proxy-authorization,ad5b5e31f81795d692e66dadb7818ba8b220ad15
