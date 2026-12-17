@@ -2691,7 +2691,7 @@ web/api/bluetoothremotegattcharacteristic/startnotifications,0
 web/api/bluetoothremotegattcharacteristic/stopnotifications,0
 web/api/bluetoothremotegattcharacteristic/uuid,0
 web/api/bluetoothremotegattcharacteristic/value,0
-web/api/bluetoothremotegattcharacteristic/writevalue,1
+web/api/bluetoothremotegattcharacteristic/writevalue,2
 web/api/bluetoothremotegattcharacteristic/writevaluewithoutresponse,0
 web/api/bluetoothremotegattcharacteristic/writevaluewithresponse,0
 web/api/bluetoothremotegattdescriptor,null
@@ -4422,7 +4422,7 @@ web/api/formdata/set,null
 web/api/formdata/values,null
 web/api/formdataevent,2
 web/api/formdataevent/formdata,1
-web/api/formdataevent/formdataevent,0
+web/api/formdataevent/formdataevent,1
 web/api/fragmentdirective,6
 web/api/fullscreen_api,7
 web/api/fullscreen_api/guide,5
