@@ -2691,7 +2691,7 @@ web/api/bluetoothremotegattcharacteristic/startnotifications,bfc735c04506625c8c6
 web/api/bluetoothremotegattcharacteristic/stopnotifications,bfc735c04506625c8c60054fe6f2f136bc43bbea,Web APIs
 web/api/bluetoothremotegattcharacteristic/uuid,bfc735c04506625c8c60054fe6f2f136bc43bbea,Web APIs
 web/api/bluetoothremotegattcharacteristic/value,bfc735c04506625c8c60054fe6f2f136bc43bbea,Web APIs
-web/api/bluetoothremotegattcharacteristic/writevalue,ca6052779ddca9f6d99665f12c39aa2d85d85733,Web APIs
+web/api/bluetoothremotegattcharacteristic/writevalue,ff0e04fa1189a516b026ef4856d0e636868543d2,Web APIs
 web/api/bluetoothremotegattcharacteristic/writevaluewithoutresponse,5fd5cc8885286bfa5bae8b3e9970e1eab26e941d,Web APIs
 web/api/bluetoothremotegattcharacteristic/writevaluewithresponse,5fd5cc8885286bfa5bae8b3e9970e1eab26e941d,Web APIs
 web/api/bluetoothremotegattdescriptor,dcbb1d99185118360cc84b3a0e935e77fe0a03e3,Web APIs
@@ -3801,7 +3801,7 @@ web/api/domtokenlist/value,41a8b9c9832359d445d136b6d7a8a28737badc6b,Web APIs
 web/api/domtokenlist/values,c6a4f163003ff1a236ebd22d6d0dda79bbad0e3f,Web APIs
 web/api/dragevent,f74ea09f0510e670be74f76dc86d6e17e063d063,Web APIs
 web/api/dragevent/datatransfer,976891fb78ba24cb4ac6e58ae8a903b20eae4337,Web APIs
-web/api/dragevent/dragevent,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
+web/api/dragevent/dragevent,ff0e04fa1189a516b026ef4856d0e636868543d2,Web APIs
 web/api/dynamicscompressornode,a293f02fe42b2e81240bb75edf818c164473e0b0,Web APIs
 web/api/dynamicscompressornode/attack,d0b23f3f26637aa405ee9ee0a0892fc6e9b742ef,Web APIs
 web/api/dynamicscompressornode/dynamicscompressornode,a293f02fe42b2e81240bb75edf818c164473e0b0,Web APIs
@@ -4422,7 +4422,7 @@ web/api/formdata/set,f216422c99b6c7014e398803b70600501bce8a48,Web APIs
 web/api/formdata/values,b264328c7abee284014e09d5bfe1bab88898b27a,Web APIs
 web/api/formdataevent,5b8d7c22883325e4abffcce235520c4a8b840bf3,Web APIs
 web/api/formdataevent/formdata,be1922d62a0d31e4e3441db0e943aed8df736481,Web APIs
-web/api/formdataevent/formdataevent,339595951b78774e951b1a9d215a6db6b856f6b2,Web APIs
+web/api/formdataevent/formdataevent,ff0e04fa1189a516b026ef4856d0e636868543d2,Web APIs
 web/api/fragmentdirective,4d9320f9857fb80fef5f3fe78e3d09b06eb0ebbd,Web APIs
 web/api/fullscreen_api,9740186550ed818e727ecc9906b499cdbe951cfc,Web APIs
 web/api/fullscreen_api/guide,05b21c9303964f221febe77f053e5636f230afe9,Web APIs
@@ -4740,7 +4740,7 @@ web/api/highlight/add,a2d0346638937e9c92c500dcb568803778e8354e,Web APIs
 web/api/highlight/clear,a2d0346638937e9c92c500dcb568803778e8354e,Web APIs
 web/api/highlight/delete,a2d0346638937e9c92c500dcb568803778e8354e,Web APIs
 web/api/highlight/entries,b2c48c8b7c097aeab4bc15a388c913f466f40e25,Web APIs
-web/api/highlight/foreach,b2c48c8b7c097aeab4bc15a388c913f466f40e25,Web APIs
+web/api/highlight/foreach,ff0e04fa1189a516b026ef4856d0e636868543d2,Web APIs
 web/api/highlight/has,a2d0346638937e9c92c500dcb568803778e8354e,Web APIs
 web/api/highlight/highlight,a2d0346638937e9c92c500dcb568803778e8354e,Web APIs
 web/api/highlight/keys,a2d0346638937e9c92c500dcb568803778e8354e,Web APIs
@@ -4752,7 +4752,7 @@ web/api/highlightregistry,3d7c7d4e151ff1b578bef4eff10c201b761a9d7d,Web APIs
 web/api/highlightregistry/clear,ffff697fbd3004c3da50323ef4d868b3ad47e4d0,Web APIs
 web/api/highlightregistry/delete,8b77a013c518ef1b62534a8446a60732d582a24b,Web APIs
 web/api/highlightregistry/entries,ffff697fbd3004c3da50323ef4d868b3ad47e4d0,Web APIs
-web/api/highlightregistry/foreach,b2c48c8b7c097aeab4bc15a388c913f466f40e25,Web APIs
+web/api/highlightregistry/foreach,ff0e04fa1189a516b026ef4856d0e636868543d2,Web APIs
 web/api/highlightregistry/get,47ed48a36b456f8ea9ab6aaa5969c55d2912edcb,Web APIs
 web/api/highlightregistry/has,47ed48a36b456f8ea9ab6aaa5969c55d2912edcb,Web APIs
 web/api/highlightregistry/highlightsfrompoint,6401be870472f3197c3a130b719952779cad639b,Web APIs
@@ -6620,7 +6620,7 @@ web/api/otpcredential,90eafc463fe122c86a64836f4f3953a0bee85be9,Web APIs
 web/api/otpcredential/code,90eafc463fe122c86a64836f4f3953a0bee85be9,Web APIs
 web/api/overconstrainederror,3178e38ae397032bd9c44d5ec6f8192ee391b56a,Web APIs
 web/api/overconstrainederror/constraint,3178e38ae397032bd9c44d5ec6f8192ee391b56a,Web APIs
-web/api/overconstrainederror/overconstrainederror,3178e38ae397032bd9c44d5ec6f8192ee391b56a,Web APIs
+web/api/overconstrainederror/overconstrainederror,ff0e04fa1189a516b026ef4856d0e636868543d2,Web APIs
 web/api/ovr_multiview2,dd898d5f2411a1743936097781268b5d649acdf9,Web APIs
 web/api/ovr_multiview2/framebuffertexturemultiviewovr,dd898d5f2411a1743936097781268b5d649acdf9,Web APIs
 web/api/page_visibility_api,21ed9a1338b207e8a39064583c19d9f720235235,Web APIs
@@ -8144,7 +8144,7 @@ web/api/storageaccesshandle/revokeobjecturl,d0e6d8d712a33b9d3c7a9fb9a8ba85d4dd1b
 web/api/storageaccesshandle/sessionstorage,22080a7cc403f7f45c8e85065b182c9f0d4d383c,Web APIs
 web/api/storageaccesshandle/sharedworker,79fdc26fea835d65c9361541bb8ab1896f307475,Web APIs
 web/api/storageevent,cec2a003b670c686f1df5dba16d3b02073ad6711,Web APIs
-web/api/storageevent/initstorageevent,ca6052779ddca9f6d99665f12c39aa2d85d85733,Web APIs
+web/api/storageevent/initstorageevent,ff0e04fa1189a516b026ef4856d0e636868543d2,Web APIs
 web/api/storageevent/key,cec2a003b670c686f1df5dba16d3b02073ad6711,Web APIs
 web/api/storageevent/newvalue,cec2a003b670c686f1df5dba16d3b02073ad6711,Web APIs
 web/api/storageevent/oldvalue,cec2a003b670c686f1df5dba16d3b02073ad6711,Web APIs
@@ -8208,7 +8208,7 @@ web/api/subtlecrypto/importkey,a763ea2ddbea9da84cc548a85705662e38b4f3d1,Web APIs
 web/api/subtlecrypto/sign,77d90a23ee0a3b5486a7963f68ad4e56efb06a7b,Web APIs
 web/api/subtlecrypto/unwrapkey,6e52a630cb324d0d74e5968661b7e270ac7df93e,Web APIs
 web/api/subtlecrypto/verify,a4fcf79b60471db6f148fa4ba36f2cdeafbbeb70,Web APIs
-web/api/subtlecrypto/wrapkey,6e52a630cb324d0d74e5968661b7e270ac7df93e,Web APIs
+web/api/subtlecrypto/wrapkey,ff0e04fa1189a516b026ef4856d0e636868543d2,Web APIs
 web/api/summarizer,db443a6062d0e858a62af2f9a3a7558335ffd2dd,Web APIs
 web/api/summarizer/availability_static,8cae6b8c772e3f9ce2fbd73cad17fcb0adda966f,Web APIs
 web/api/summarizer/create_static,77ea71add6054857698eb7ac1bfec8c7afe9ad4f,Web APIs
@@ -8953,7 +8953,7 @@ web/api/touch/rotationangle,0c8a320b035cf625c1df67713a94ead2e7f3aec6,Web APIs
 web/api/touch/screenx,ae380dd2b211ab497e064d4074ff81e71cb91a00,Web APIs
 web/api/touch/screeny,ae380dd2b211ab497e064d4074ff81e71cb91a00,Web APIs
 web/api/touch/target,f71683f74da0078d9371c4d0c1ff9d3898fc7b59,Web APIs
-web/api/touch/touch,a4fcf79b60471db6f148fa4ba36f2cdeafbbeb70,Web APIs
+web/api/touch/touch,ff0e04fa1189a516b026ef4856d0e636868543d2,Web APIs
 web/api/touch/touchtype,1f3603b8d48cc9b64687ba23e6390d8bde4bb390,Web APIs
 web/api/touch_events,36761819df2ebdd4e3dcc9ae6007029dec71fac0,Web APIs
 web/api/touch_events/multi-touch_interaction,4bb8f0d1f9cb2d0e23b9e19f798a7ff39ac34a49,Web APIs
@@ -9443,7 +9443,7 @@ web/api/webgl2renderingcontext/bindvertexarray,742f106cbedfb40e6ebec554709d1ff9d
 web/api/webgl2renderingcontext/blitframebuffer,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
 web/api/webgl2renderingcontext/bufferdata,742f106cbedfb40e6ebec554709d1ff9dcd29d52,Web APIs
 web/api/webgl2renderingcontext/buffersubdata,0ce5f169aa2b8dcd6e43dca3daccca892f5a3b95,Web APIs
-web/api/webgl2renderingcontext/clearbuffer,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
+web/api/webgl2renderingcontext/clearbuffer,ff0e04fa1189a516b026ef4856d0e636868543d2,Web APIs
 web/api/webgl2renderingcontext/clientwaitsync,2b942f0d8f84641c233d701cb5d1f4e6c23120ff,Web APIs
 web/api/webgl2renderingcontext/compressedteximage3d,fe3f1f2dfaf44fcbe868b91b6a429270d2055716,Web APIs
 web/api/webgl2renderingcontext/compressedtexsubimage3d,fe3f1f2dfaf44fcbe868b91b6a429270d2055716,Web APIs
@@ -9479,7 +9479,7 @@ web/api/webgl2renderingcontext/getqueryparameter,3e543cdfe8dddfb4774a64bf3decdcb
 web/api/webgl2renderingcontext/getsamplerparameter,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
 web/api/webgl2renderingcontext/getsyncparameter,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
 web/api/webgl2renderingcontext/gettransformfeedbackvarying,2b942f0d8f84641c233d701cb5d1f4e6c23120ff,Web APIs
-web/api/webgl2renderingcontext/getuniformblockindex,2b942f0d8f84641c233d701cb5d1f4e6c23120ff,Web APIs
+web/api/webgl2renderingcontext/getuniformblockindex,ff0e04fa1189a516b026ef4856d0e636868543d2,Web APIs
 web/api/webgl2renderingcontext/getuniformindices,2b942f0d8f84641c233d701cb5d1f4e6c23120ff,Web APIs
 web/api/webgl2renderingcontext/invalidateframebuffer,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
 web/api/webgl2renderingcontext/invalidatesubframebuffer,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
@@ -10345,7 +10345,7 @@ web/api/xrsession/requestanimationframe,3e543cdfe8dddfb4774a64bf3decdcbab42a4111
 web/api/xrsession/requesthittestsource,f542ed344953b3312fc92150bba11536667e288a,Web APIs
 web/api/xrsession/requesthittestsourcefortransientinput,f542ed344953b3312fc92150bba11536667e288a,Web APIs
 web/api/xrsession/requestlightprobe,89c435da452257b944b403cc9e45036fcb22590e,Web APIs
-web/api/xrsession/requestreferencespace,5b85e27155260155bd829fc6d4b98ca2c476b2d1,Web APIs
+web/api/xrsession/requestreferencespace,ff0e04fa1189a516b026ef4856d0e636868543d2,Web APIs
 web/api/xrsession/select_event,92c5e81c587ffea6177431743106118984f1675d,Web APIs
 web/api/xrsession/selectend_event,d4f95d5a32920324e2502a556d8bdd9d7f446718,Web APIs
 web/api/xrsession/selectstart_event,92c5e81c587ffea6177431743106118984f1675d,Web APIs

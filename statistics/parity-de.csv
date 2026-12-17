@@ -2691,7 +2691,7 @@ web/api/bluetoothremotegattcharacteristic/startnotifications,0
 web/api/bluetoothremotegattcharacteristic/stopnotifications,0
 web/api/bluetoothremotegattcharacteristic/uuid,0
 web/api/bluetoothremotegattcharacteristic/value,0
-web/api/bluetoothremotegattcharacteristic/writevalue,0
+web/api/bluetoothremotegattcharacteristic/writevalue,1
 web/api/bluetoothremotegattcharacteristic/writevaluewithoutresponse,0
 web/api/bluetoothremotegattcharacteristic/writevaluewithresponse,0
 web/api/bluetoothremotegattdescriptor,0
@@ -3801,7 +3801,7 @@ web/api/domtokenlist/value,0
 web/api/domtokenlist/values,0
 web/api/dragevent,0
 web/api/dragevent/datatransfer,0
-web/api/dragevent/dragevent,0
+web/api/dragevent/dragevent,1
 web/api/dynamicscompressornode,0
 web/api/dynamicscompressornode/attack,0
 web/api/dynamicscompressornode/dynamicscompressornode,0
@@ -4422,7 +4422,7 @@ web/api/formdata/set,0
 web/api/formdata/values,0
 web/api/formdataevent,0
 web/api/formdataevent/formdata,0
-web/api/formdataevent/formdataevent,0
+web/api/formdataevent/formdataevent,1
 web/api/fragmentdirective,0
 web/api/fullscreen_api,0
 web/api/fullscreen_api/guide,0
@@ -4740,7 +4740,7 @@ web/api/highlight/add,0
 web/api/highlight/clear,0
 web/api/highlight/delete,0
 web/api/highlight/entries,0
-web/api/highlight/foreach,0
+web/api/highlight/foreach,1
 web/api/highlight/has,0
 web/api/highlight/highlight,0
 web/api/highlight/keys,0
@@ -4752,7 +4752,7 @@ web/api/highlightregistry,0
 web/api/highlightregistry/clear,0
 web/api/highlightregistry/delete,0
 web/api/highlightregistry/entries,0
-web/api/highlightregistry/foreach,0
+web/api/highlightregistry/foreach,1
 web/api/highlightregistry/get,0
 web/api/highlightregistry/has,0
 web/api/highlightregistry/highlightsfrompoint,0
@@ -6620,7 +6620,7 @@ web/api/otpcredential,0
 web/api/otpcredential/code,0
 web/api/overconstrainederror,0
 web/api/overconstrainederror/constraint,0
-web/api/overconstrainederror/overconstrainederror,0
+web/api/overconstrainederror/overconstrainederror,1
 web/api/ovr_multiview2,0
 web/api/ovr_multiview2/framebuffertexturemultiviewovr,0
 web/api/page_visibility_api,0
@@ -8144,7 +8144,7 @@ web/api/storageaccesshandle/revokeobjecturl,0
 web/api/storageaccesshandle/sessionstorage,0
 web/api/storageaccesshandle/sharedworker,0
 web/api/storageevent,0
-web/api/storageevent/initstorageevent,0
+web/api/storageevent/initstorageevent,1
 web/api/storageevent/key,0
 web/api/storageevent/newvalue,0
 web/api/storageevent/oldvalue,0
@@ -8208,7 +8208,7 @@ web/api/subtlecrypto/importkey,0
 web/api/subtlecrypto/sign,0
 web/api/subtlecrypto/unwrapkey,0
 web/api/subtlecrypto/verify,0
-web/api/subtlecrypto/wrapkey,0
+web/api/subtlecrypto/wrapkey,1
 web/api/summarizer,0
 web/api/summarizer/availability_static,0
 web/api/summarizer/create_static,0
@@ -8953,7 +8953,7 @@ web/api/touch/rotationangle,0
 web/api/touch/screenx,0
 web/api/touch/screeny,0
 web/api/touch/target,0
-web/api/touch/touch,0
+web/api/touch/touch,1
 web/api/touch/touchtype,0
 web/api/touch_events,0
 web/api/touch_events/multi-touch_interaction,0
@@ -9443,7 +9443,7 @@ web/api/webgl2renderingcontext/bindvertexarray,0
 web/api/webgl2renderingcontext/blitframebuffer,0
 web/api/webgl2renderingcontext/bufferdata,0
 web/api/webgl2renderingcontext/buffersubdata,0
-web/api/webgl2renderingcontext/clearbuffer,0
+web/api/webgl2renderingcontext/clearbuffer,1
 web/api/webgl2renderingcontext/clientwaitsync,0
 web/api/webgl2renderingcontext/compressedteximage3d,0
 web/api/webgl2renderingcontext/compressedtexsubimage3d,0
@@ -9479,7 +9479,7 @@ web/api/webgl2renderingcontext/getqueryparameter,0
 web/api/webgl2renderingcontext/getsamplerparameter,0
 web/api/webgl2renderingcontext/getsyncparameter,0
 web/api/webgl2renderingcontext/gettransformfeedbackvarying,0
-web/api/webgl2renderingcontext/getuniformblockindex,0
+web/api/webgl2renderingcontext/getuniformblockindex,1
 web/api/webgl2renderingcontext/getuniformindices,0
 web/api/webgl2renderingcontext/invalidateframebuffer,0
 web/api/webgl2renderingcontext/invalidatesubframebuffer,0
@@ -10345,7 +10345,7 @@ web/api/xrsession/requestanimationframe,0
 web/api/xrsession/requesthittestsource,0
 web/api/xrsession/requesthittestsourcefortransientinput,0
 web/api/xrsession/requestlightprobe,0
-web/api/xrsession/requestreferencespace,0
+web/api/xrsession/requestreferencespace,1
 web/api/xrsession/select_event,0
 web/api/xrsession/selectend_event,0
 web/api/xrsession/selectstart_event,0
