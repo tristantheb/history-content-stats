@@ -2580,6 +2580,7 @@ web/api/element/ariadisabled,ce12c10364f35c64184dec44be85537b7e10d91f
 web/api/element/ariaerrormessageelements,3b4a7a32fc2fe8cb6bd9a1e62f4ca52e002599ef
 web/api/element/ariaexpanded,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27
 web/api/element/ariahidden,4bb8f0d1f9cb2d0e23b9e19f798a7ff39ac34a49
+web/api/element/ariainvalid,4578af853ec3e520f4f2038c028c265591cbaa70
 web/api/element/ariakeyshortcuts,11f58a4cd8758f89056900a6fb7c21e2d42fa6f1
 web/api/element/arialabel,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27
 web/api/element/arialevel,ce12c10364f35c64184dec44be85537b7e10d91f
@@ -2587,6 +2588,7 @@ web/api/element/arialive,no_hash_commit
 web/api/element/ariaposinset,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27
 web/api/element/ariareadonly,ce12c10364f35c64184dec44be85537b7e10d91f
 web/api/element/ariarequired,ce12c10364f35c64184dec44be85537b7e10d91f
+web/api/element/ariaselected,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27
 web/api/element/ariasort,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27
 web/api/element/ariavaluenow,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27
 web/api/element/assignedslot,e9b6cd1b7fa8612257b72b2a85a96dd7d45c0200
@@ -3253,6 +3255,7 @@ web/api/htmlmediaelement,no_hash_commit
 web/api/htmlmediaelement/load,no_hash_commit
 web/api/htmlmediaelement/loadeddata_event,no_hash_commit
 web/api/htmlmediaelement/loadedmetadata_event,f5e710f5c620c8d3c8b179f3b062d6bbdc8389ec
+web/api/htmlmediaelement/loading,3d7c7d4e151ff1b578bef4eff10c201b761a9d7d
 web/api/htmlmediaelement/loadstart_event,no_hash_commit
 web/api/htmlmediaelement/loop,no_hash_commit
 web/api/htmlmediaelement/mediagroup,8beb479c558d4220932721e61b6a334d5b5c274a
@@ -3331,6 +3334,7 @@ web/api/htmlscriptelement/defer,3d57022613fbc562cc948938972aeffcaece819b
 web/api/htmlscriptelement,no_hash_commit
 web/api/htmlscriptelement/integrity,ca26363fcc6fc861103d40ac0205e5c5b79eb2fa
 web/api/htmlscriptelement/src,41a472e5bad6c6d2698d6e85c1172909cb102fa1
+web/api/htmlscriptelement/supports_static,3e543cdfe8dddfb4774a64bf3decdcbab42a4111
 web/api/htmlscriptelement/text,41a472e5bad6c6d2698d6e85c1172909cb102fa1
 web/api/htmlscriptelement/type,9f7e7e9075e9f2b1937d2c8000f52a8ff76bff52
 web/api/htmlselectelement/add,no_hash_commit

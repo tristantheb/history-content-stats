@@ -3870,7 +3870,7 @@ web/api/element/ariaexpanded,0
 web/api/element/ariaflowtoelements,null
 web/api/element/ariahaspopup,null
 web/api/element/ariahidden,0
-web/api/element/ariainvalid,null
+web/api/element/ariainvalid,0
 web/api/element/ariakeyshortcuts,0
 web/api/element/arialabel,0
 web/api/element/arialabelledbyelements,null
@@ -3893,7 +3893,7 @@ web/api/element/ariarowcount,null
 web/api/element/ariarowindex,null
 web/api/element/ariarowindextext,null
 web/api/element/ariarowspan,null
-web/api/element/ariaselected,null
+web/api/element/ariaselected,0
 web/api/element/ariasetsize,null
 web/api/element/ariasort,0
 web/api/element/ariavaluemax,null
@@ -5223,7 +5223,7 @@ web/api/htmlmediaelement/getstartdate,null
 web/api/htmlmediaelement/load,null
 web/api/htmlmediaelement/loadeddata_event,null
 web/api/htmlmediaelement/loadedmetadata_event,1
-web/api/htmlmediaelement/loading,null
+web/api/htmlmediaelement/loading,0
 web/api/htmlmediaelement/loadstart_event,null
 web/api/htmlmediaelement/loop,null
 web/api/htmlmediaelement/mediagroup,1
@@ -5359,7 +5359,7 @@ web/api/htmlscriptelement/integrity,0
 web/api/htmlscriptelement/nomodule,null
 web/api/htmlscriptelement/referrerpolicy,null
 web/api/htmlscriptelement/src,0
-web/api/htmlscriptelement/supports_static,null
+web/api/htmlscriptelement/supports_static,0
 web/api/htmlscriptelement/text,0
 web/api/htmlscriptelement/textcontent,null
 web/api/htmlscriptelement/type,0
