@@ -1036,8 +1036,8 @@ mdn/community/issues/content_suggestions_feature_proposals,0
 mdn/community/learn_forum,0
 mdn/community/open_source_etiquette,0
 mdn/community/our_repositories,1
-mdn/community/pull_requests,0
-mdn/community/roles_teams,0
+mdn/community/pull_requests,1
+mdn/community/roles_teams,1
 mdn/community/translated_content,3
 mdn/guides,1
 mdn/kitchensink,null
@@ -2296,7 +2296,7 @@ web/api/abortsignal/throwifaborted,1
 web/api/abortsignal/timeout_static,1
 web/api/absoluteorientationsensor,3
 web/api/absoluteorientationsensor/absoluteorientationsensor,2
-web/api/abstractrange,0
+web/api/abstractrange,1
 web/api/abstractrange/collapsed,0
 web/api/abstractrange/endcontainer,1
 web/api/abstractrange/endoffset,1
@@ -3088,7 +3088,7 @@ web/api/css/highlights_static,0
 web/api/css/paintworklet_static,0
 web/api/css/registerproperty_static,0
 web/api/css/supports_static,2
-web/api/css_custom_highlight_api,3
+web/api/css_custom_highlight_api,4
 web/api/css_font_loading_api,1
 web/api/css_object_model,4
 web/api/css_object_model/css_declaration,0
@@ -3309,7 +3309,7 @@ web/api/cssskewy,null
 web/api/cssskewy/ay,null
 web/api/cssskewy/cssskewy,null
 web/api/cssstartingstylerule,0
-web/api/cssstyledeclaration,8
+web/api/cssstyledeclaration,9
 web/api/cssstyledeclaration/cssfloat,5
 web/api/cssstyledeclaration/csstext,2
 web/api/cssstyledeclaration/getpropertycssvalue,4
@@ -7122,7 +7122,7 @@ web/api/quotaexceedederror/quotaexceedederror,null
 web/api/quotaexceedederror/requested,null
 web/api/radionodelist,2
 web/api/radionodelist/value,1
-web/api/range,1
+web/api/range,2
 web/api/range/clonecontents,2
 web/api/range/clonerange,1
 web/api/range/collapse,2
@@ -8115,7 +8115,7 @@ web/api/speechsynthesisvoice/lang,null
 web/api/speechsynthesisvoice/localservice,null
 web/api/speechsynthesisvoice/name,null
 web/api/speechsynthesisvoice/voiceuri,null
-web/api/staticrange,0
+web/api/staticrange,1
 web/api/staticrange/staticrange,3
 web/api/stereopannernode,null
 web/api/stereopannernode/pan,null
@@ -12076,7 +12076,7 @@ web/http/reference/headers/content-language,0
 web/http/reference/headers/content-length,0
 web/http/reference/headers/content-location,1
 web/http/reference/headers/content-range,0
-web/http/reference/headers/content-security-policy,0
+web/http/reference/headers/content-security-policy,1
 web/http/reference/headers/content-security-policy-report-only,0
 web/http/reference/headers/content-security-policy/base-uri,3
 web/http/reference/headers/content-security-policy/block-all-mixed-content,0
@@ -12093,8 +12093,8 @@ web/http/reference/headers/content-security-policy/manifest-src,4
 web/http/reference/headers/content-security-policy/media-src,3
 web/http/reference/headers/content-security-policy/object-src,0
 web/http/reference/headers/content-security-policy/prefetch-src,4
-web/http/reference/headers/content-security-policy/report-to,3
-web/http/reference/headers/content-security-policy/report-uri,0
+web/http/reference/headers/content-security-policy/report-to,4
+web/http/reference/headers/content-security-policy/report-uri,1
 web/http/reference/headers/content-security-policy/require-trusted-types-for,4
 web/http/reference/headers/content-security-policy/sandbox,0
 web/http/reference/headers/content-security-policy/script-src,1

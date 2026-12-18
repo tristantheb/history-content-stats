@@ -12076,7 +12076,7 @@ web/http/reference/headers/content-language,5
 web/http/reference/headers/content-length,4
 web/http/reference/headers/content-location,5
 web/http/reference/headers/content-range,3
-web/http/reference/headers/content-security-policy,13
+web/http/reference/headers/content-security-policy,14
 web/http/reference/headers/content-security-policy-report-only,null
 web/http/reference/headers/content-security-policy/base-uri,null
 web/http/reference/headers/content-security-policy/block-all-mixed-content,null
@@ -12093,7 +12093,7 @@ web/http/reference/headers/content-security-policy/manifest-src,null
 web/http/reference/headers/content-security-policy/media-src,null
 web/http/reference/headers/content-security-policy/object-src,null
 web/http/reference/headers/content-security-policy/prefetch-src,null
-web/http/reference/headers/content-security-policy/report-to,1
+web/http/reference/headers/content-security-policy/report-to,2
 web/http/reference/headers/content-security-policy/report-uri,null
 web/http/reference/headers/content-security-policy/require-trusted-types-for,null
 web/http/reference/headers/content-security-policy/sandbox,null

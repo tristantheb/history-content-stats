@@ -7027,6 +7027,7 @@ web/javascript/reference/global_objects/set/entries,no_hash_commit
 web/javascript/reference/global_objects/set/foreach,no_hash_commit
 web/javascript/reference/global_objects/set/has,no_hash_commit
 web/javascript/reference/global_objects/set,no_hash_commit
+web/javascript/reference/global_objects/set/keys,544b843570cb08d1474cfc5ec03ffb9f4edc0166
 web/javascript/reference/global_objects/set/set,no_hash_commit
 web/javascript/reference/global_objects/set/size,no_hash_commit
 web/javascript/reference/global_objects/set/symbol.iterator,no_hash_commit
@@ -7090,6 +7091,7 @@ web/javascript/reference/global_objects/string/trim,no_hash_commit
 web/javascript/reference/global_objects/string/trimend,no_hash_commit
 web/javascript/reference/global_objects/string/trimstart,no_hash_commit
 web/javascript/reference/global_objects/string/valueof,no_hash_commit
+web/javascript/reference/global_objects/suppressederror/error,9de14917b151f7db567a65d44c2685cea754b12a
 web/javascript/reference/global_objects/symbol/asynciterator,no_hash_commit
 web/javascript/reference/global_objects/symbol/description,no_hash_commit
 web/javascript/reference/global_objects/symbol/for,no_hash_commit
