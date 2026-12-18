@@ -2238,7 +2238,9 @@ web/accessibility/aria/reference/roles/scrollbar_role,null
 web/accessibility/aria/reference/roles/search_role,null
 web/accessibility/aria/reference/roles/searchbox_role,null
 web/accessibility/aria/reference/roles/section_role,null
+web/accessibility/aria/reference/roles/sectionfooter_role,null
 web/accessibility/aria/reference/roles/sectionhead_role,null
+web/accessibility/aria/reference/roles/sectionheader_role,null
 web/accessibility/aria/reference/roles/select_role,null
 web/accessibility/aria/reference/roles/separator_role,null
 web/accessibility/aria/reference/roles/slider_role,null
