@@ -11585,13 +11585,13 @@ web/css/reference/values/color_value/oklch,1
 web/css/reference/values/color_value/rgb,0
 web/css/reference/values/content-distribution,1
 web/css/reference/values/content-position,1
-web/css/reference/values/corner-shape-value,1
+web/css/reference/values/corner-shape-value,2
 web/css/reference/values/cos,0
 web/css/reference/values/counter,2
 web/css/reference/values/counters,0
 web/css/reference/values/cross-fade,1
 web/css/reference/values/custom-ident,1
-web/css/reference/values/dashed-function,1
+web/css/reference/values/dashed-function,2
 web/css/reference/values/dashed-ident,4
 web/css/reference/values/data_types,4
 web/css/reference/values/dimension,1
@@ -11691,7 +11691,7 @@ web/css/reference/values/sign,1
 web/css/reference/values/sin,0
 web/css/reference/values/sqrt,0
 web/css/reference/values/string,1
-web/css/reference/values/superellipse,1
+web/css/reference/values/superellipse,2
 web/css/reference/values/symbols,0
 web/css/reference/values/system-color,1
 web/css/reference/values/tan,0
@@ -11721,7 +11721,7 @@ web/css/reference/values/transform-function/translate3d,0
 web/css/reference/values/transform-function/translatex,0
 web/css/reference/values/transform-function/translatey,0
 web/css/reference/values/transform-function/translatez,0
-web/css/reference/values/type,0
+web/css/reference/values/type,1
 web/css/reference/values/unset,2
 web/css/reference/values/url_function,4
 web/css/reference/values/url_value,0
@@ -14221,7 +14221,7 @@ web/svg/reference/element/polygon,0
 web/svg/reference/element/polyline,0
 web/svg/reference/element/radialgradient,0
 web/svg/reference/element/rect,0
-web/svg/reference/element/script,0
+web/svg/reference/element/script,1
 web/svg/reference/element/set,0
 web/svg/reference/element/stop,0
 web/svg/reference/element/style,0
