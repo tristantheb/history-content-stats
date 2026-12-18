@@ -1036,8 +1036,8 @@ mdn/community/issues/content_suggestions_feature_proposals,0
 mdn/community/learn_forum,0
 mdn/community/open_source_etiquette,0
 mdn/community/our_repositories,0
-mdn/community/pull_requests,0
-mdn/community/roles_teams,0
+mdn/community/pull_requests,1
+mdn/community/roles_teams,1
 mdn/community/translated_content,0
 mdn/guides,0
 mdn/kitchensink,0
@@ -2296,7 +2296,7 @@ web/api/abortsignal/throwifaborted,0
 web/api/abortsignal/timeout_static,0
 web/api/absoluteorientationsensor,0
 web/api/absoluteorientationsensor/absoluteorientationsensor,0
-web/api/abstractrange,2
+web/api/abstractrange,3
 web/api/abstractrange/collapsed,0
 web/api/abstractrange/endcontainer,1
 web/api/abstractrange/endoffset,0
@@ -7122,7 +7122,7 @@ web/api/quotaexceedederror/quotaexceedederror,null
 web/api/quotaexceedederror/requested,null
 web/api/radionodelist,null
 web/api/radionodelist/value,null
-web/api/range,0
+web/api/range,1
 web/api/range/clonecontents,null
 web/api/range/clonerange,null
 web/api/range/collapse,null
@@ -12076,7 +12076,7 @@ web/http/reference/headers/content-language,0
 web/http/reference/headers/content-length,0
 web/http/reference/headers/content-location,0
 web/http/reference/headers/content-range,0
-web/http/reference/headers/content-security-policy,0
+web/http/reference/headers/content-security-policy,1
 web/http/reference/headers/content-security-policy-report-only,0
 web/http/reference/headers/content-security-policy/base-uri,0
 web/http/reference/headers/content-security-policy/block-all-mixed-content,0
@@ -12093,8 +12093,8 @@ web/http/reference/headers/content-security-policy/manifest-src,0
 web/http/reference/headers/content-security-policy/media-src,0
 web/http/reference/headers/content-security-policy/object-src,0
 web/http/reference/headers/content-security-policy/prefetch-src,0
-web/http/reference/headers/content-security-policy/report-to,0
-web/http/reference/headers/content-security-policy/report-uri,0
+web/http/reference/headers/content-security-policy/report-to,1
+web/http/reference/headers/content-security-policy/report-uri,1
 web/http/reference/headers/content-security-policy/require-trusted-types-for,0
 web/http/reference/headers/content-security-policy/sandbox,1
 web/http/reference/headers/content-security-policy/script-src,0
@@ -13156,7 +13156,7 @@ web/javascript/reference/global_objects/set/intersection,null
 web/javascript/reference/global_objects/set/isdisjointfrom,null
 web/javascript/reference/global_objects/set/issubsetof,null
 web/javascript/reference/global_objects/set/issupersetof,null
-web/javascript/reference/global_objects/set/keys,null
+web/javascript/reference/global_objects/set/keys,0
 web/javascript/reference/global_objects/set/set,null
 web/javascript/reference/global_objects/set/size,null
 web/javascript/reference/global_objects/set/symbol.iterator,null
@@ -13228,7 +13228,7 @@ web/javascript/reference/global_objects/string/trimend,null
 web/javascript/reference/global_objects/string/trimstart,null
 web/javascript/reference/global_objects/string/valueof,null
 web/javascript/reference/global_objects/suppressederror,null
-web/javascript/reference/global_objects/suppressederror/error,null
+web/javascript/reference/global_objects/suppressederror/error,0
 web/javascript/reference/global_objects/suppressederror/suppressed,null
 web/javascript/reference/global_objects/suppressederror/suppressederror,null
 web/javascript/reference/global_objects/symbol,null
