@@ -783,7 +783,7 @@ learn_web_development/core/scripting/what_is_javascript,null
 learn_web_development/core/scripting/what_went_wrong,null
 learn_web_development/core/structuring_content,1
 learn_web_development/core/structuring_content/advanced_text_features,0
-learn_web_development/core/structuring_content/basic_html_syntax,0
+learn_web_development/core/structuring_content/basic_html_syntax,1
 learn_web_development/core/structuring_content/creating_links,1
 learn_web_development/core/structuring_content/debugging_html,0
 learn_web_development/core/structuring_content/emphasis_and_importance,0
@@ -1898,7 +1898,7 @@ mozilla/add-ons/webextensions/working_with_the_tabs_api,null
 mozilla/add-ons/webextensions/your_first_webextension,null
 mozilla/add-ons/webextensions/your_second_webextension,8
 mozilla/firefox,0
-mozilla/firefox/experimental_features,40
+mozilla/firefox/experimental_features,41
 mozilla/firefox/releases,0
 mozilla/firefox/releases/1.5,0
 mozilla/firefox/releases/1.5/changing_the_priority_of_http_requests,0
@@ -1974,7 +1974,7 @@ mozilla/firefox/releases/159,0
 mozilla/firefox/releases/16,0
 mozilla/firefox/releases/160,0
 mozilla/firefox/releases/161,1
-mozilla/firefox/releases/162,15
+mozilla/firefox/releases/162,16
 mozilla/firefox/releases/163,null
 mozilla/firefox/releases/164,null
 mozilla/firefox/releases/17,0
@@ -2533,6 +2533,7 @@ web/api/audioworklet/port,null
 web/api/audioworkletglobalscope,null
 web/api/audioworkletglobalscope/currentframe,null
 web/api/audioworkletglobalscope/currenttime,null
+web/api/audioworkletglobalscope/performance,null
 web/api/audioworkletglobalscope/port,null
 web/api/audioworkletglobalscope/registerprocessor,null
 web/api/audioworkletglobalscope/samplerate,null
@@ -4910,7 +4911,7 @@ web/api/htmldivelement,0
 web/api/htmldlistelement,0
 web/api/htmldlistelement/compact,0
 web/api/htmldocument,0
-web/api/htmlelement,1
+web/api/htmlelement,2
 web/api/htmlelement/accesskey,0
 web/api/htmlelement/accesskeylabel,1
 web/api/htmlelement/anchorelement,0
@@ -4941,6 +4942,8 @@ web/api/htmlelement/editcontext,0
 web/api/htmlelement/enterkeyhint,0
 web/api/htmlelement/error_event,1
 web/api/htmlelement/focus,0
+web/api/htmlelement/headingoffset,null
+web/api/htmlelement/headingreset,null
 web/api/htmlelement/hidden,0
 web/api/htmlelement/hidepopover,0
 web/api/htmlelement/inert,0
@@ -6754,7 +6757,7 @@ web/api/performance/setresourcetimingbuffersize,null
 web/api/performance/timeorigin,null
 web/api/performance/timing,7
 web/api/performance/tojson,null
-web/api/performance_api,12
+web/api/performance_api,13
 web/api/performance_api/high_precision_timing,null
 web/api/performance_api/long_animation_frame_timing,null
 web/api/performance_api/monitoring_bfcache_blocking_reasons,null
@@ -10101,6 +10104,8 @@ web/api/workernavigator/useragentdata,null
 web/api/worklet,null
 web/api/worklet/addmodule,null
 web/api/workletglobalscope,null
+web/api/workletperformance,null
+web/api/workletperformance/now,null
 web/api/workletsharedstorage,null
 web/api/workletsharedstorage/context,null
 web/api/workletsharedstorage/entries,null
@@ -11410,7 +11415,7 @@ web/css/reference/selectors/_colon_future,1
 web/css/reference/selectors/_colon_has,0
 web/css/reference/selectors/_colon_has-slotted,1
 web/css/reference/selectors/_colon_heading,1
-web/css/reference/selectors/_colon_heading_function,0
+web/css/reference/selectors/_colon_heading_function,1
 web/css/reference/selectors/_colon_host,0
 web/css/reference/selectors/_colon_host-context,0
 web/css/reference/selectors/_colon_host_function,0
@@ -11589,7 +11594,7 @@ web/css/reference/values/corner-shape-value,1
 web/css/reference/values/cos,0
 web/css/reference/values/counter,0
 web/css/reference/values/counters,0
-web/css/reference/values/cross-fade,1
+web/css/reference/values/cross-fade,2
 web/css/reference/values/custom-ident,0
 web/css/reference/values/dashed-function,1
 web/css/reference/values/dashed-ident,1
@@ -11964,8 +11969,8 @@ web/html/reference/global_attributes/dir,0
 web/html/reference/global_attributes/draggable,0
 web/html/reference/global_attributes/enterkeyhint,0
 web/html/reference/global_attributes/exportparts,0
-web/html/reference/global_attributes/headingoffset,1
-web/html/reference/global_attributes/headingreset,1
+web/html/reference/global_attributes/headingoffset,2
+web/html/reference/global_attributes/headingreset,2
 web/html/reference/global_attributes/hidden,0
 web/html/reference/global_attributes/id,0
 web/html/reference/global_attributes/inert,0
@@ -14323,8 +14328,12 @@ web/webdriver/reference/bidi/modules/input/setfiles,null
 web/webdriver/reference/bidi/modules/log,null
 web/webdriver/reference/bidi/modules/log/entryadded,null
 web/webdriver/reference/bidi/modules/network,null
+web/webdriver/reference/bidi/modules/network/addintercept,null
 web/webdriver/reference/bidi/modules/network/beforerequestsent,null
+web/webdriver/reference/bidi/modules/network/continuerequest,null
+web/webdriver/reference/bidi/modules/network/failrequest,null
 web/webdriver/reference/bidi/modules/network/fetcherror,null
+web/webdriver/reference/bidi/modules/network/removeintercept,null
 web/webdriver/reference/bidi/modules/network/responsecompleted,null
 web/webdriver/reference/bidi/modules/network/responsestarted,null
 web/webdriver/reference/bidi/modules/network/setcachebehavior,null
