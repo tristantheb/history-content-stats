@@ -3877,7 +3877,7 @@ web/api/element/arialabelledbyelements,null
 web/api/element/arialevel,0
 web/api/element/arialive,null
 web/api/element/ariamodal,null
-web/api/element/ariamultiline,null
+web/api/element/ariamultiline,0
 web/api/element/ariamultiselectable,null
 web/api/element/arianotify,null
 web/api/element/ariaorientation,null
@@ -5354,7 +5354,7 @@ web/api/htmlscriptelement/blocking,null
 web/api/htmlscriptelement/crossorigin,0
 web/api/htmlscriptelement/defer,0
 web/api/htmlscriptelement/fetchpriority,null
-web/api/htmlscriptelement/innertext,null
+web/api/htmlscriptelement/innertext,0
 web/api/htmlscriptelement/integrity,0
 web/api/htmlscriptelement/nomodule,null
 web/api/htmlscriptelement/referrerpolicy,null
@@ -12121,7 +12121,7 @@ web/http/reference/headers/downlink,null
 web/http/reference/headers/dpr,7
 web/http/reference/headers/early-data,2
 web/http/reference/headers/ect,null
-web/http/reference/headers/etag,null
+web/http/reference/headers/etag,0
 web/http/reference/headers/expect,null
 web/http/reference/headers/expect-ct,null
 web/http/reference/headers/expires,4
@@ -12389,8 +12389,8 @@ web/javascript/guide/loops_and_iteration,null
 web/javascript/guide/memory_management,9
 web/javascript/guide/meta_programming,null
 web/javascript/guide/modules,17
-web/javascript/guide/modules/module_graph,null
-web/javascript/guide/modules/modules_across_platforms,null
+web/javascript/guide/modules/module_graph,0
+web/javascript/guide/modules/modules_across_platforms,0
 web/javascript/guide/modules/modules_on_the_web,1
 web/javascript/guide/numbers_and_strings,0
 web/javascript/guide/regular_expressions,null
