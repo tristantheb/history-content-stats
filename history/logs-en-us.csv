@@ -1036,8 +1036,8 @@ mdn/community/issues/content_suggestions_feature_proposals,719645a32546d9e514ac5
 mdn/community/learn_forum,719645a32546d9e514ac530a5eb66aa4c26d4f51,MDN|Community
 mdn/community/open_source_etiquette,c9c2a211595d962118504b599debbf39d6aaad3f,MDN|Community
 mdn/community/our_repositories,405633ae19118004716a450d26ad3916b0cc86fa,MDN|Community
-mdn/community/pull_requests,c9c2a211595d962118504b599debbf39d6aaad3f,MDN|Community
-mdn/community/roles_teams,c9c2a211595d962118504b599debbf39d6aaad3f,MDN|Community
+mdn/community/pull_requests,98e7116b463d915a006f9e7211f56b1a29b66fb0,MDN|Community
+mdn/community/roles_teams,98e7116b463d915a006f9e7211f56b1a29b66fb0,MDN|Community
 mdn/community/translated_content,0b2ddf6c871a55eebe31f4d8808b8c975bfa41a8,MDN|Community
 mdn/guides,85fccefc8066bd49af4ddafc12c77f35265c7e2d,MDN
 mdn/kitchensink,32ba792708c61221f9ddf725c0a52dba573414bc,MDN
@@ -2296,7 +2296,7 @@ web/api/abortsignal/throwifaborted,e1e7e2ac2cb1e40293c32c24bc0667905e9a7a04,Web 
 web/api/abortsignal/timeout_static,9bda33365e40b6c609fa5190a0af9b5dc6438cf0,Web APIs
 web/api/absoluteorientationsensor,4d929bb0a021c7130d5a71a4bf505bcb8070378d,Web APIs
 web/api/absoluteorientationsensor/absoluteorientationsensor,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
-web/api/abstractrange,832482e02d94d0a0fa864620c922366c09522ae1,Web APIs
+web/api/abstractrange,aeb8b2d5bd7da28b36bb337d8fcf87ad6a0466e2,Web APIs
 web/api/abstractrange/collapsed,f314991b236fce81b712a6df59e4643de0f98449,Web APIs
 web/api/abstractrange/endcontainer,dbd34c7e56c48d4b23dc1fe27a3afe1182942881,Web APIs
 web/api/abstractrange/endoffset,ae380dd2b211ab497e064d4074ff81e71cb91a00,Web APIs
@@ -3088,7 +3088,7 @@ web/api/css/highlights_static,85fccefc8066bd49af4ddafc12c77f35265c7e2d,Web APIs
 web/api/css/paintworklet_static,3b39e41fb9393a13b16aaf58ba25174a62205041,Web APIs
 web/api/css/registerproperty_static,15573306c0527f203ba3ddbfcad2ae7be0e9d73a,Web APIs
 web/api/css/supports_static,56f3d7018159127dbe92842413fb45d0aa7e8193,Web APIs
-web/api/css_custom_highlight_api,7484d45816002fbf082a59c5d95c38a1eb2b2e4b,Web APIs
+web/api/css_custom_highlight_api,aeb8b2d5bd7da28b36bb337d8fcf87ad6a0466e2,Web APIs
 web/api/css_font_loading_api,72af34c38ae0d97bc3c9bde4998d538bcc56634a,Web APIs
 web/api/css_object_model,8f0171397993605739530a8d32f24a804d06f882,Web APIs
 web/api/css_object_model/css_declaration,b07efa13f8459a44a2cbc7b6cdb3279967565e63,Web APIs
@@ -3309,7 +3309,7 @@ web/api/cssskewy,dd7010ad7ca5647b43f68b66578835b974bf4e70,Web APIs
 web/api/cssskewy/ay,ebb9a6421c24c4aff2fef3913527571441361cf0,Web APIs
 web/api/cssskewy/cssskewy,ebb9a6421c24c4aff2fef3913527571441361cf0,Web APIs
 web/api/cssstartingstylerule,85fccefc8066bd49af4ddafc12c77f35265c7e2d,Web APIs
-web/api/cssstyledeclaration,8d9cda4e9080e9c324a521f40c7e0704ef94ce07,Web APIs
+web/api/cssstyledeclaration,857068b9e557859f7f4351f8714506a1688bca0f,Web APIs
 web/api/cssstyledeclaration/cssfloat,ca6052779ddca9f6d99665f12c39aa2d85d85733,Web APIs
 web/api/cssstyledeclaration/csstext,06bb5f22d50ff3579a12aebf7e8c9f02cfa2468b,Web APIs
 web/api/cssstyledeclaration/getpropertycssvalue,ca6052779ddca9f6d99665f12c39aa2d85d85733,Web APIs
@@ -7122,7 +7122,7 @@ web/api/quotaexceedederror/quotaexceedederror,25abd448c8a088e9f333360dea0adbe814
 web/api/quotaexceedederror/requested,25abd448c8a088e9f333360dea0adbe8143e6b86,Web APIs
 web/api/radionodelist,dc254715954a0224318e4d25e1de77d595fed769,Web APIs
 web/api/radionodelist/value,d0e6d8d712a33b9d3c7a9fb9a8ba85d4dd1b7002,Web APIs
-web/api/range,8ed804166714873a3c7ae11d9d95cfc8f9c379ab,Web APIs
+web/api/range,aeb8b2d5bd7da28b36bb337d8fcf87ad6a0466e2,Web APIs
 web/api/range/clonecontents,2c0de98b0607ef262d9ef0877259ba41aaf53e6d,Web APIs
 web/api/range/clonerange,f9a4c8569397cb1c4f74026b385f07ff365bf64d,Web APIs
 web/api/range/collapse,f314991b236fce81b712a6df59e4643de0f98449,Web APIs
@@ -8115,7 +8115,7 @@ web/api/speechsynthesisvoice/lang,e7bc0ed5466f5834641d75d416fa81886cf6b37e,Web A
 web/api/speechsynthesisvoice/localservice,b5437b737639d6952d18b95ebd1045ed73e4bfa7,Web APIs
 web/api/speechsynthesisvoice/name,101ffc9479db6aaa530f2aac3992734dd97d1b86,Web APIs
 web/api/speechsynthesisvoice/voiceuri,b5437b737639d6952d18b95ebd1045ed73e4bfa7,Web APIs
-web/api/staticrange,f314991b236fce81b712a6df59e4643de0f98449,Web APIs
+web/api/staticrange,aeb8b2d5bd7da28b36bb337d8fcf87ad6a0466e2,Web APIs
 web/api/staticrange/staticrange,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
 web/api/stereopannernode,fa1301aead2cee37516b7ad5a5ec2fb21e004227,Web APIs
 web/api/stereopannernode/pan,22080a7cc403f7f45c8e85065b182c9f0d4d383c,Web APIs
@@ -12076,7 +12076,7 @@ web/http/reference/headers/content-language,e7bc0ed5466f5834641d75d416fa81886cf6
 web/http/reference/headers/content-length,89835e4310224a4b87d97ed2214556aa5d5ccb1e,HTTP|Headers
 web/http/reference/headers/content-location,66b84361858a649275921a2414a2c25be54f0502,HTTP|Headers
 web/http/reference/headers/content-range,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Headers
-web/http/reference/headers/content-security-policy,6720d579bd658f02c56363805e97e69f93dc79f1,HTTP|Headers
+web/http/reference/headers/content-security-policy,4e0d95b83d6cb560aeabb5b8d3b5d457deb26748,HTTP|Headers
 web/http/reference/headers/content-security-policy-report-only,6720d579bd658f02c56363805e97e69f93dc79f1,HTTP|Headers
 web/http/reference/headers/content-security-policy/base-uri,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Headers
 web/http/reference/headers/content-security-policy/block-all-mixed-content,ca6052779ddca9f6d99665f12c39aa2d85d85733,HTTP|Headers
@@ -12093,8 +12093,8 @@ web/http/reference/headers/content-security-policy/manifest-src,ad5b5e31f81795d6
 web/http/reference/headers/content-security-policy/media-src,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Headers
 web/http/reference/headers/content-security-policy/object-src,ad5b5e31f81795d692e66dadb7818ba8b220ad15,HTTP|Headers
 web/http/reference/headers/content-security-policy/prefetch-src,ca6052779ddca9f6d99665f12c39aa2d85d85733,HTTP|Headers
-web/http/reference/headers/content-security-policy/report-to,6720d579bd658f02c56363805e97e69f93dc79f1,HTTP|Headers
-web/http/reference/headers/content-security-policy/report-uri,8f567ac62deb241e61b525d36088d626fc6a8a84,HTTP|Headers
+web/http/reference/headers/content-security-policy/report-to,4e0d95b83d6cb560aeabb5b8d3b5d457deb26748,HTTP|Headers
+web/http/reference/headers/content-security-policy/report-uri,4e0d95b83d6cb560aeabb5b8d3b5d457deb26748,HTTP|Headers
 web/http/reference/headers/content-security-policy/require-trusted-types-for,ecd02ce48a6a6076e244396747a1d31eb4d9747a,HTTP|Headers
 web/http/reference/headers/content-security-policy/sandbox,85628e2c72ae955d7f2d4f42b5fce8534da77d5a,HTTP|Headers
 web/http/reference/headers/content-security-policy/script-src,ad01ed9218be15d7aeaa0666ec0bc2a2d17f3574,HTTP|Headers
