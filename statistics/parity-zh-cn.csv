@@ -783,7 +783,7 @@ learn_web_development/core/scripting/what_is_javascript,5
 learn_web_development/core/scripting/what_went_wrong,null
 learn_web_development/core/structuring_content,16
 learn_web_development/core/structuring_content/advanced_text_features,9
-learn_web_development/core/structuring_content/basic_html_syntax,4
+learn_web_development/core/structuring_content/basic_html_syntax,5
 learn_web_development/core/structuring_content/creating_links,null
 learn_web_development/core/structuring_content/debugging_html,null
 learn_web_development/core/structuring_content/emphasis_and_importance,3
@@ -2533,7 +2533,8 @@ web/api/audioworklet/port,null
 web/api/audioworkletglobalscope,null
 web/api/audioworkletglobalscope/currentframe,null
 web/api/audioworkletglobalscope/currenttime,null
-web/api/audioworkletglobalscope/port,0
+web/api/audioworkletglobalscope/performance,null
+web/api/audioworkletglobalscope/port,1
 web/api/audioworkletglobalscope/registerprocessor,null
 web/api/audioworkletglobalscope/samplerate,null
 web/api/audioworkletnode,null
@@ -4941,6 +4942,8 @@ web/api/htmlelement/editcontext,null
 web/api/htmlelement/enterkeyhint,null
 web/api/htmlelement/error_event,null
 web/api/htmlelement/focus,0
+web/api/htmlelement/headingoffset,null
+web/api/htmlelement/headingreset,null
 web/api/htmlelement/hidden,null
 web/api/htmlelement/hidepopover,null
 web/api/htmlelement/inert,null
@@ -10101,6 +10104,8 @@ web/api/workernavigator/useragentdata,1
 web/api/worklet,null
 web/api/worklet/addmodule,null
 web/api/workletglobalscope,0
+web/api/workletperformance,null
+web/api/workletperformance/now,null
 web/api/workletsharedstorage,null
 web/api/workletsharedstorage/context,2
 web/api/workletsharedstorage/entries,null
@@ -14323,8 +14328,12 @@ web/webdriver/reference/bidi/modules/input/setfiles,null
 web/webdriver/reference/bidi/modules/log,null
 web/webdriver/reference/bidi/modules/log/entryadded,null
 web/webdriver/reference/bidi/modules/network,null
+web/webdriver/reference/bidi/modules/network/addintercept,null
 web/webdriver/reference/bidi/modules/network/beforerequestsent,null
+web/webdriver/reference/bidi/modules/network/continuerequest,null
+web/webdriver/reference/bidi/modules/network/failrequest,null
 web/webdriver/reference/bidi/modules/network/fetcherror,null
+web/webdriver/reference/bidi/modules/network/removeintercept,null
 web/webdriver/reference/bidi/modules/network/responsecompleted,null
 web/webdriver/reference/bidi/modules/network/responsestarted,null
 web/webdriver/reference/bidi/modules/network/setcachebehavior,null
