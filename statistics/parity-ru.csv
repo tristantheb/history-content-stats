@@ -14357,6 +14357,9 @@ web/webdriver/reference/bidi/modules/session/status,null
 web/webdriver/reference/bidi/modules/session/subscribe,null
 web/webdriver/reference/bidi/modules/session/unsubscribe,null
 web/webdriver/reference/bidi/modules/storage,null
+web/webdriver/reference/bidi/modules/storage/deletecookies,null
+web/webdriver/reference/bidi/modules/storage/getcookies,null
+web/webdriver/reference/bidi/modules/storage/setcookie,null
 web/webdriver/reference/bidi/modules/useragentclienthints,null
 web/webdriver/reference/bidi/modules/webextension,null
 web/webdriver/reference/capabilities,null
