@@ -1117,7 +1117,7 @@ mdn/writing_guidelines/page_structures/syntax_sections,0
 mdn/writing_guidelines/what_we_write,0
 mdn/writing_guidelines/writing_style_guide,1
 mozilla,1
-mozilla/add-ons,null
+mozilla/add-ons,0
 mozilla/add-ons/contact_us,0
 mozilla/add-ons/webextensions,1
 mozilla/add-ons/webextensions/activetab_permission,null
@@ -14268,7 +14268,7 @@ web/uri/reference/authority,0
 web/uri/reference/fragment,0
 web/uri/reference/fragment/media_fragments,0
 web/uri/reference/fragment/text_fragments,1
-web/uri/reference/path,1
+web/uri/reference/path,0
 web/uri/reference/query,0
 web/uri/reference/schemes,0
 web/uri/reference/schemes/blob,1
@@ -14290,7 +14290,7 @@ web/webdriver/reference/bidi/modules/browser/getclientwindows,null
 web/webdriver/reference/bidi/modules/browser/getusercontexts,null
 web/webdriver/reference/bidi/modules/browser/removeusercontext,null
 web/webdriver/reference/bidi/modules/browser/setdownloadbehavior,null
-web/webdriver/reference/bidi/modules/browsingcontext,null
+web/webdriver/reference/bidi/modules/browsingcontext,0
 web/webdriver/reference/bidi/modules/browsingcontext/activate,null
 web/webdriver/reference/bidi/modules/browsingcontext/capturescreenshot,null
 web/webdriver/reference/bidi/modules/browsingcontext/close,null
