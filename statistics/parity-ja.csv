@@ -247,7 +247,7 @@ glossary/event,null
 glossary/exception,null
 glossary/exif,0
 glossary/expando,null
-glossary/extrinsic_size,null
+glossary/extrinsic_size,0
 glossary/fallback_alignment,2
 glossary/falsy,0
 glossary/favicon,3
@@ -8157,7 +8157,7 @@ web/api/storageevent/storagearea,null
 web/api/storageevent/storageevent,null
 web/api/storageevent/url,null
 web/api/storagemanager,0
-web/api/storagemanager/estimate,2
+web/api/storagemanager/estimate,0
 web/api/storagemanager/getdirectory,0
 web/api/storagemanager/persist,0
 web/api/storagemanager/persisted,0
