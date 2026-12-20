@@ -2422,7 +2422,7 @@ web/javascript/reference/global_objects/array/tospliced,88d71e500938fa8ca969fe4f
 web/javascript/reference/global_objects/array/tostring,5c3c25fd4f2fbd7a5f01727a65c2f70d73f1880a
 web/javascript/reference/global_objects/array/unshift,no_hash_commit
 web/javascript/reference/global_objects/array/values,no_hash_commit
-web/javascript/reference/global_objects/array/with,85d7482697cc2bf407c58e809a2a754180d6714c
+web/javascript/reference/global_objects/array/with,9de14917b151f7db567a65d44c2685cea754b12a
 web/javascript/reference/global_objects/arraybuffer/arraybuffer,5c3c25fd4f2fbd7a5f01727a65c2f70d73f1880a
 web/javascript/reference/global_objects/arraybuffer/bytelength,16bacf2194dc9e9ff6ee5bcc65316547cf88a8d9
 web/javascript/reference/global_objects/arraybuffer/detached,a0b5c6af9c854702d15ec800b529064fb7d297db
@@ -3040,7 +3040,7 @@ web/javascript/reference/operators/new.target,no_hash_commit
 web/javascript/reference/operators/new,no_hash_commit
 web/javascript/reference/operators/null,no_hash_commit
 web/javascript/reference/operators/nullish_coalescing,no_hash_commit
-web/javascript/reference/operators/nullish_coalescing_assignment,9645d14f12d9b93da98daaf25a443bb6cac3f2a6
+web/javascript/reference/operators/nullish_coalescing_assignment,20093e6d064fe1a7efd57e70b99b4af9bb5fa970
 web/javascript/reference/operators/object_initializer,no_hash_commit
 web/javascript/reference/operators/operator_precedence,no_hash_commit
 web/javascript/reference/operators/optional_chaining,no_hash_commit
