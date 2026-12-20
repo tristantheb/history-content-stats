@@ -2134,7 +2134,7 @@ web/accessibility/aria/reference/attributes/aria-current,0
 web/accessibility/aria/reference/attributes/aria-describedby,0
 web/accessibility/aria/reference/attributes/aria-description,3
 web/accessibility/aria/reference/attributes/aria-details,0
-web/accessibility/aria/reference/attributes/aria-disabled,9
+web/accessibility/aria/reference/attributes/aria-disabled,0
 web/accessibility/aria/reference/attributes/aria-dropeffect,1
 web/accessibility/aria/reference/attributes/aria-errormessage,0
 web/accessibility/aria/reference/attributes/aria-expanded,4
@@ -2144,8 +2144,8 @@ web/accessibility/aria/reference/attributes/aria-haspopup,1
 web/accessibility/aria/reference/attributes/aria-hidden,0
 web/accessibility/aria/reference/attributes/aria-invalid,0
 web/accessibility/aria/reference/attributes/aria-keyshortcuts,0
-web/accessibility/aria/reference/attributes/aria-label,7
-web/accessibility/aria/reference/attributes/aria-labelledby,8
+web/accessibility/aria/reference/attributes/aria-label,0
+web/accessibility/aria/reference/attributes/aria-labelledby,0
 web/accessibility/aria/reference/attributes/aria-level,3
 web/accessibility/aria/reference/attributes/aria-live,0
 web/accessibility/aria/reference/attributes/aria-modal,0
@@ -2156,7 +2156,7 @@ web/accessibility/aria/reference/attributes/aria-owns,2
 web/accessibility/aria/reference/attributes/aria-placeholder,3
 web/accessibility/aria/reference/attributes/aria-posinset,1
 web/accessibility/aria/reference/attributes/aria-pressed,2
-web/accessibility/aria/reference/attributes/aria-readonly,4
+web/accessibility/aria/reference/attributes/aria-readonly,0
 web/accessibility/aria/reference/attributes/aria-relevant,2
 web/accessibility/aria/reference/attributes/aria-required,0
 web/accessibility/aria/reference/attributes/aria-roledescription,0
@@ -2172,7 +2172,7 @@ web/accessibility/aria/reference/attributes/aria-valuemin,2
 web/accessibility/aria/reference/attributes/aria-valuenow,0
 web/accessibility/aria/reference/attributes/aria-valuetext,1
 web/accessibility/aria/reference/roles,2
-web/accessibility/aria/reference/roles/alert_role,7
+web/accessibility/aria/reference/roles/alert_role,0
 web/accessibility/aria/reference/roles/alertdialog_role,null
 web/accessibility/aria/reference/roles/application_role,0
 web/accessibility/aria/reference/roles/article_role,0
@@ -2260,7 +2260,7 @@ web/accessibility/aria/reference/roles/timer_role,4
 web/accessibility/aria/reference/roles/toolbar_role,0
 web/accessibility/aria/reference/roles/tooltip_role,0
 web/accessibility/aria/reference/roles/tree_role,3
-web/accessibility/aria/reference/roles/treegrid_role,4
+web/accessibility/aria/reference/roles/treegrid_role,0
 web/accessibility/aria/reference/roles/treeitem_role,1
 web/accessibility/aria/reference/roles/widget_role,0
 web/accessibility/aria/reference/roles/window_role,0
@@ -2301,7 +2301,7 @@ web/api/absoluteorientationsensor/absoluteorientationsensor,2
 web/api/abstractrange,1
 web/api/abstractrange/collapsed,0
 web/api/abstractrange/endcontainer,1
-web/api/abstractrange/endoffset,1
+web/api/abstractrange/endoffset,0
 web/api/abstractrange/startcontainer,1
 web/api/abstractrange/startoffset,0
 web/api/accelerometer,3
@@ -2519,8 +2519,8 @@ web/api/audiosinkinfo,3
 web/api/audiosinkinfo/type,1
 web/api/audiotrack,null
 web/api/audiotrack/enabled,null
-web/api/audiotrack/id,null
-web/api/audiotrack/kind,null
+web/api/audiotrack/id,0
+web/api/audiotrack/kind,0
 web/api/audiotrack/label,null
 web/api/audiotrack/language,null
 web/api/audiotrack/sourcebuffer,null
@@ -3503,7 +3503,7 @@ web/api/document/alinkcolor,3
 web/api/document/all,1
 web/api/document/anchors,3
 web/api/document/append,1
-web/api/document/applets,3
+web/api/document/applets,0
 web/api/document/arianotify,0
 web/api/document/beforescriptexecute_event,7
 web/api/document/bgcolor,4
@@ -3536,7 +3536,7 @@ web/api/document/createtextnode,2
 web/api/document/createtouch,3
 web/api/document/createtouchlist,4
 web/api/document/createtreewalker,4
-web/api/document/currentscript,2
+web/api/document/currentscript,0
 web/api/document/customelementregistry,1
 web/api/document/defaultview,1
 web/api/document/designmode,1
@@ -3559,7 +3559,7 @@ web/api/document/exitpointerlock,0
 web/api/document/featurepolicy,2
 web/api/document/fgcolor,5
 web/api/document/firstelementchild,1
-web/api/document/fonts,3
+web/api/document/fonts,0
 web/api/document/forms,5
 web/api/document/fragmentdirective,5
 web/api/document/fullscreen,0
@@ -3582,11 +3582,11 @@ web/api/document/hasunpartitionedcookieaccess,3
 web/api/document/head,2
 web/api/document/hidden,1
 web/api/document/images,0
-web/api/document/implementation,2
+web/api/document/implementation,0
 web/api/document/importnode,5
 web/api/document/lastelementchild,0
-web/api/document/lastmodified,2
-web/api/document/laststylesheetset,3
+web/api/document/lastmodified,0
+web/api/document/laststylesheetset,0
 web/api/document/linkcolor,4
 web/api/document/links,1
 web/api/document/location,1
@@ -3601,7 +3601,7 @@ web/api/document/plugins,1
 web/api/document/pointerlockchange_event,0
 web/api/document/pointerlockelement,0
 web/api/document/pointerlockerror_event,0
-web/api/document/preferredstylesheetset,2
+web/api/document/preferredstylesheetset,0
 web/api/document/prepend,2
 web/api/document/prerendering,2
 web/api/document/prerenderingchange_event,3
@@ -3610,15 +3610,15 @@ web/api/document/querycommandstate,4
 web/api/document/querycommandsupported,2
 web/api/document/queryselector,1
 web/api/document/queryselectorall,0
-web/api/document/readystate,3
+web/api/document/readystate,0
 web/api/document/readystatechange_event,3
-web/api/document/referrer,3
+web/api/document/referrer,0
 web/api/document/releasecapture,0
 web/api/document/replacechildren,1
 web/api/document/requeststorageaccess,8
 web/api/document/requeststorageaccessfor,0
-web/api/document/rootelement,2
-web/api/document/scripts,1
+web/api/document/rootelement,0
+web/api/document/scripts,0
 web/api/document/scroll_event,7
 web/api/document/scrollend_event,6
 web/api/document/scrollingelement,1
@@ -3638,7 +3638,7 @@ web/api/document/visibilitystate,0
 web/api/document/vlinkcolor,3
 web/api/document/write,0
 web/api/document/writeln,0
-web/api/document/xmlencoding,4
+web/api/document/xmlencoding,0
 web/api/document/xmlversion,2
 web/api/document_object_model,3
 web/api/document_object_model/anatomy_of_the_dom,1
@@ -3905,7 +3905,7 @@ web/api/element/ariavaluenow,2
 web/api/element/ariavaluetext,2
 web/api/element/assignedslot,1
 web/api/element/attachshadow,0
-web/api/element/attributes,3
+web/api/element/attributes,0
 web/api/element/auxclick_event,9
 web/api/element/before,4
 web/api/element/beforehtml,null
@@ -4169,7 +4169,7 @@ web/api/event/istrusted,3
 web/api/event/originaltarget,0
 web/api/event/preventdefault,6
 web/api/event/returnvalue,3
-web/api/event/srcelement,3
+web/api/event/srcelement,0
 web/api/event/stopimmediatepropagation,4
 web/api/event/stoppropagation,3
 web/api/event/target,1
@@ -5008,7 +5008,7 @@ web/api/htmlformelement/acceptcharset,3
 web/api/htmlformelement/action,0
 web/api/htmlformelement/autocomplete,2
 web/api/htmlformelement/checkvalidity,3
-web/api/htmlformelement/elements,8
+web/api/htmlformelement/elements,0
 web/api/htmlformelement/encoding,0
 web/api/htmlformelement/enctype,2
 web/api/htmlformelement/formdata_event,4
@@ -5050,7 +5050,7 @@ web/api/htmliframeelement/allow,1
 web/api/htmliframeelement/allowfullscreen,1
 web/api/htmliframeelement/allowpaymentrequest,1
 web/api/htmliframeelement/browsingtopics,4
-web/api/htmliframeelement/contentdocument,2
+web/api/htmliframeelement/contentdocument,0
 web/api/htmliframeelement/contentwindow,2
 web/api/htmliframeelement/credentialless,1
 web/api/htmliframeelement/csp,1
@@ -5208,9 +5208,9 @@ web/api/htmlmediaelement/canplaytype,4
 web/api/htmlmediaelement/capturestream,1
 web/api/htmlmediaelement/controller,1
 web/api/htmlmediaelement/controls,1
-web/api/htmlmediaelement/controlslist,2
+web/api/htmlmediaelement/controlslist,0
 web/api/htmlmediaelement/crossorigin,2
-web/api/htmlmediaelement/currentsrc,2
+web/api/htmlmediaelement/currentsrc,0
 web/api/htmlmediaelement/currenttime,2
 web/api/htmlmediaelement/defaultmuted,1
 web/api/htmlmediaelement/defaultplaybackrate,0
@@ -5219,9 +5219,9 @@ web/api/htmlmediaelement/duration,1
 web/api/htmlmediaelement/durationchange_event,2
 web/api/htmlmediaelement/emptied_event,2
 web/api/htmlmediaelement/encrypted_event,4
-web/api/htmlmediaelement/ended,1
+web/api/htmlmediaelement/ended,0
 web/api/htmlmediaelement/ended_event,4
-web/api/htmlmediaelement/error,1
+web/api/htmlmediaelement/error,0
 web/api/htmlmediaelement/error_event,3
 web/api/htmlmediaelement/fastseek,0
 web/api/htmlmediaelement/getstartdate,null
@@ -5234,7 +5234,7 @@ web/api/htmlmediaelement/loop,1
 web/api/htmlmediaelement/mediagroup,1
 web/api/htmlmediaelement/mediakeys,0
 web/api/htmlmediaelement/muted,0
-web/api/htmlmediaelement/networkstate,1
+web/api/htmlmediaelement/networkstate,0
 web/api/htmlmediaelement/pause,0
 web/api/htmlmediaelement/pause_event,2
 web/api/htmlmediaelement/paused,0
@@ -5247,7 +5247,7 @@ web/api/htmlmediaelement/preload,1
 web/api/htmlmediaelement/preservespitch,1
 web/api/htmlmediaelement/progress_event,3
 web/api/htmlmediaelement/ratechange_event,2
-web/api/htmlmediaelement/readystate,1
+web/api/htmlmediaelement/readystate,0
 web/api/htmlmediaelement/remote,0
 web/api/htmlmediaelement/seekable,2
 web/api/htmlmediaelement/seeked_event,2
@@ -14267,7 +14267,7 @@ web/uri/reference,0
 web/uri/reference/authority,0
 web/uri/reference/fragment,0
 web/uri/reference/fragment/media_fragments,0
-web/uri/reference/fragment/text_fragments,1
+web/uri/reference/fragment/text_fragments,0
 web/uri/reference/path,0
 web/uri/reference/query,0
 web/uri/reference/schemes,0
@@ -14321,6 +14321,7 @@ web/webdriver/reference/bidi/modules/browsingcontext/userpromptopened,null
 web/webdriver/reference/bidi/modules/emulation,null
 web/webdriver/reference/bidi/modules/emulation/setgeolocationoverride,null
 web/webdriver/reference/bidi/modules/emulation/setlocaleoverride,null
+web/webdriver/reference/bidi/modules/emulation/setmediafeaturesoverride,null
 web/webdriver/reference/bidi/modules/emulation/settimezoneoverride,null
 web/webdriver/reference/bidi/modules/input,0
 web/webdriver/reference/bidi/modules/input/filedialogopened,null

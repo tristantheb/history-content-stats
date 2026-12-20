@@ -14321,6 +14321,7 @@ web/webdriver/reference/bidi/modules/browsingcontext/userpromptopened,null
 web/webdriver/reference/bidi/modules/emulation,null
 web/webdriver/reference/bidi/modules/emulation/setgeolocationoverride,null
 web/webdriver/reference/bidi/modules/emulation/setlocaleoverride,null
+web/webdriver/reference/bidi/modules/emulation/setmediafeaturesoverride,null
 web/webdriver/reference/bidi/modules/emulation/settimezoneoverride,null
 web/webdriver/reference/bidi/modules/input,null
 web/webdriver/reference/bidi/modules/input/filedialogopened,null
