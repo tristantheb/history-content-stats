@@ -12618,7 +12618,7 @@ web/javascript/reference/global_objects/array/tospliced,7
 web/javascript/reference/global_objects/array/tostring,5
 web/javascript/reference/global_objects/array/unshift,null
 web/javascript/reference/global_objects/array/values,null
-web/javascript/reference/global_objects/array/with,4
+web/javascript/reference/global_objects/array/with,0
 web/javascript/reference/global_objects/arraybuffer,6
 web/javascript/reference/global_objects/arraybuffer/arraybuffer,8
 web/javascript/reference/global_objects/arraybuffer/bytelength,4
@@ -13642,7 +13642,7 @@ web/javascript/reference/operators/new,null
 web/javascript/reference/operators/new.target,null
 web/javascript/reference/operators/null,null
 web/javascript/reference/operators/nullish_coalescing,null
-web/javascript/reference/operators/nullish_coalescing_assignment,2
+web/javascript/reference/operators/nullish_coalescing_assignment,0
 web/javascript/reference/operators/object_initializer,null
 web/javascript/reference/operators/operator_precedence,null
 web/javascript/reference/operators/optional_chaining,null
