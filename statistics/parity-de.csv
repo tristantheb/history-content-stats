@@ -1898,7 +1898,7 @@ mozilla/add-ons/webextensions/working_with_the_tabs_api,0
 mozilla/add-ons/webextensions/your_first_webextension,0
 mozilla/add-ons/webextensions/your_second_webextension,0
 mozilla/firefox,0
-mozilla/firefox/experimental_features,0
+mozilla/firefox/experimental_features,1
 mozilla/firefox/releases,0
 mozilla/firefox/releases/1.5,0
 mozilla/firefox/releases/1.5/changing_the_priority_of_http_requests,0
@@ -1974,7 +1974,7 @@ mozilla/firefox/releases/159,0
 mozilla/firefox/releases/16,0
 mozilla/firefox/releases/160,0
 mozilla/firefox/releases/161,0
-mozilla/firefox/releases/162,0
+mozilla/firefox/releases/162,1
 mozilla/firefox/releases/163,0
 mozilla/firefox/releases/164,0
 mozilla/firefox/releases/17,0
@@ -3518,7 +3518,7 @@ web/api/document/clear,0
 web/api/document/close,0
 web/api/document/compatmode,0
 web/api/document/contenttype,0
-web/api/document/cookie,0
+web/api/document/cookie,1
 web/api/document/createattribute,0
 web/api/document/createattributens,0
 web/api/document/createcdatasection,0
@@ -14321,7 +14321,9 @@ web/webdriver/reference/bidi/modules/browsingcontext/userpromptopened,0
 web/webdriver/reference/bidi/modules/emulation,1
 web/webdriver/reference/bidi/modules/emulation/setgeolocationoverride,0
 web/webdriver/reference/bidi/modules/emulation/setlocaleoverride,0
-web/webdriver/reference/bidi/modules/emulation/setmediafeaturesoverride,null
+web/webdriver/reference/bidi/modules/emulation/setmediafeaturesoverride,0
+web/webdriver/reference/bidi/modules/emulation/setscreenorientationoverride,null
+web/webdriver/reference/bidi/modules/emulation/setscreensettingsoverride,null
 web/webdriver/reference/bidi/modules/emulation/settimezoneoverride,0
 web/webdriver/reference/bidi/modules/input,0
 web/webdriver/reference/bidi/modules/input/filedialogopened,0
