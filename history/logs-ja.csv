@@ -588,6 +588,7 @@ glossary/table_wrapper_box,ada5fa5ef15eadd44b549ecf906423b4a2092f34
 glossary/tag,2547f622337d6cbf8c3794776b17ed377d6aad57
 glossary/tcp,2547f622337d6cbf8c3794776b17ed377d6aad57
 glossary/tcp_handshake,1b094710cd2816a6669ce616b6f56d0a5b25e6ad
+glossary/tcp_slow_start,aa751052a9d07bdf29274fbb216f2d6d13993c11
 glossary/telnet,ada5fa5ef15eadd44b549ecf906423b4a2092f34
 glossary/texel,ada5fa5ef15eadd44b549ecf906423b4a2092f34
 glossary/thread,3734941b8a491f3d95741669d68b827602f83954
@@ -8750,6 +8751,7 @@ web/http/reference/headers/sec-fetch-mode,ad5b5e31f81795d692e66dadb7818ba8b220ad
 web/http/reference/headers/sec-fetch-site,ad5b5e31f81795d692e66dadb7818ba8b220ad15
 web/http/reference/headers/sec-fetch-user,ad5b5e31f81795d692e66dadb7818ba8b220ad15
 web/http/reference/headers/sec-purpose,ad5b5e31f81795d692e66dadb7818ba8b220ad15
+web/http/reference/headers/sec-websocket-key,dc788bf0ea36cb1ebe809c82aaae2c77cb3e18c0
 web/http/reference/headers/sec-websocket-protocol,ad5b5e31f81795d692e66dadb7818ba8b220ad15
 web/http/reference/headers/server-timing,7f6778934020a9b5b82b4dd8ca79a99bc9950c2a
 web/http/reference/headers/server,7f6778934020a9b5b82b4dd8ca79a99bc9950c2a
