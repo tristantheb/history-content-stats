@@ -4275,7 +4275,7 @@ web/api/file/webkitrelativepath,null
 web/api/file_and_directory_entries_api,null
 web/api/file_api,1
 web/api/file_api/using_files_from_web_applications,9
-web/api/file_system_api,4
+web/api/file_system_api,5
 web/api/file_system_api/origin_private_file_system,2
 web/api/fileentrysync,null
 web/api/filelist,0
@@ -4337,10 +4337,10 @@ web/api/filesystementry/tourl,null
 web/api/filesystemfileentry,null
 web/api/filesystemfileentry/createwriter,null
 web/api/filesystemfileentry/file,null
-web/api/filesystemfilehandle,0
+web/api/filesystemfilehandle,1
 web/api/filesystemfilehandle/createsyncaccesshandle,3
 web/api/filesystemfilehandle/createwritable,3
-web/api/filesystemfilehandle/getfile,0
+web/api/filesystemfilehandle/getfile,1
 web/api/filesystemhandle,0
 web/api/filesystemhandle/issameentry,1
 web/api/filesystemhandle/kind,0
@@ -9882,7 +9882,7 @@ web/api/window/error_event,null
 web/api/window/event,null
 web/api/window/external,7
 web/api/window/fence,2
-web/api/window/fetch,11
+web/api/window/fetch,12
 web/api/window/fetchlater,null
 web/api/window/find,2
 web/api/window/focus,1
@@ -10043,7 +10043,7 @@ web/api/workerglobalscope/crossoriginisolated,4
 web/api/workerglobalscope/crypto,1
 web/api/workerglobalscope/dump,1
 web/api/workerglobalscope/error_event,null
-web/api/workerglobalscope/fetch,4
+web/api/workerglobalscope/fetch,5
 web/api/workerglobalscope/fonts,null
 web/api/workerglobalscope/importscripts,3
 web/api/workerglobalscope/indexeddb,null
@@ -13848,6 +13848,7 @@ web/privacy/regulations,null
 web/privacy/regulations/ccpa,null
 web/privacy/regulations/gdpr,null
 web/privacy/threat_modeling,null
+web/privacy/tracking,null
 web/progressive_web_apps,null
 web/progressive_web_apps/guides,0
 web/progressive_web_apps/guides/best_practices,null
