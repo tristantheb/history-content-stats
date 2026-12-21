@@ -4275,7 +4275,7 @@ web/api/file/webkitrelativepath,null
 web/api/file_and_directory_entries_api,null
 web/api/file_api,null
 web/api/file_api/using_files_from_web_applications,null
-web/api/file_system_api,0
+web/api/file_system_api,1
 web/api/file_system_api/origin_private_file_system,null
 web/api/fileentrysync,null
 web/api/filelist,null
@@ -13848,6 +13848,7 @@ web/privacy/regulations,null
 web/privacy/regulations/ccpa,null
 web/privacy/regulations/gdpr,null
 web/privacy/threat_modeling,null
+web/privacy/tracking,null
 web/progressive_web_apps,null
 web/progressive_web_apps/guides,1
 web/progressive_web_apps/guides/best_practices,null
