@@ -7202,7 +7202,7 @@ web/api/remoteplayback/disconnect_event,null
 web/api/remoteplayback/prompt,null
 web/api/remoteplayback/state,null
 web/api/remoteplayback/watchavailability,null
-web/api/reporting_api,18
+web/api/reporting_api,19
 web/api/reportingobserver,null
 web/api/reportingobserver/disconnect,null
 web/api/reportingobserver/observe,null
@@ -12025,7 +12025,7 @@ web/http/guides/cors/errors/corsnotsupportingcredentials,null
 web/http/guides/cors/errors/corsoriginheadernotadded,null
 web/http/guides/cors/errors/corspreflightdidnotsucceed,null
 web/http/guides/cors/errors/corsrequestnothttp,null
-web/http/guides/csp,2
+web/http/guides/csp,3
 web/http/guides/csp/errors,null
 web/http/guides/csp/errors/cspviolation,null
 web/http/guides/evolution_of_http,null
@@ -12083,7 +12083,7 @@ web/http/reference/headers/content-language,5
 web/http/reference/headers/content-length,4
 web/http/reference/headers/content-location,5
 web/http/reference/headers/content-range,3
-web/http/reference/headers/content-security-policy,14
+web/http/reference/headers/content-security-policy,15
 web/http/reference/headers/content-security-policy-report-only,null
 web/http/reference/headers/content-security-policy/base-uri,null
 web/http/reference/headers/content-security-policy/block-all-mixed-content,null
@@ -12100,7 +12100,7 @@ web/http/reference/headers/content-security-policy/manifest-src,null
 web/http/reference/headers/content-security-policy/media-src,null
 web/http/reference/headers/content-security-policy/object-src,null
 web/http/reference/headers/content-security-policy/prefetch-src,null
-web/http/reference/headers/content-security-policy/report-to,2
+web/http/reference/headers/content-security-policy/report-to,3
 web/http/reference/headers/content-security-policy/report-uri,null
 web/http/reference/headers/content-security-policy/require-trusted-types-for,null
 web/http/reference/headers/content-security-policy/sandbox,null

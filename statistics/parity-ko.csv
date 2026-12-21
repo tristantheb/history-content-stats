@@ -12025,7 +12025,7 @@ web/http/guides/cors/errors/corsnotsupportingcredentials,null
 web/http/guides/cors/errors/corsoriginheadernotadded,null
 web/http/guides/cors/errors/corspreflightdidnotsucceed,null
 web/http/guides/cors/errors/corsrequestnothttp,null
-web/http/guides/csp,17
+web/http/guides/csp,18
 web/http/guides/csp/errors,null
 web/http/guides/csp/errors/cspviolation,null
 web/http/guides/evolution_of_http,7
