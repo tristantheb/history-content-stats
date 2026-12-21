@@ -7201,7 +7201,7 @@ web/api/remoteplayback,3e543cdfe8dddfb4774a64bf3decdcbab42a4111
 web/api/remoteplayback/prompt,65692fd4d256d5647749b7c7005dcf53d425a533
 web/api/remoteplayback/state,b71d118ffc6d72b77efad9661110fcc9ede464eb
 web/api/remoteplayback/watchavailability,70fa06c3cd8fa73c4d4fe85f382518dc5bf4dc4f
-web/api/reporting_api,7cabe7010a0ccfcf587ddac1571963eba102090d
+web/api/reporting_api,36bfabf968e076e3f04248b42ee53773084f2a98
 web/api/reportingobserver/disconnect,6720d579bd658f02c56363805e97e69f93dc79f1
 web/api/reportingobserver,7cabe7010a0ccfcf587ddac1571963eba102090d
 web/api/reportingobserver/observe,6720d579bd658f02c56363805e97e69f93dc79f1
@@ -12024,7 +12024,7 @@ web/http/guides/cors/errors,a8b5a77bb154e0c3a124fb4af441d11e4259836e
 web/http/guides/cors,210eb1d964922bbae94774dc6676ce92056e0423
 web/http/guides/csp/errors/cspviolation,ad5b5e31f81795d692e66dadb7818ba8b220ad15
 web/http/guides/csp/errors,dc788bf0ea36cb1ebe809c82aaae2c77cb3e18c0
-web/http/guides/csp,5594ad425195a36bf2d0eafcedaedc0cb08f54d3
+web/http/guides/csp,36bfabf968e076e3f04248b42ee53773084f2a98
 web/http/guides/evolution_of_http,f9a9e52d36680ee55fb9f3f1dfc41ca3cdce046f
 web/http/guides/fetch_metadata,7e4e8954972d77196e4beedca4a3f8610da34dc9
 web/http/guides/iframe_credentialless,11a5944cd0a3bf015b2ee9c7ee4c55025dd878ca
@@ -12092,12 +12092,12 @@ web/http/reference/headers/content-security-policy/form-action,ad5b5e31f81795d69
 web/http/reference/headers/content-security-policy/frame-ancestors,77ea71add6054857698eb7ac1bfec8c7afe9ad4f
 web/http/reference/headers/content-security-policy/frame-src,ad5b5e31f81795d692e66dadb7818ba8b220ad15
 web/http/reference/headers/content-security-policy/img-src,ad5b5e31f81795d692e66dadb7818ba8b220ad15
-web/http/reference/headers/content-security-policy,4e0d95b83d6cb560aeabb5b8d3b5d457deb26748
+web/http/reference/headers/content-security-policy,36bfabf968e076e3f04248b42ee53773084f2a98
 web/http/reference/headers/content-security-policy/manifest-src,ad5b5e31f81795d692e66dadb7818ba8b220ad15
 web/http/reference/headers/content-security-policy/media-src,ad5b5e31f81795d692e66dadb7818ba8b220ad15
 web/http/reference/headers/content-security-policy/object-src,ad5b5e31f81795d692e66dadb7818ba8b220ad15
 web/http/reference/headers/content-security-policy/prefetch-src,ca6052779ddca9f6d99665f12c39aa2d85d85733
-web/http/reference/headers/content-security-policy/report-to,4e0d95b83d6cb560aeabb5b8d3b5d457deb26748
+web/http/reference/headers/content-security-policy/report-to,36bfabf968e076e3f04248b42ee53773084f2a98
 web/http/reference/headers/content-security-policy/report-uri,4e0d95b83d6cb560aeabb5b8d3b5d457deb26748
 web/http/reference/headers/content-security-policy/require-trusted-types-for,ecd02ce48a6a6076e244396747a1d31eb4d9747a
 web/http/reference/headers/content-security-policy/sandbox,85628e2c72ae955d7f2d4f42b5fce8534da77d5a
