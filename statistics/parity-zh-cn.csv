@@ -3926,7 +3926,7 @@ web/api/element/clientleft,0
 web/api/element/clienttop,null
 web/api/element/clientwidth,null
 web/api/element/closest,null
-web/api/element/compositionend_event,1
+web/api/element/compositionend_event,2
 web/api/element/compositionstart_event,null
 web/api/element/compositionupdate_event,null
 web/api/element/computedstylemap,null
@@ -5248,7 +5248,7 @@ web/api/htmlmediaelement/preservespitch,null
 web/api/htmlmediaelement/progress_event,null
 web/api/htmlmediaelement/ratechange_event,null
 web/api/htmlmediaelement/readystate,1
-web/api/htmlmediaelement/remote,null
+web/api/htmlmediaelement/remote,0
 web/api/htmlmediaelement/seekable,null
 web/api/htmlmediaelement/seeked_event,null
 web/api/htmlmediaelement/seeking,0
