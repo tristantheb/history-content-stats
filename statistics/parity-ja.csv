@@ -12261,7 +12261,7 @@ web/http/reference/headers/sec-websocket-accept,0
 web/http/reference/headers/sec-websocket-extensions,null
 web/http/reference/headers/sec-websocket-key,0
 web/http/reference/headers/sec-websocket-protocol,0
-web/http/reference/headers/sec-websocket-version,null
+web/http/reference/headers/sec-websocket-version,0
 web/http/reference/headers/server,2
 web/http/reference/headers/server-timing,1
 web/http/reference/headers/service-worker,0
