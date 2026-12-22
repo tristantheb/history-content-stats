@@ -8755,6 +8755,7 @@ web/http/reference/headers/sec-purpose,ad5b5e31f81795d692e66dadb7818ba8b220ad15
 web/http/reference/headers/sec-websocket-accept,7f6778934020a9b5b82b4dd8ca79a99bc9950c2a
 web/http/reference/headers/sec-websocket-key,dc788bf0ea36cb1ebe809c82aaae2c77cb3e18c0
 web/http/reference/headers/sec-websocket-protocol,ad5b5e31f81795d692e66dadb7818ba8b220ad15
+web/http/reference/headers/sec-websocket-version,ad5b5e31f81795d692e66dadb7818ba8b220ad15
 web/http/reference/headers/server-timing,7f6778934020a9b5b82b4dd8ca79a99bc9950c2a
 web/http/reference/headers/server,7f6778934020a9b5b82b4dd8ca79a99bc9950c2a
 web/http/reference/headers/service-worker-allowed,7f6778934020a9b5b82b4dd8ca79a99bc9950c2a
