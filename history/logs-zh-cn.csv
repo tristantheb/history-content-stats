@@ -3273,6 +3273,7 @@ web/api/htmlmediaelement/played,2e84c228bf55def31fcd3ac3a0227b5faed99657
 web/api/htmlmediaelement/playing_event,no_hash_commit
 web/api/htmlmediaelement/progress_event,no_hash_commit
 web/api/htmlmediaelement/readystate,e932acf254c5dd06e26798b9d8fe01ce8dab1fb7
+web/api/htmlmediaelement/remote,0b6bfb8a3a03de5956dd1cec4b47e5e37078149d
 web/api/htmlmediaelement/seekable,no_hash_commit
 web/api/htmlmediaelement/seeking,2e84c228bf55def31fcd3ac3a0227b5faed99657
 web/api/htmlmediaelement/setsinkid,3df177b401e00e3a855c40fc074b5ef2469b700d
