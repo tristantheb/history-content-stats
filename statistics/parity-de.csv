@@ -8040,7 +8040,7 @@ web/api/speechrecognition/continuous,0
 web/api/speechrecognition/end_event,0
 web/api/speechrecognition/error_event,0
 web/api/speechrecognition/grammars,0
-web/api/speechrecognition/install_static,1
+web/api/speechrecognition/install_static,0
 web/api/speechrecognition/interimresults,0
 web/api/speechrecognition/lang,0
 web/api/speechrecognition/maxalternatives,0
@@ -9425,7 +9425,7 @@ web/api/web_periodic_background_synchronization_api,0
 web/api/web_serial_api,0
 web/api/web_share_api,0
 web/api/web_speech_api,0
-web/api/web_speech_api/using_the_web_speech_api,1
+web/api/web_speech_api/using_the_web_speech_api,0
 web/api/web_storage_api,0
 web/api/web_storage_api/using_the_web_storage_api,0
 web/api/web_workers_api,0
