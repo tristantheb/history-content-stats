@@ -3926,9 +3926,9 @@ web/api/element/clientleft,0
 web/api/element/clienttop,0
 web/api/element/clientwidth,0
 web/api/element/closest,0
-web/api/element/compositionend_event,1
-web/api/element/compositionstart_event,1
-web/api/element/compositionupdate_event,1
+web/api/element/compositionend_event,0
+web/api/element/compositionstart_event,0
+web/api/element/compositionupdate_event,0
 web/api/element/computedstylemap,0
 web/api/element/contentvisibilityautostatechange_event,0
 web/api/element/contextmenu_event,0
@@ -4527,7 +4527,7 @@ web/api/gpubuffer/unmap,0
 web/api/gpubuffer/usage,0
 web/api/gpucanvascontext,0
 web/api/gpucanvascontext/canvas,0
-web/api/gpucanvascontext/configure,1
+web/api/gpucanvascontext/configure,0
 web/api/gpucanvascontext/getconfiguration,0
 web/api/gpucanvascontext/getcurrenttexture,0
 web/api/gpucanvascontext/unconfigure,0
@@ -8040,7 +8040,7 @@ web/api/speechrecognition/continuous,0
 web/api/speechrecognition/end_event,0
 web/api/speechrecognition/error_event,0
 web/api/speechrecognition/grammars,0
-web/api/speechrecognition/install_static,0
+web/api/speechrecognition/install_static,1
 web/api/speechrecognition/interimresults,0
 web/api/speechrecognition/lang,0
 web/api/speechrecognition/maxalternatives,0
@@ -9425,7 +9425,7 @@ web/api/web_periodic_background_synchronization_api,0
 web/api/web_serial_api,0
 web/api/web_share_api,0
 web/api/web_speech_api,0
-web/api/web_speech_api/using_the_web_speech_api,0
+web/api/web_speech_api/using_the_web_speech_api,1
 web/api/web_storage_api,0
 web/api/web_storage_api/using_the_web_storage_api,0
 web/api/web_workers_api,0
@@ -9824,7 +9824,7 @@ web/api/webxr_device_api,0
 web/api/webxr_device_api/bounded_reference_spaces,0
 web/api/webxr_device_api/cameras,0
 web/api/webxr_device_api/fundamentals,0
-web/api/webxr_device_api/geometry,1
+web/api/webxr_device_api/geometry,0
 web/api/webxr_device_api/inputs,0
 web/api/webxr_device_api/lifecycle,0
 web/api/webxr_device_api/lighting,0
@@ -10315,7 +10315,7 @@ web/api/xrray/direction,0
 web/api/xrray/matrix,0
 web/api/xrray/origin,0
 web/api/xrray/xrray,0
-web/api/xrreferencespace,1
+web/api/xrreferencespace,0
 web/api/xrreferencespace/getoffsetreferencespace,0
 web/api/xrreferencespace/reset_event,0
 web/api/xrreferencespaceevent,0
@@ -10352,7 +10352,7 @@ web/api/xrsession/requestanimationframe,0
 web/api/xrsession/requesthittestsource,0
 web/api/xrsession/requesthittestsourcefortransientinput,0
 web/api/xrsession/requestlightprobe,0
-web/api/xrsession/requestreferencespace,1
+web/api/xrsession/requestreferencespace,0
 web/api/xrsession/select_event,0
 web/api/xrsession/selectend_event,0
 web/api/xrsession/selectstart_event,0
@@ -10372,7 +10372,7 @@ web/api/xrsubimage/viewport,0
 web/api/xrsystem,0
 web/api/xrsystem/devicechange_event,0
 web/api/xrsystem/issessionsupported,0
-web/api/xrsystem/requestsession,1
+web/api/xrsystem/requestsession,0
 web/api/xrtransientinputhittestresult,0
 web/api/xrtransientinputhittestresult/inputsource,0
 web/api/xrtransientinputhittestresult/results,0
