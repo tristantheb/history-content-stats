@@ -3926,9 +3926,9 @@ web/api/element/clientleft,0
 web/api/element/clienttop,0
 web/api/element/clientwidth,0
 web/api/element/closest,0
-web/api/element/compositionend_event,1
-web/api/element/compositionstart_event,1
-web/api/element/compositionupdate_event,1
+web/api/element/compositionend_event,2
+web/api/element/compositionstart_event,2
+web/api/element/compositionupdate_event,2
 web/api/element/computedstylemap,0
 web/api/element/contentvisibilityautostatechange_event,1
 web/api/element/contextmenu_event,1

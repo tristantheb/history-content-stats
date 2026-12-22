@@ -3926,9 +3926,9 @@ web/api/element/clientleft,1e0a16464b11cde9eddbb9795fe74e737dba0598,Web APIs
 web/api/element/clienttop,0916e1754652f3a7c663ef031faa26c98f492023,Web APIs
 web/api/element/clientwidth,0916e1754652f3a7c663ef031faa26c98f492023,Web APIs
 web/api/element/closest,a659a31a9dda9d90cf4df1ed5a7ef216d0ad56ba,Web APIs
-web/api/element/compositionend_event,195b87dbb0e63aab27700b606fc96c4cd7982f64,Web APIs
-web/api/element/compositionstart_event,195b87dbb0e63aab27700b606fc96c4cd7982f64,Web APIs
-web/api/element/compositionupdate_event,195b87dbb0e63aab27700b606fc96c4cd7982f64,Web APIs
+web/api/element/compositionend_event,aa4d6053d745c3a81d5063da5bf0af388a9fa91c,Web APIs
+web/api/element/compositionstart_event,aa4d6053d745c3a81d5063da5bf0af388a9fa91c,Web APIs
+web/api/element/compositionupdate_event,aa4d6053d745c3a81d5063da5bf0af388a9fa91c,Web APIs
 web/api/element/computedstylemap,81a384e18b61c1d1b23d7f58f1fbd8ec3af45558,Web APIs
 web/api/element/contentvisibilityautostatechange_event,195b87dbb0e63aab27700b606fc96c4cd7982f64,Web APIs
 web/api/element/contextmenu_event,195b87dbb0e63aab27700b606fc96c4cd7982f64,Web APIs
@@ -9824,7 +9824,7 @@ web/api/webxr_device_api,15e12ff9faca3923ffb811d601ab589f4b2918e0,Web APIs
 web/api/webxr_device_api/bounded_reference_spaces,4bb8f0d1f9cb2d0e23b9e19f798a7ff39ac34a49,Web APIs
 web/api/webxr_device_api/cameras,d9b48f268f04264e420388135f53db136e5d9272,Web APIs
 web/api/webxr_device_api/fundamentals,a23122d0e86fb376234614beb5b350b217068054,Web APIs
-web/api/webxr_device_api/geometry,44c4ec928281dc2d7c5ea42b7d2c74a2013f16ac,Web APIs
+web/api/webxr_device_api/geometry,278a25ce377afe73bfce1d83bfa03e48aacd3536,Web APIs
 web/api/webxr_device_api/inputs,f4c221962681b1472cd57da60379ad7825fe5081,Web APIs
 web/api/webxr_device_api/lifecycle,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
 web/api/webxr_device_api/lighting,80d4cfb4515b339111e175dbeb8d2b91fd3ee1a0,Web APIs
@@ -10315,7 +10315,7 @@ web/api/xrray/direction,89c435da452257b944b403cc9e45036fcb22590e,Web APIs
 web/api/xrray/matrix,89c435da452257b944b403cc9e45036fcb22590e,Web APIs
 web/api/xrray/origin,89c435da452257b944b403cc9e45036fcb22590e,Web APIs
 web/api/xrray/xrray,b2c48c8b7c097aeab4bc15a388c913f466f40e25,Web APIs
-web/api/xrreferencespace,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
+web/api/xrreferencespace,278a25ce377afe73bfce1d83bfa03e48aacd3536,Web APIs
 web/api/xrreferencespace/getoffsetreferencespace,73b2b6ee411ac094b9fc57dafac6f9c232fc20d9,Web APIs
 web/api/xrreferencespace/reset_event,92c5e81c587ffea6177431743106118984f1675d,Web APIs
 web/api/xrreferencespaceevent,6c592023efa1f762eaa1eb1f36241750626be51c,Web APIs
@@ -10352,7 +10352,7 @@ web/api/xrsession/requestanimationframe,3e543cdfe8dddfb4774a64bf3decdcbab42a4111
 web/api/xrsession/requesthittestsource,f542ed344953b3312fc92150bba11536667e288a,Web APIs
 web/api/xrsession/requesthittestsourcefortransientinput,f542ed344953b3312fc92150bba11536667e288a,Web APIs
 web/api/xrsession/requestlightprobe,89c435da452257b944b403cc9e45036fcb22590e,Web APIs
-web/api/xrsession/requestreferencespace,ff0e04fa1189a516b026ef4856d0e636868543d2,Web APIs
+web/api/xrsession/requestreferencespace,278a25ce377afe73bfce1d83bfa03e48aacd3536,Web APIs
 web/api/xrsession/select_event,92c5e81c587ffea6177431743106118984f1675d,Web APIs
 web/api/xrsession/selectend_event,d4f95d5a32920324e2502a556d8bdd9d7f446718,Web APIs
 web/api/xrsession/selectstart_event,92c5e81c587ffea6177431743106118984f1675d,Web APIs
@@ -10372,7 +10372,7 @@ web/api/xrsubimage/viewport,6788d086c530ae04793a497d12863db3d8adf040,Web APIs
 web/api/xrsystem,76637f9517e4b0a57a3096a36f66b5e33a3f1051,Web APIs
 web/api/xrsystem/devicechange_event,92c5e81c587ffea6177431743106118984f1675d,Web APIs
 web/api/xrsystem/issessionsupported,5b85e27155260155bd829fc6d4b98ca2c476b2d1,Web APIs
-web/api/xrsystem/requestsession,75165f9f9bde9bce3093a0d9d908a239c519a9ce,Web APIs
+web/api/xrsystem/requestsession,278a25ce377afe73bfce1d83bfa03e48aacd3536,Web APIs
 web/api/xrtransientinputhittestresult,acfe8c9f1f4145f77653a2bc64a9744b001358dc,Web APIs
 web/api/xrtransientinputhittestresult/inputsource,89c435da452257b944b403cc9e45036fcb22590e,Web APIs
 web/api/xrtransientinputhittestresult/results,89c435da452257b944b403cc9e45036fcb22590e,Web APIs

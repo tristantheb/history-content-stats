@@ -3926,9 +3926,9 @@ web/api/element/clientleft,4
 web/api/element/clienttop,3
 web/api/element/clientwidth,4
 web/api/element/closest,3
-web/api/element/compositionend_event,8
-web/api/element/compositionstart_event,8
-web/api/element/compositionupdate_event,8
+web/api/element/compositionend_event,9
+web/api/element/compositionstart_event,9
+web/api/element/compositionupdate_event,9
 web/api/element/computedstylemap,7
 web/api/element/contentvisibilityautostatechange_event,8
 web/api/element/contextmenu_event,5
@@ -9824,7 +9824,7 @@ web/api/webxr_device_api,8
 web/api/webxr_device_api/bounded_reference_spaces,null
 web/api/webxr_device_api/cameras,null
 web/api/webxr_device_api/fundamentals,null
-web/api/webxr_device_api/geometry,1
+web/api/webxr_device_api/geometry,2
 web/api/webxr_device_api/inputs,null
 web/api/webxr_device_api/lifecycle,null
 web/api/webxr_device_api/lighting,null
@@ -10315,7 +10315,7 @@ web/api/xrray/direction,null
 web/api/xrray/matrix,null
 web/api/xrray/origin,null
 web/api/xrray/xrray,null
-web/api/xrreferencespace,1
+web/api/xrreferencespace,2
 web/api/xrreferencespace/getoffsetreferencespace,3
 web/api/xrreferencespace/reset_event,4
 web/api/xrreferencespaceevent,2
@@ -10372,7 +10372,7 @@ web/api/xrsubimage/viewport,null
 web/api/xrsystem,0
 web/api/xrsystem/devicechange_event,4
 web/api/xrsystem/issessionsupported,3
-web/api/xrsystem/requestsession,5
+web/api/xrsystem/requestsession,6
 web/api/xrtransientinputhittestresult,null
 web/api/xrtransientinputhittestresult/inputsource,null
 web/api/xrtransientinputhittestresult/results,null
