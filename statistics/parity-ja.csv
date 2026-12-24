@@ -375,7 +375,7 @@ glossary/keyword,1
 glossary/khronos,6
 glossary/largest_contentful_paint,5
 glossary/latency,0
-glossary/layout_mode,null
+glossary/layout_mode,0
 glossary/layout_viewport,0
 glossary/lazy_load,3
 glossary/leading,3
@@ -6109,7 +6109,7 @@ web/api/mediastreamtrack/clone,0
 web/api/mediastreamtrack/contenthint,0
 web/api/mediastreamtrack/enabled,0
 web/api/mediastreamtrack/ended_event,null
-web/api/mediastreamtrack/getcapabilities,5
+web/api/mediastreamtrack/getcapabilities,0
 web/api/mediastreamtrack/getconstraints,0
 web/api/mediastreamtrack/getsettings,0
 web/api/mediastreamtrack/id,1
@@ -9044,7 +9044,7 @@ web/api/trustedtypepolicyfactory/isscript,1
 web/api/trustedtypepolicyfactory/isscripturl,1
 web/api/ui_events,0
 web/api/ui_events/keyboard_event_code_values,0
-web/api/ui_events/keyboard_event_key_values,2
+web/api/ui_events/keyboard_event_key_values,0
 web/api/uievent,2
 web/api/uievent/detail,0
 web/api/uievent/inituievent,5
