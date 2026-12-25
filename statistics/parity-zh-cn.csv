@@ -3881,7 +3881,7 @@ web/api/element/arialevel,0
 web/api/element/arialive,null
 web/api/element/ariamodal,null
 web/api/element/ariamultiline,0
-web/api/element/ariamultiselectable,null
+web/api/element/ariamultiselectable,0
 web/api/element/arianotify,null
 web/api/element/ariaorientation,null
 web/api/element/ariaownselements,null
@@ -3895,7 +3895,7 @@ web/api/element/ariaroledescription,null
 web/api/element/ariarowcount,null
 web/api/element/ariarowindex,null
 web/api/element/ariarowindextext,null
-web/api/element/ariarowspan,null
+web/api/element/ariarowspan,0
 web/api/element/ariaselected,0
 web/api/element/ariasetsize,null
 web/api/element/ariasort,0
@@ -5246,7 +5246,7 @@ web/api/htmlmediaelement/playing_event,null
 web/api/htmlmediaelement/preload,null
 web/api/htmlmediaelement/preservespitch,null
 web/api/htmlmediaelement/progress_event,null
-web/api/htmlmediaelement/ratechange_event,null
+web/api/htmlmediaelement/ratechange_event,0
 web/api/htmlmediaelement/readystate,1
 web/api/htmlmediaelement/remote,0
 web/api/htmlmediaelement/seekable,null
@@ -11901,7 +11901,7 @@ web/html/reference/elements/noembed,null
 web/html/reference/elements/noframes,null
 web/html/reference/elements/noscript,6
 web/html/reference/elements/object,null
-web/html/reference/elements/ol,null
+web/html/reference/elements/ol,0
 web/html/reference/elements/optgroup,null
 web/html/reference/elements/option,2
 web/html/reference/elements/output,null
