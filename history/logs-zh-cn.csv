@@ -2586,9 +2586,11 @@ web/api/element/arialabel,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27
 web/api/element/arialevel,ce12c10364f35c64184dec44be85537b7e10d91f
 web/api/element/arialive,no_hash_commit
 web/api/element/ariamultiline,ce12c10364f35c64184dec44be85537b7e10d91f
+web/api/element/ariamultiselectable,ce12c10364f35c64184dec44be85537b7e10d91f
 web/api/element/ariaposinset,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27
 web/api/element/ariareadonly,ce12c10364f35c64184dec44be85537b7e10d91f
 web/api/element/ariarequired,ce12c10364f35c64184dec44be85537b7e10d91f
+web/api/element/ariarowspan,0b5859108411e47d228a4bb9f30a5556ab17f63c
 web/api/element/ariaselected,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27
 web/api/element/ariasort,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27
 web/api/element/ariavaluenow,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27
@@ -3272,6 +3274,7 @@ web/api/htmlmediaelement/playbackrate,no_hash_commit
 web/api/htmlmediaelement/played,2e84c228bf55def31fcd3ac3a0227b5faed99657
 web/api/htmlmediaelement/playing_event,no_hash_commit
 web/api/htmlmediaelement/progress_event,no_hash_commit
+web/api/htmlmediaelement/ratechange_event,500a87094bd8ca5e41a6dab23f733867b9c9570e
 web/api/htmlmediaelement/readystate,e932acf254c5dd06e26798b9d8fe01ce8dab1fb7
 web/api/htmlmediaelement/remote,0b6bfb8a3a03de5956dd1cec4b47e5e37078149d
 web/api/htmlmediaelement/seekable,no_hash_commit
@@ -6055,7 +6058,7 @@ web/html/reference/elements/noembed,no_hash_commit
 web/html/reference/elements/noframes,no_hash_commit
 web/html/reference/elements/noscript,fdd3ac5598c3ddceb71e59949b003936ae99f647
 web/html/reference/elements/object,no_hash_commit
-web/html/reference/elements/ol,no_hash_commit
+web/html/reference/elements/ol,51c7af056884cf4b990052e492c21cc8508eef5c
 web/html/reference/elements/optgroup,no_hash_commit
 web/html/reference/elements/option,c10cfb6daba8fe6fc5366f2e1ca1bd32de8a537f
 web/html/reference/elements/output,no_hash_commit
