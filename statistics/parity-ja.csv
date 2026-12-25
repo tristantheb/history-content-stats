@@ -158,8 +158,8 @@ glossary/code_point,0
 glossary/code_splitting,4
 glossary/code_unit,0
 glossary/codec,0
-glossary/color_space,3
-glossary/color_wheel,6
+glossary/color_space,0
+glossary/color_wheel,0
 glossary/compile,3
 glossary/compile_time,0
 glossary/composite_operation,6
@@ -263,7 +263,7 @@ glossary/first_cpu_idle,2
 glossary/first_input_delay,0
 glossary/first_meaningful_paint,0
 glossary/first_paint,0
-glossary/flex,6
+glossary/flex,0
 glossary/flex_container,3
 glossary/flex_item,3
 glossary/flexbox,3
@@ -385,7 +385,7 @@ glossary/literal,4
 glossary/local_scope,0
 glossary/local_variable,0
 glossary/locale,3
-glossary/localization,null
+glossary/localization,0
 glossary/logical_properties,2
 glossary/long_task,3
 glossary/loop,1
@@ -523,7 +523,7 @@ glossary/resource_timing,2
 glossary/response_header,0
 glossary/responsive_web_design,null
 glossary/rest,2
-glossary/rgb,3
+glossary/rgb,0
 glossary/ril,1
 glossary/rng,2
 glossary/robots.txt,0
@@ -574,7 +574,7 @@ glossary/sisd,1
 glossary/site,0
 glossary/site_map,null
 glossary/sld,null
-glossary/sloppy_mode,null
+glossary/sloppy_mode,0
 glossary/slug,0
 glossary/smoke_test,0
 glossary/smpte,null
@@ -592,7 +592,7 @@ glossary/speed_index,11
 glossary/sql,0
 glossary/sql_injection,6
 glossary/sri,null
-glossary/ssg,1
+glossary/ssg,0
 glossary/ssl,0
 glossary/ssr,0
 glossary/stacking_context,null
@@ -657,7 +657,7 @@ glossary/user_agent,0
 glossary/utf-16,0
 glossary/utf-8,0
 glossary/uuid,0
-glossary/ux,1
+glossary/ux,0
 glossary/validator,null
 glossary/value,0
 glossary/variable,null
@@ -13585,7 +13585,7 @@ web/javascript/reference/global_objects/weakset/weakset,0
 web/javascript/reference/iteration_protocols,2
 web/javascript/reference/javascript_technologies_overview,3
 web/javascript/reference/lexical_grammar,0
-web/javascript/reference/magic_comments,null
+web/javascript/reference/magic_comments,0
 web/javascript/reference/operators,3
 web/javascript/reference/operators/addition,0
 web/javascript/reference/operators/addition_assignment,0
@@ -13828,19 +13828,19 @@ web/performance/guides/speculative_loading,0
 web/performance/guides/understanding_latency,0
 web/privacy,0
 web/privacy/guides,0
-web/privacy/guides/bounce_tracking_mitigations,null
+web/privacy/guides/bounce_tracking_mitigations,0
 web/privacy/guides/firefox_tracking_protection,0
-web/privacy/guides/privacy_sandbox,1
+web/privacy/guides/privacy_sandbox,0
 web/privacy/guides/redirect_tracking_protection,null
 web/privacy/guides/referer_header_colon__privacy_and_security_concerns,0
-web/privacy/guides/state_partitioning,null
+web/privacy/guides/state_partitioning,0
 web/privacy/guides/storage_access_policy,1
 web/privacy/guides/storage_access_policy/errors,0
 web/privacy/guides/storage_access_policy/errors/cookieblockedall,null
 web/privacy/guides/storage_access_policy/errors/cookieblockedbypermission,null
 web/privacy/guides/storage_access_policy/errors/cookieblockedforeign,null
 web/privacy/guides/storage_access_policy/errors/cookieblockedtracker,null
-web/privacy/guides/storage_access_policy/errors/cookiepartitionedforeign,1
+web/privacy/guides/storage_access_policy/errors/cookiepartitionedforeign,0
 web/privacy/guides/third-party_cookies,0
 web/privacy/guides/third-party_cookies/partitioned_cookies,0
 web/privacy/privacy_primer,null
