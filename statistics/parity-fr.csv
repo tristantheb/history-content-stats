@@ -13701,12 +13701,12 @@ web/javascript/reference/statements/empty,0
 web/javascript/reference/statements/export,0
 web/javascript/reference/statements/expression_statement,0
 web/javascript/reference/statements/for,0
-web/javascript/reference/statements/for-await...of,null
-web/javascript/reference/statements/for...in,null
-web/javascript/reference/statements/for...of,null
-web/javascript/reference/statements/function,null
-web/javascript/reference/statements/function_star_,null
-web/javascript/reference/statements/if...else,8
+web/javascript/reference/statements/for-await...of,0
+web/javascript/reference/statements/for...in,0
+web/javascript/reference/statements/for...of,0
+web/javascript/reference/statements/function,0
+web/javascript/reference/statements/function_star_,0
+web/javascript/reference/statements/if...else,0
 web/javascript/reference/statements/import,null
 web/javascript/reference/statements/import/defer,null
 web/javascript/reference/statements/import/source,null
@@ -13721,7 +13721,7 @@ web/javascript/reference/statements/using,0
 web/javascript/reference/statements/var,null
 web/javascript/reference/statements/while,7
 web/javascript/reference/statements/with,null
-web/javascript/reference/strict_mode,null
+web/javascript/reference/strict_mode,0
 web/javascript/reference/template_literals,null
 web/javascript/reference/trailing_commas,3
 web/mathml,0
