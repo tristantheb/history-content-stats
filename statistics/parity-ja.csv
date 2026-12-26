@@ -12250,7 +12250,7 @@ web/http/reference/headers/sec-fetch-mode,2
 web/http/reference/headers/sec-fetch-site,2
 web/http/reference/headers/sec-fetch-storage-access,null
 web/http/reference/headers/sec-fetch-user,2
-web/http/reference/headers/sec-gpc,null
+web/http/reference/headers/sec-gpc,0
 web/http/reference/headers/sec-private-state-token,null
 web/http/reference/headers/sec-private-state-token-crypto-version,null
 web/http/reference/headers/sec-private-state-token-lifetime,null
