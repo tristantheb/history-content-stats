@@ -925,7 +925,7 @@ learn_web_development/extensions/server-side/django/forms,0
 learn_web_development/extensions/server-side/django/generic_views,0
 learn_web_development/extensions/server-side/django/home_page,0
 learn_web_development/extensions/server-side/django/introduction,null
-learn_web_development/extensions/server-side/django/models,0
+learn_web_development/extensions/server-side/django/models,1
 learn_web_development/extensions/server-side/django/sessions,0
 learn_web_development/extensions/server-side/django/skeleton_website,0
 learn_web_development/extensions/server-side/django/testing,null
@@ -4829,6 +4829,7 @@ web/api/htmlareaelement/hash,null
 web/api/htmlareaelement/host,null
 web/api/htmlareaelement/hostname,null
 web/api/htmlareaelement/href,null
+web/api/htmlareaelement/hreflang,null
 web/api/htmlareaelement/interestforelement,null
 web/api/htmlareaelement/origin,null
 web/api/htmlareaelement/password,null
@@ -4843,6 +4844,7 @@ web/api/htmlareaelement/search,null
 web/api/htmlareaelement/shape,null
 web/api/htmlareaelement/target,null
 web/api/htmlareaelement/tostring,null
+web/api/htmlareaelement/type,null
 web/api/htmlareaelement/username,null
 web/api/htmlaudioelement,null
 web/api/htmlaudioelement/audio,null
@@ -11797,7 +11799,7 @@ web/html/reference/elements/a,3
 web/html/reference/elements/abbr,null
 web/html/reference/elements/acronym,null
 web/html/reference/elements/address,null
-web/html/reference/elements/area,9
+web/html/reference/elements/area,10
 web/html/reference/elements/article,5
 web/html/reference/elements/aside,null
 web/html/reference/elements/audio,0
