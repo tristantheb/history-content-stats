@@ -3091,7 +3091,7 @@ web/api/css/highlights_static,0
 web/api/css/paintworklet_static,0
 web/api/css/registerproperty_static,0
 web/api/css/supports_static,2
-web/api/css_custom_highlight_api,4
+web/api/css_custom_highlight_api,0
 web/api/css_font_loading_api,1
 web/api/css_object_model,4
 web/api/css_object_model/css_declaration,0
@@ -4064,7 +4064,7 @@ web/api/element/webkitmouseforcechanged_event,0
 web/api/element/webkitmouseforcedown_event,0
 web/api/element/webkitmouseforceup_event,0
 web/api/element/webkitmouseforcewillbegin_event,0
-web/api/element/wheel_event,9
+web/api/element/wheel_event,0
 web/api/elementinternals,2
 web/api/elementinternals/ariaactivedescendantelement,null
 web/api/elementinternals/ariaatomic,null
