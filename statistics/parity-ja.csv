@@ -925,7 +925,7 @@ learn_web_development/extensions/server-side/django/forms,null
 learn_web_development/extensions/server-side/django/generic_views,null
 learn_web_development/extensions/server-side/django/home_page,null
 learn_web_development/extensions/server-side/django/introduction,2
-learn_web_development/extensions/server-side/django/models,2
+learn_web_development/extensions/server-side/django/models,3
 learn_web_development/extensions/server-side/django/sessions,null
 learn_web_development/extensions/server-side/django/skeleton_website,2
 learn_web_development/extensions/server-side/django/testing,null
@@ -3025,7 +3025,7 @@ web/api/convolvernode/convolvernode,null
 web/api/convolvernode/normalize,null
 web/api/cookie_store_api,6
 web/api/cookiechangeevent,0
-web/api/cookiechangeevent/changed,0
+web/api/cookiechangeevent/changed,1
 web/api/cookiechangeevent/cookiechangeevent,0
 web/api/cookiechangeevent/deleted,0
 web/api/cookiestore,0
@@ -4598,7 +4598,7 @@ web/api/gpudevice/queue,null
 web/api/gpudevice/uncapturederror_event,null
 web/api/gpudevicelostinfo,3
 web/api/gpudevicelostinfo/message,2
-web/api/gpudevicelostinfo/reason,2
+web/api/gpudevicelostinfo/reason,3
 web/api/gpuerror,2
 web/api/gpuerror/message,2
 web/api/gpuexternaltexture,null
@@ -4804,7 +4804,7 @@ web/api/htmlanchorelement/hash,3
 web/api/htmlanchorelement/host,1
 web/api/htmlanchorelement/hostname,1
 web/api/htmlanchorelement/href,1
-web/api/htmlanchorelement/hreflang,1
+web/api/htmlanchorelement/hreflang,2
 web/api/htmlanchorelement/interestforelement,0
 web/api/htmlanchorelement/origin,1
 web/api/htmlanchorelement/password,2
@@ -4819,9 +4819,9 @@ web/api/htmlanchorelement/search,4
 web/api/htmlanchorelement/target,2
 web/api/htmlanchorelement/text,0
 web/api/htmlanchorelement/tostring,1
-web/api/htmlanchorelement/type,0
+web/api/htmlanchorelement/type,1
 web/api/htmlanchorelement/username,2
-web/api/htmlareaelement,2
+web/api/htmlareaelement,3
 web/api/htmlareaelement/alt,0
 web/api/htmlareaelement/coords,0
 web/api/htmlareaelement/download,1
@@ -4829,6 +4829,7 @@ web/api/htmlareaelement/hash,0
 web/api/htmlareaelement/host,0
 web/api/htmlareaelement/hostname,0
 web/api/htmlareaelement/href,0
+web/api/htmlareaelement/hreflang,null
 web/api/htmlareaelement/interestforelement,null
 web/api/htmlareaelement/origin,0
 web/api/htmlareaelement/password,1
@@ -4843,6 +4844,7 @@ web/api/htmlareaelement/search,0
 web/api/htmlareaelement/shape,0
 web/api/htmlareaelement/target,0
 web/api/htmlareaelement/tostring,1
+web/api/htmlareaelement/type,null
 web/api/htmlareaelement/username,1
 web/api/htmlaudioelement,4
 web/api/htmlaudioelement/audio,2
@@ -7155,7 +7157,7 @@ web/api/range/setstartafter,0
 web/api/range/setstartbefore,0
 web/api/range/surroundcontents,2
 web/api/range/tostring,1
-web/api/readablebytestreamcontroller,5
+web/api/readablebytestreamcontroller,6
 web/api/readablebytestreamcontroller/byobrequest,1
 web/api/readablebytestreamcontroller/close,2
 web/api/readablebytestreamcontroller/desiredsize,1
@@ -11797,7 +11799,7 @@ web/html/reference/elements/a,0
 web/html/reference/elements/abbr,0
 web/html/reference/elements/acronym,0
 web/html/reference/elements/address,0
-web/html/reference/elements/area,0
+web/html/reference/elements/area,1
 web/html/reference/elements/article,0
 web/html/reference/elements/aside,1
 web/html/reference/elements/audio,0

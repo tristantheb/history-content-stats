@@ -4829,6 +4829,7 @@ web/api/htmlareaelement/hash,null
 web/api/htmlareaelement/host,null
 web/api/htmlareaelement/hostname,null
 web/api/htmlareaelement/href,null
+web/api/htmlareaelement/hreflang,null
 web/api/htmlareaelement/interestforelement,null
 web/api/htmlareaelement/origin,null
 web/api/htmlareaelement/password,null
@@ -4843,6 +4844,7 @@ web/api/htmlareaelement/search,null
 web/api/htmlareaelement/shape,null
 web/api/htmlareaelement/target,null
 web/api/htmlareaelement/tostring,null
+web/api/htmlareaelement/type,null
 web/api/htmlareaelement/username,null
 web/api/htmlaudioelement,null
 web/api/htmlaudioelement/audio,null

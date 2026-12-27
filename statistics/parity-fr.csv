@@ -4804,7 +4804,7 @@ web/api/htmlanchorelement/hash,0
 web/api/htmlanchorelement/host,0
 web/api/htmlanchorelement/hostname,0
 web/api/htmlanchorelement/href,0
-web/api/htmlanchorelement/hreflang,0
+web/api/htmlanchorelement/hreflang,1
 web/api/htmlanchorelement/interestforelement,0
 web/api/htmlanchorelement/origin,0
 web/api/htmlanchorelement/password,1
@@ -4819,9 +4819,9 @@ web/api/htmlanchorelement/search,1
 web/api/htmlanchorelement/target,1
 web/api/htmlanchorelement/text,0
 web/api/htmlanchorelement/tostring,1
-web/api/htmlanchorelement/type,0
+web/api/htmlanchorelement/type,1
 web/api/htmlanchorelement/username,1
-web/api/htmlareaelement,0
+web/api/htmlareaelement,1
 web/api/htmlareaelement/alt,0
 web/api/htmlareaelement/coords,0
 web/api/htmlareaelement/download,1
@@ -4829,6 +4829,7 @@ web/api/htmlareaelement/hash,0
 web/api/htmlareaelement/host,0
 web/api/htmlareaelement/hostname,0
 web/api/htmlareaelement/href,0
+web/api/htmlareaelement/hreflang,null
 web/api/htmlareaelement/interestforelement,0
 web/api/htmlareaelement/origin,0
 web/api/htmlareaelement/password,1
@@ -4843,6 +4844,7 @@ web/api/htmlareaelement/search,0
 web/api/htmlareaelement/shape,0
 web/api/htmlareaelement/target,0
 web/api/htmlareaelement/tostring,1
+web/api/htmlareaelement/type,null
 web/api/htmlareaelement/username,1
 web/api/htmlaudioelement,1
 web/api/htmlaudioelement/audio,0
@@ -11797,7 +11799,7 @@ web/html/reference/elements/a,0
 web/html/reference/elements/abbr,0
 web/html/reference/elements/acronym,0
 web/html/reference/elements/address,0
-web/html/reference/elements/area,0
+web/html/reference/elements/area,1
 web/html/reference/elements/article,0
 web/html/reference/elements/aside,0
 web/html/reference/elements/audio,0
