@@ -2654,7 +2654,7 @@ web/api/biquadfilternode/q,null
 web/api/biquadfilternode/type,null
 web/api/blob,null
 web/api/blob/arraybuffer,null
-web/api/blob/blob,null
+web/api/blob/blob,0
 web/api/blob/bytes,null
 web/api/blob/size,null
 web/api/blob/slice,null
@@ -3670,7 +3670,7 @@ web/api/documentpictureinpictureevent/documentpictureinpictureevent,null
 web/api/documentpictureinpictureevent/window,null
 web/api/documenttimeline,null
 web/api/documenttimeline/documenttimeline,null
-web/api/documenttype,null
+web/api/documenttype,0
 web/api/documenttype/after,null
 web/api/documenttype/before,null
 web/api/documenttype/name,null
@@ -5026,7 +5026,7 @@ web/api/htmlformelement/submit,0
 web/api/htmlformelement/submit_event,1
 web/api/htmlformelement/target,0
 web/api/htmlframesetelement,0
-web/api/htmlgeolocationelement,2
+web/api/htmlgeolocationelement,0
 web/api/htmlgeolocationelement/autolocate,0
 web/api/htmlgeolocationelement/error,0
 web/api/htmlgeolocationelement/htmlgeolocationelement,1
@@ -5196,7 +5196,7 @@ web/api/htmlmapelement,0
 web/api/htmlmapelement/areas,0
 web/api/htmlmapelement/name,0
 web/api/htmlmarqueeelement,0
-web/api/htmlmediaelement,2
+web/api/htmlmediaelement,0
 web/api/htmlmediaelement/abort_event,1
 web/api/htmlmediaelement/addtexttrack,0
 web/api/htmlmediaelement/audiotracks,0
@@ -5792,7 +5792,7 @@ web/api/keyboard/getlayoutmap,null
 web/api/keyboard/lock,null
 web/api/keyboard/unlock,null
 web/api/keyboard_api,null
-web/api/keyboardevent,null
+web/api/keyboardevent,0
 web/api/keyboardevent/altkey,null
 web/api/keyboardevent/charcode,0
 web/api/keyboardevent/code,null
