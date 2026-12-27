@@ -1964,7 +1964,7 @@ web/api/batterymanager/level,no_hash_commit
 web/api/beforeunloadevent,no_hash_commit
 web/api/biquadfilternode/frequency,no_hash_commit
 web/api/biquadfilternode,no_hash_commit
-web/api/blob/blob,no_hash_commit
+web/api/blob/blob,6d97bc4fcbb8896f7b15e32d5128df5bb3b4efe4
 web/api/blob,no_hash_commit
 web/api/blob/size,no_hash_commit
 web/api/blob/type,no_hash_commit
@@ -2302,7 +2302,7 @@ web/api/documentfragment/documentfragment,no_hash_commit
 web/api/documentfragment,no_hash_commit
 web/api/documentfragment/queryselector,no_hash_commit
 web/api/documentfragment/queryselectorall,no_hash_commit
-web/api/documenttype,no_hash_commit
+web/api/documenttype,20bf311572eeb3dfaaec345144b81120bd9eda03
 web/api/domerror,no_hash_commit
 web/api/domexception,no_hash_commit
 web/api/domhighrestimestamp,no_hash_commit
@@ -2939,7 +2939,7 @@ web/api/htmlframesetelement,ca6052779ddca9f6d99665f12c39aa2d85d85733
 web/api/htmlgeolocationelement/autolocate,3712f845b54b2754b2b550c7d7dca18f0277c0ad
 web/api/htmlgeolocationelement/error,3712f845b54b2754b2b550c7d7dca18f0277c0ad
 web/api/htmlgeolocationelement/htmlgeolocationelement,483ce811e1ea52cb2d9d2a5af0c4d1c4d591ea4a
-web/api/htmlgeolocationelement,3712f845b54b2754b2b550c7d7dca18f0277c0ad
+web/api/htmlgeolocationelement,bc2f6d4665ee18bf7d2b6eba69b29a92f7245894
 web/api/htmlgeolocationelement/initialpermissionstatus,3d49f18251e1f3493ef2e3a70519603345f8b7dc
 web/api/htmlgeolocationelement/invalidreason,3712f845b54b2754b2b550c7d7dca18f0277c0ad
 web/api/htmlgeolocationelement/isvalid,3712f845b54b2754b2b550c7d7dca18f0277c0ad
@@ -3127,7 +3127,7 @@ web/api/htmlmediaelement/error,acfe8c9f1f4145f77653a2bc64a9744b001358dc
 web/api/htmlmediaelement/error_event,a7265fc3effa7c25b9997135104370c057a65293
 web/api/htmlmediaelement/fastseek,d16706e4e930c57161d473287374a9286c663147
 web/api/htmlmediaelement/getstartdate,af9a8ff87cfa6563c9a082162ce4ed7ba0b204e1
-web/api/htmlmediaelement,3d7c7d4e151ff1b578bef4eff10c201b761a9d7d
+web/api/htmlmediaelement,3e9f5cf16947e4710194c5c9289f4d0a9b904f76
 web/api/htmlmediaelement/load,e9b6cd1b7fa8612257b72b2a85a96dd7d45c0200
 web/api/htmlmediaelement/loadeddata_event,f5e710f5c620c8d3c8b179f3b062d6bbdc8389ec
 web/api/htmlmediaelement/loadedmetadata_event,f5e710f5c620c8d3c8b179f3b062d6bbdc8389ec
@@ -3557,7 +3557,7 @@ web/api/intersectionobserverentry,05ed02a77bcfe1f7f22a74ece5757b44f21fdbc1
 web/api/intersectionobserverentry/target,fe47429d64ffaacb24f5130523442aeaabf26ac6
 web/api/keyboardevent/charcode,ca6052779ddca9f6d99665f12c39aa2d85d85733
 web/api/keyboardevent/code,no_hash_commit
-web/api/keyboardevent,no_hash_commit
+web/api/keyboardevent,976891fb78ba24cb4ac6e58ae8a903b20eae4337
 web/api/keyboardevent/key,no_hash_commit
 web/api/keyboardevent/keyboardevent,no_hash_commit
 web/api/keyframeeffect/composite,eab4066e72d5478de920e4020e5db71214dcffa6
