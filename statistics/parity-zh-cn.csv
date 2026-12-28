@@ -3166,7 +3166,7 @@ web/api/cssgroupingrule,null
 web/api/cssgroupingrule/cssrules,0
 web/api/cssgroupingrule/deleterule,null
 web/api/cssgroupingrule/insertrule,null
-web/api/cssimagevalue,5
+web/api/cssimagevalue,6
 web/api/cssimportrule,3
 web/api/cssimportrule/href,3
 web/api/cssimportrule/layername,null

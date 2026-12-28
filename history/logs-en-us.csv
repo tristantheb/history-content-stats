@@ -3166,7 +3166,7 @@ web/api/cssgroupingrule,85fccefc8066bd49af4ddafc12c77f35265c7e2d,Web APIs
 web/api/cssgroupingrule/cssrules,d76defab4ca13261e9de81ae1df125345f847b0a,Web APIs
 web/api/cssgroupingrule/deleterule,d76defab4ca13261e9de81ae1df125345f847b0a,Web APIs
 web/api/cssgroupingrule/insertrule,85fccefc8066bd49af4ddafc12c77f35265c7e2d,Web APIs
-web/api/cssimagevalue,dd7010ad7ca5647b43f68b66578835b974bf4e70,Web APIs
+web/api/cssimagevalue,ad10f9545044bd5f60fdd6530acc6a4e106df6b2,Web APIs
 web/api/cssimportrule,85fccefc8066bd49af4ddafc12c77f35265c7e2d,Web APIs
 web/api/cssimportrule/href,85fccefc8066bd49af4ddafc12c77f35265c7e2d,Web APIs
 web/api/cssimportrule/layername,85fccefc8066bd49af4ddafc12c77f35265c7e2d,Web APIs
