@@ -3933,7 +3933,7 @@ web/api/element/computedstylemap,81a384e18b61c1d1b23d7f58f1fbd8ec3af45558,Web AP
 web/api/element/contentvisibilityautostatechange_event,195b87dbb0e63aab27700b606fc96c4cd7982f64,Web APIs
 web/api/element/contextmenu_event,195b87dbb0e63aab27700b606fc96c4cd7982f64,Web APIs
 web/api/element/copy_event,195b87dbb0e63aab27700b606fc96c4cd7982f64,Web APIs
-web/api/element/currentcsszoom,f336c5b6795a562c64fe859aa9ee2becf223ad8a,Web APIs
+web/api/element/currentcsszoom,05d163d91bc362d9fac905c63565c7741525c7fb,Web APIs
 web/api/element/customelementregistry,57ea7eecce9dee3bd3a874ce184a48cf993c0699,Web APIs
 web/api/element/cut_event,195b87dbb0e63aab27700b606fc96c4cd7982f64,Web APIs
 web/api/element/dblclick_event,7484d45816002fbf082a59c5d95c38a1eb2b2e4b,Web APIs
@@ -7275,7 +7275,7 @@ web/api/response/status,5005f078577007161ffab6b5ffee765f8551174c,Web APIs
 web/api/response/statustext,4d929bb0a021c7130d5a71a4bf505bcb8070378d,Web APIs
 web/api/response/text,2845a346b971d6d0415bf24e53084cd4d7aab1e0,Web APIs
 web/api/response/textstream,ad1fac9d8dd0c9ab8f560e98c5c923559617ba54,Web APIs
-web/api/response/type,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
+web/api/response/type,b4fdf41c726885be341a4ad7bbabff992b0a29bd,Web APIs
 web/api/response/url,4d929bb0a021c7130d5a71a4bf505bcb8070378d,Web APIs
 web/api/restrictiontarget,b1392b60ee71b9f09c0123694a494a71d0dbbb8a,Web APIs
 web/api/restrictiontarget/fromelement_static,85fccefc8066bd49af4ddafc12c77f35265c7e2d,Web APIs
