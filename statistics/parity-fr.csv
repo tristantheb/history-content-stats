@@ -3933,7 +3933,7 @@ web/api/element/computedstylemap,0
 web/api/element/contentvisibilityautostatechange_event,1
 web/api/element/contextmenu_event,1
 web/api/element/copy_event,1
-web/api/element/currentcsszoom,0
+web/api/element/currentcsszoom,1
 web/api/element/customelementregistry,0
 web/api/element/cut_event,1
 web/api/element/dblclick_event,2
@@ -7275,7 +7275,7 @@ web/api/response/status,0
 web/api/response/statustext,0
 web/api/response/text,0
 web/api/response/textstream,null
-web/api/response/type,0
+web/api/response/type,1
 web/api/response/url,0
 web/api/restrictiontarget,null
 web/api/restrictiontarget/fromelement_static,null

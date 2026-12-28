@@ -6783,7 +6783,7 @@ web/javascript/reference/global_objects/json,b1f371983ebac0233e12adbde67a1d8c4f5
 web/javascript/reference/global_objects/json/israwjson,544b843570cb08d1474cfc5ec03ffb9f4edc0166
 web/javascript/reference/global_objects/json/parse,b6cab42cf7baf925f2ef6a2c98db0778d9c2ec46
 web/javascript/reference/global_objects/json/rawjson,544b843570cb08d1474cfc5ec03ffb9f4edc0166
-web/javascript/reference/global_objects/json/stringify,no_hash_commit
+web/javascript/reference/global_objects/json/stringify,3a061800baabae929905300241d10654e2375443
 web/javascript/reference/global_objects/map/clear,no_hash_commit
 web/javascript/reference/global_objects/map/delete,no_hash_commit
 web/javascript/reference/global_objects/map/entries,cd22b9f18cf2450c0cc488379b8b780f0f343397

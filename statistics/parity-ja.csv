@@ -3933,7 +3933,7 @@ web/api/element/computedstylemap,7
 web/api/element/contentvisibilityautostatechange_event,0
 web/api/element/contextmenu_event,0
 web/api/element/copy_event,0
-web/api/element/currentcsszoom,4
+web/api/element/currentcsszoom,5
 web/api/element/customelementregistry,1
 web/api/element/cut_event,0
 web/api/element/dblclick_event,0
@@ -7275,7 +7275,7 @@ web/api/response/status,4
 web/api/response/statustext,2
 web/api/response/text,5
 web/api/response/textstream,null
-web/api/response/type,4
+web/api/response/type,5
 web/api/response/url,2
 web/api/restrictiontarget,null
 web/api/restrictiontarget/fromelement_static,null
@@ -12225,7 +12225,7 @@ web/http/reference/headers/report-to,null
 web/http/reference/headers/reporting-endpoints,0
 web/http/reference/headers/repr-digest,0
 web/http/reference/headers/retry-after,0
-web/http/reference/headers/rtt,null
+web/http/reference/headers/rtt,0
 web/http/reference/headers/save-data,0
 web/http/reference/headers/sec-browsing-topics,null
 web/http/reference/headers/sec-ch-device-memory,1
