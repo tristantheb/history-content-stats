@@ -7275,7 +7275,7 @@ web/api/response/status,5
 web/api/response/statustext,3
 web/api/response/text,null
 web/api/response/textstream,null
-web/api/response/type,6
+web/api/response/type,7
 web/api/response/url,3
 web/api/restrictiontarget,null
 web/api/restrictiontarget/fromelement_static,null
