@@ -5945,7 +5945,7 @@ web/api/media_capture_and_streams_api,0
 web/api/media_capture_and_streams_api/constraints,0
 web/api/media_capture_and_streams_api/taking_still_photos,0
 web/api/media_session_api,0
-web/api/media_source_extensions_api,0
+web/api/media_source_extensions_api,1
 web/api/media_source_extensions_api/dash_adaptive_streaming,0
 web/api/media_source_extensions_api/transcoding_assets_for_mse,0
 web/api/mediacapabilities,0
@@ -6063,13 +6063,13 @@ web/api/mediasession/setpositionstate,0
 web/api/mediasession/setscreenshareactive,0
 web/api/mediasource,0
 web/api/mediasource/activesourcebuffers,0
-web/api/mediasource/addsourcebuffer,0
+web/api/mediasource/addsourcebuffer,1
 web/api/mediasource/canconstructindedicatedworker_static,0
 web/api/mediasource/clearliveseekablerange,0
 web/api/mediasource/duration,0
 web/api/mediasource/endofstream,0
 web/api/mediasource/handle,0
-web/api/mediasource/istypesupported_static,0
+web/api/mediasource/istypesupported_static,1
 web/api/mediasource/mediasource,0
 web/api/mediasource/readystate,0
 web/api/mediasource/removesourcebuffer,0
@@ -8010,7 +8010,7 @@ web/api/sourcebuffer/audiotracks,0
 web/api/sourcebuffer/buffered,0
 web/api/sourcebuffer/changetype,0
 web/api/sourcebuffer/error_event,0
-web/api/sourcebuffer/mode,0
+web/api/sourcebuffer/mode,1
 web/api/sourcebuffer/remove,0
 web/api/sourcebuffer/removeasync,0
 web/api/sourcebuffer/texttracks,0
@@ -13850,7 +13850,7 @@ web/privacy/regulations,0
 web/privacy/regulations/ccpa,0
 web/privacy/regulations/gdpr,0
 web/privacy/threat_modeling,0
-web/privacy/tracking,2
+web/privacy/tracking,0
 web/progressive_web_apps,0
 web/progressive_web_apps/guides,0
 web/progressive_web_apps/guides/best_practices,0

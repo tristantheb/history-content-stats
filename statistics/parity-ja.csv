@@ -5945,7 +5945,7 @@ web/api/media_capture_and_streams_api,0
 web/api/media_capture_and_streams_api/constraints,0
 web/api/media_capture_and_streams_api/taking_still_photos,0
 web/api/media_session_api,5
-web/api/media_source_extensions_api,7
+web/api/media_source_extensions_api,8
 web/api/media_source_extensions_api/dash_adaptive_streaming,null
 web/api/media_source_extensions_api/transcoding_assets_for_mse,5
 web/api/mediacapabilities,0
@@ -6063,13 +6063,13 @@ web/api/mediasession/setpositionstate,5
 web/api/mediasession/setscreenshareactive,null
 web/api/mediasource,5
 web/api/mediasource/activesourcebuffers,2
-web/api/mediasource/addsourcebuffer,4
+web/api/mediasource/addsourcebuffer,5
 web/api/mediasource/canconstructindedicatedworker_static,3
 web/api/mediasource/clearliveseekablerange,1
 web/api/mediasource/duration,3
 web/api/mediasource/endofstream,5
 web/api/mediasource/handle,3
-web/api/mediasource/istypesupported_static,2
+web/api/mediasource/istypesupported_static,3
 web/api/mediasource/mediasource,4
 web/api/mediasource/readystate,2
 web/api/mediasource/removesourcebuffer,1
@@ -8010,7 +8010,7 @@ web/api/sourcebuffer/audiotracks,0
 web/api/sourcebuffer/buffered,0
 web/api/sourcebuffer/changetype,0
 web/api/sourcebuffer/error_event,0
-web/api/sourcebuffer/mode,0
+web/api/sourcebuffer/mode,1
 web/api/sourcebuffer/remove,0
 web/api/sourcebuffer/removeasync,0
 web/api/sourcebuffer/texttracks,0
