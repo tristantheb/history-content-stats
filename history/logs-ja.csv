@@ -1329,7 +1329,7 @@ mozilla/firefox/releases/159,4bf4746470a4d0bd53e4ae7d320849d0c912bb10
 mozilla/firefox/releases/16,83f4e64da466670c3700110da364546253eae127
 mozilla/firefox/releases/160,5b678632840c829c7f0ac157372e46cfcb60bc91
 mozilla/firefox/releases/161,5b678632840c829c7f0ac157372e46cfcb60bc91
-mozilla/firefox/releases/162,f329cfb8fa2861363dbd76f686f69ceef91142f0
+mozilla/firefox/releases/162,000e3f6aa11f72ea607253dea25e4e7f41fed6b3
 mozilla/firefox/releases/17,83f4e64da466670c3700110da364546253eae127
 mozilla/firefox/releases/18,83f4e64da466670c3700110da364546253eae127
 mozilla/firefox/releases/19,83f4e64da466670c3700110da364546253eae127
@@ -8683,8 +8683,10 @@ web/http/reference/headers/date,ad5b5e31f81795d692e66dadb7818ba8b220ad15
 web/http/reference/headers/device-memory,no_hash_commit
 web/http/reference/headers/dictionary-id,dbd34c7e56c48d4b23dc1fe27a3afe1182942881
 web/http/reference/headers/dnt,ad5b5e31f81795d692e66dadb7818ba8b220ad15
+web/http/reference/headers/downlink,ad5b5e31f81795d692e66dadb7818ba8b220ad15
 web/http/reference/headers/dpr,no_hash_commit
 web/http/reference/headers/early-data,no_hash_commit
+web/http/reference/headers/ect,87adaa5384b1015690f3435ce0ba64ac097764eb
 web/http/reference/headers/etag,099a15b4234071958980dcae0e122a7145fdbdfa
 web/http/reference/headers/expect-ct,ca26363fcc6fc861103d40ac0205e5c5b79eb2fa
 web/http/reference/headers/expect,87ca9db1ebe56eb20c1f20b91fca43955d8f0e26

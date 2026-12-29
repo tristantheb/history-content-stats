@@ -3899,7 +3899,7 @@ web/api/element/ariarowspan,0
 web/api/element/ariaselected,0
 web/api/element/ariasetsize,null
 web/api/element/ariasort,0
-web/api/element/ariavaluemax,null
+web/api/element/ariavaluemax,0
 web/api/element/ariavaluemin,null
 web/api/element/ariavaluenow,0
 web/api/element/ariavaluetext,null
