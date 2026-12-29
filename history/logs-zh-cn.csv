@@ -2593,6 +2593,7 @@ web/api/element/ariarequired,ce12c10364f35c64184dec44be85537b7e10d91f
 web/api/element/ariarowspan,0b5859108411e47d228a4bb9f30a5556ab17f63c
 web/api/element/ariaselected,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27
 web/api/element/ariasort,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27
+web/api/element/ariavaluemax,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27
 web/api/element/ariavaluenow,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27
 web/api/element/assignedslot,e9b6cd1b7fa8612257b72b2a85a96dd7d45c0200
 web/api/element/attachshadow,no_hash_commit
