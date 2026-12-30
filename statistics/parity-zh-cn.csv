@@ -5544,8 +5544,8 @@ web/api/htmlvideoelement,null
 web/api/htmlvideoelement/cancelvideoframecallback,null
 web/api/htmlvideoelement/disablepictureinpicture,1
 web/api/htmlvideoelement/enterpictureinpicture_event,4
-web/api/htmlvideoelement/getvideoplaybackquality,null
-web/api/htmlvideoelement/height,null
+web/api/htmlvideoelement/getvideoplaybackquality,0
+web/api/htmlvideoelement/height,0
 web/api/htmlvideoelement/leavepictureinpicture_event,4
 web/api/htmlvideoelement/poster,null
 web/api/htmlvideoelement/requestpictureinpicture,4
@@ -5553,7 +5553,7 @@ web/api/htmlvideoelement/requestvideoframecallback,null
 web/api/htmlvideoelement/resize_event,null
 web/api/htmlvideoelement/videoheight,null
 web/api/htmlvideoelement/videowidth,null
-web/api/htmlvideoelement/width,null
+web/api/htmlvideoelement/width,0
 web/api/idbcursor,null
 web/api/idbcursor/advance,null
 web/api/idbcursor/continue,null
