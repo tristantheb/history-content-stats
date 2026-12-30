@@ -12379,7 +12379,7 @@ web/http/reference/status/511,0
 web/javascript,1
 web/javascript/guide,0
 web/javascript/guide/agent_communication_and_coordination,0
-web/javascript/guide/closures,0
+web/javascript/guide/closures,1
 web/javascript/guide/control_flow_and_error_handling,0
 web/javascript/guide/data_structures,0
 web/javascript/guide/enumerability_and_ownership_of_properties,0
@@ -12812,7 +12812,7 @@ web/javascript/reference/global_objects/function/caller,0
 web/javascript/reference/global_objects/function/displayname,0
 web/javascript/reference/global_objects/function/function,0
 web/javascript/reference/global_objects/function/length,0
-web/javascript/reference/global_objects/function/name,0
+web/javascript/reference/global_objects/function/name,1
 web/javascript/reference/global_objects/function/prototype,1
 web/javascript/reference/global_objects/function/symbol.hasinstance,0
 web/javascript/reference/global_objects/function/tostring,0
@@ -13660,7 +13660,7 @@ web/javascript/reference/operators/subtraction,0
 web/javascript/reference/operators/subtraction_assignment,0
 web/javascript/reference/operators/super,0
 web/javascript/reference/operators/this,2
-web/javascript/reference/operators/typeof,0
+web/javascript/reference/operators/typeof,1
 web/javascript/reference/operators/unary_negation,0
 web/javascript/reference/operators/unary_plus,0
 web/javascript/reference/operators/unsigned_right_shift,0

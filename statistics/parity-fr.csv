@@ -12812,7 +12812,7 @@ web/javascript/reference/global_objects/function/caller,0
 web/javascript/reference/global_objects/function/displayname,0
 web/javascript/reference/global_objects/function/function,0
 web/javascript/reference/global_objects/function/length,0
-web/javascript/reference/global_objects/function/name,0
+web/javascript/reference/global_objects/function/name,1
 web/javascript/reference/global_objects/function/prototype,0
 web/javascript/reference/global_objects/function/symbol.hasinstance,0
 web/javascript/reference/global_objects/function/tostring,0
@@ -13486,7 +13486,7 @@ web/javascript/reference/global_objects/temporal/zoneddatetime/offset,0
 web/javascript/reference/global_objects/temporal/zoneddatetime/offsetnanoseconds,0
 web/javascript/reference/global_objects/temporal/zoneddatetime/round,0
 web/javascript/reference/global_objects/temporal/zoneddatetime/second,0
-web/javascript/reference/global_objects/temporal/zoneddatetime/since,0
+web/javascript/reference/global_objects/temporal/zoneddatetime/since,1
 web/javascript/reference/global_objects/temporal/zoneddatetime/startofday,0
 web/javascript/reference/global_objects/temporal/zoneddatetime/subtract,0
 web/javascript/reference/global_objects/temporal/zoneddatetime/timezoneid,0
@@ -13660,7 +13660,7 @@ web/javascript/reference/operators/subtraction,0
 web/javascript/reference/operators/subtraction_assignment,0
 web/javascript/reference/operators/super,0
 web/javascript/reference/operators/this,0
-web/javascript/reference/operators/typeof,0
+web/javascript/reference/operators/typeof,1
 web/javascript/reference/operators/unary_negation,0
 web/javascript/reference/operators/unary_plus,0
 web/javascript/reference/operators/unsigned_right_shift,0
