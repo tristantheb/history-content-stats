@@ -952,7 +952,7 @@ learn_web_development/extensions/server-side/express_nodejs/forms/create_bookins
 learn_web_development/extensions/server-side/express_nodejs/forms/create_genre_form,0
 learn_web_development/extensions/server-side/express_nodejs/forms/delete_author_form,0
 learn_web_development/extensions/server-side/express_nodejs/forms/update_book_form,0
-learn_web_development/extensions/server-side/express_nodejs/introduction,0
+learn_web_development/extensions/server-side/express_nodejs/introduction,1
 learn_web_development/extensions/server-side/express_nodejs/mongoose,0
 learn_web_development/extensions/server-side/express_nodejs/routes,0
 learn_web_development/extensions/server-side/express_nodejs/skeleton_website,0
@@ -12037,7 +12037,7 @@ web/http/guides/messages,0
 web/http/guides/mime_types,0
 web/http/guides/mime_types/common_types,0
 web/http/guides/network_error_logging,0
-web/http/guides/overview,0
+web/http/guides/overview,1
 web/http/guides/permissions_policy,0
 web/http/guides/protocol_upgrade_mechanism,0
 web/http/guides/proxy_servers_and_tunneling,0
