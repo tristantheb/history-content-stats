@@ -12143,7 +12143,7 @@ web/http/reference/headers/if-modified-since,0
 web/http/reference/headers/if-none-match,0
 web/http/reference/headers/if-range,0
 web/http/reference/headers/if-unmodified-since,0
-web/http/reference/headers/integrity-policy,null
+web/http/reference/headers/integrity-policy,0
 web/http/reference/headers/integrity-policy-report-only,null
 web/http/reference/headers/keep-alive,1
 web/http/reference/headers/last-modified,0
