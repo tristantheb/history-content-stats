@@ -8878,6 +8878,7 @@ web/http/reference/headers/if-none-match,ad5b5e31f81795d692e66dadb7818ba8b220ad1
 web/http/reference/headers/if-range,ad5b5e31f81795d692e66dadb7818ba8b220ad15
 web/http/reference/headers/if-unmodified-since,ad5b5e31f81795d692e66dadb7818ba8b220ad15
 web/http/reference/headers,be35405059b9fb289689a9c168e0833fb76faa29
+web/http/reference/headers/integrity-policy,ea7722e995404f47bfaa0d7d0c011472d85aa972
 web/http/reference/headers/keep-alive,ad5b5e31f81795d692e66dadb7818ba8b220ad15
 web/http/reference/headers/last-modified,ad5b5e31f81795d692e66dadb7818ba8b220ad15
 web/http/reference/headers/link,ad5b5e31f81795d692e66dadb7818ba8b220ad15
