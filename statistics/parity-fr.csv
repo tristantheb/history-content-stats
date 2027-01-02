@@ -3855,7 +3855,7 @@ web/api/element/ariaactivedescendantelement,0
 web/api/element/ariaatomic,0
 web/api/element/ariaautocomplete,0
 web/api/element/ariabraillelabel,0
-web/api/element/ariabrailleroledescription,0
+web/api/element/ariabrailleroledescription,1
 web/api/element/ariabusy,0
 web/api/element/ariachecked,0
 web/api/element/ariacolcount,0
@@ -6329,7 +6329,7 @@ web/api/navigationhistoryentry/key,0
 web/api/navigationhistoryentry/samedocument,0
 web/api/navigationhistoryentry/url,0
 web/api/navigationprecommitcontroller,0
-web/api/navigationprecommitcontroller/addhandler,0
+web/api/navigationprecommitcontroller/addhandler,1
 web/api/navigationprecommitcontroller/redirect,0
 web/api/navigationpreloadmanager,null
 web/api/navigationpreloadmanager/disable,null

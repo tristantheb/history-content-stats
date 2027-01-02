@@ -3167,7 +3167,7 @@ web/api/cssgroupingrule/cssrules,0
 web/api/cssgroupingrule/deleterule,0
 web/api/cssgroupingrule/insertrule,2
 web/api/cssimagevalue,1
-web/api/cssimportrule,5
+web/api/cssimportrule,6
 web/api/cssimportrule/href,6
 web/api/cssimportrule/layername,5
 web/api/cssimportrule/media,3
@@ -3469,7 +3469,7 @@ web/api/device_posture_api,0
 web/api/devicemotionevent,8
 web/api/devicemotionevent/acceleration,4
 web/api/devicemotionevent/accelerationincludinggravity,3
-web/api/devicemotionevent/devicemotionevent,0
+web/api/devicemotionevent/devicemotionevent,1
 web/api/devicemotionevent/interval,2
 web/api/devicemotionevent/requestpermission_static,null
 web/api/devicemotionevent/rotationrate,5
@@ -3855,7 +3855,7 @@ web/api/element/ariaactivedescendantelement,1
 web/api/element/ariaatomic,2
 web/api/element/ariaautocomplete,3
 web/api/element/ariabraillelabel,2
-web/api/element/ariabrailleroledescription,2
+web/api/element/ariabrailleroledescription,3
 web/api/element/ariabusy,2
 web/api/element/ariachecked,4
 web/api/element/ariacolcount,3
@@ -4400,7 +4400,7 @@ web/api/fontfaceset/entries,2
 web/api/fontfaceset/foreach,3
 web/api/fontfaceset/has,1
 web/api/fontfaceset/keys,1
-web/api/fontfaceset/load,3
+web/api/fontfaceset/load,4
 web/api/fontfaceset/loading_event,3
 web/api/fontfaceset/loadingdone_event,3
 web/api/fontfaceset/loadingerror_event,3
@@ -5939,7 +5939,7 @@ web/api/mathmlelement/focus,null
 web/api/mathmlelement/nonce,null
 web/api/mathmlelement/style,5
 web/api/mathmlelement/tabindex,null
-web/api/media_capabilities_api,0
+web/api/media_capabilities_api,1
 web/api/media_capabilities_api/using_the_media_capabilities_api,0
 web/api/media_capture_and_streams_api,0
 web/api/media_capture_and_streams_api/constraints,0
@@ -5960,7 +5960,7 @@ web/api/mediadeviceinfo/tojson,2
 web/api/mediadevices,1
 web/api/mediadevices/devicechange_event,5
 web/api/mediadevices/enumeratedevices,2
-web/api/mediadevices/getdisplaymedia,11
+web/api/mediadevices/getdisplaymedia,12
 web/api/mediadevices/getsupportedconstraints,3
 web/api/mediadevices/getusermedia,6
 web/api/mediadevices/selectaudiooutput,4
@@ -6329,7 +6329,7 @@ web/api/navigationhistoryentry/key,0
 web/api/navigationhistoryentry/samedocument,0
 web/api/navigationhistoryentry/url,0
 web/api/navigationprecommitcontroller,0
-web/api/navigationprecommitcontroller/addhandler,0
+web/api/navigationprecommitcontroller/addhandler,1
 web/api/navigationprecommitcontroller/redirect,0
 web/api/navigationpreloadmanager,0
 web/api/navigationpreloadmanager/disable,1
@@ -6847,7 +6847,7 @@ web/api/performancenavigationtiming/unloadeventstart,null
 web/api/performanceobserver,1
 web/api/performanceobserver/disconnect,1
 web/api/performanceobserver/observe,4
-web/api/performanceobserver/performanceobserver,3
+web/api/performanceobserver/performanceobserver,4
 web/api/performanceobserver/supportedentrytypes_static,2
 web/api/performanceobserver/takerecords,2
 web/api/performanceobserverentrylist,2
@@ -7759,7 +7759,7 @@ web/api/sanitizer/replaceelementwithchildren,0
 web/api/sanitizer/sanitizer,1
 web/api/sanitizer/setcomments,0
 web/api/sanitizer/setdataattributes,0
-web/api/sanitizerconfig,1
+web/api/sanitizerconfig,2
 web/api/scheduler,null
 web/api/scheduler/posttask,null
 web/api/scheduler/yield,null
@@ -9045,7 +9045,7 @@ web/api/trustedtypepolicyfactory/ishtml,1
 web/api/trustedtypepolicyfactory/isscript,1
 web/api/trustedtypepolicyfactory/isscripturl,1
 web/api/ui_events,0
-web/api/ui_events/keyboard_event_code_values,0
+web/api/ui_events/keyboard_event_code_values,1
 web/api/ui_events/keyboard_event_key_values,0
 web/api/uievent,2
 web/api/uievent/detail,0
@@ -9137,7 +9137,7 @@ web/api/usbdevice/deviceversionsubminor,3
 web/api/usbdevice/forget,2
 web/api/usbdevice/isochronoustransferin,2
 web/api/usbdevice/isochronoustransferout,2
-web/api/usbdevice/manufacturername,3
+web/api/usbdevice/manufacturername,4
 web/api/usbdevice/open,3
 web/api/usbdevice/opened,5
 web/api/usbdevice/productid,3
@@ -9270,7 +9270,7 @@ web/api/viewtransition/finished,0
 web/api/viewtransition/ready,0
 web/api/viewtransition/skiptransition,0
 web/api/viewtransition/transitionroot,0
-web/api/viewtransition/types,0
+web/api/viewtransition/types,1
 web/api/viewtransition/updatecallbackdone,0
 web/api/viewtransition/waituntil,null
 web/api/viewtransitiontypeset,0
