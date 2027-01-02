@@ -2654,7 +2654,7 @@ web/api/biquadfilternode/q,null
 web/api/biquadfilternode/type,null
 web/api/blob,3
 web/api/blob/arraybuffer,null
-web/api/blob/blob,1
+web/api/blob/blob,0
 web/api/blob/bytes,null
 web/api/blob/size,0
 web/api/blob/slice,null
@@ -4478,7 +4478,7 @@ web/api/geolocation_api/using_the_geolocation_api,null
 web/api/geolocationcoordinates,1
 web/api/geolocationcoordinates/accuracy,0
 web/api/geolocationcoordinates/altitude,0
-web/api/geolocationcoordinates/altitudeaccuracy,1
+web/api/geolocationcoordinates/altitudeaccuracy,0
 web/api/geolocationcoordinates/heading,0
 web/api/geolocationcoordinates/latitude,0
 web/api/geolocationcoordinates/longitude,1
