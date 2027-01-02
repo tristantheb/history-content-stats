@@ -3167,7 +3167,7 @@ web/api/cssgroupingrule/cssrules,0
 web/api/cssgroupingrule/deleterule,null
 web/api/cssgroupingrule/insertrule,null
 web/api/cssimagevalue,6
-web/api/cssimportrule,3
+web/api/cssimportrule,4
 web/api/cssimportrule/href,3
 web/api/cssimportrule/layername,null
 web/api/cssimportrule/media,2
@@ -3855,7 +3855,7 @@ web/api/element/ariaactivedescendantelement,0
 web/api/element/ariaatomic,0
 web/api/element/ariaautocomplete,0
 web/api/element/ariabraillelabel,0
-web/api/element/ariabrailleroledescription,0
+web/api/element/ariabrailleroledescription,1
 web/api/element/ariabusy,0
 web/api/element/ariachecked,0
 web/api/element/ariacolcount,0

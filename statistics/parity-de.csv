@@ -3014,7 +3014,7 @@ web/api/contentindex/add,0
 web/api/contentindex/delete,0
 web/api/contentindex/getall,0
 web/api/contentindexevent,0
-web/api/contentindexevent/contentindexevent,0
+web/api/contentindexevent/contentindexevent,1
 web/api/contentindexevent/id,0
 web/api/contentvisibilityautostatechangeevent,0
 web/api/contentvisibilityautostatechangeevent/contentvisibilityautostatechangeevent,0
@@ -3167,7 +3167,7 @@ web/api/cssgroupingrule/cssrules,0
 web/api/cssgroupingrule/deleterule,0
 web/api/cssgroupingrule/insertrule,0
 web/api/cssimagevalue,0
-web/api/cssimportrule,0
+web/api/cssimportrule,1
 web/api/cssimportrule/href,0
 web/api/cssimportrule/layername,0
 web/api/cssimportrule/media,0
@@ -3469,7 +3469,7 @@ web/api/device_posture_api,0
 web/api/devicemotionevent,0
 web/api/devicemotionevent/acceleration,0
 web/api/devicemotionevent/accelerationincludinggravity,0
-web/api/devicemotionevent/devicemotionevent,0
+web/api/devicemotionevent/devicemotionevent,1
 web/api/devicemotionevent/interval,0
 web/api/devicemotionevent/requestpermission_static,0
 web/api/devicemotionevent/rotationrate,0
@@ -3855,7 +3855,7 @@ web/api/element/ariaactivedescendantelement,0
 web/api/element/ariaatomic,0
 web/api/element/ariaautocomplete,0
 web/api/element/ariabraillelabel,0
-web/api/element/ariabrailleroledescription,0
+web/api/element/ariabrailleroledescription,1
 web/api/element/ariabusy,0
 web/api/element/ariachecked,0
 web/api/element/ariacolcount,0
@@ -4400,7 +4400,7 @@ web/api/fontfaceset/entries,0
 web/api/fontfaceset/foreach,0
 web/api/fontfaceset/has,0
 web/api/fontfaceset/keys,0
-web/api/fontfaceset/load,0
+web/api/fontfaceset/load,1
 web/api/fontfaceset/loading_event,0
 web/api/fontfaceset/loadingdone_event,0
 web/api/fontfaceset/loadingerror_event,0
@@ -5939,7 +5939,7 @@ web/api/mathmlelement/focus,0
 web/api/mathmlelement/nonce,0
 web/api/mathmlelement/style,0
 web/api/mathmlelement/tabindex,0
-web/api/media_capabilities_api,0
+web/api/media_capabilities_api,1
 web/api/media_capabilities_api/using_the_media_capabilities_api,0
 web/api/media_capture_and_streams_api,0
 web/api/media_capture_and_streams_api/constraints,0
@@ -5960,7 +5960,7 @@ web/api/mediadeviceinfo/tojson,0
 web/api/mediadevices,0
 web/api/mediadevices/devicechange_event,0
 web/api/mediadevices/enumeratedevices,0
-web/api/mediadevices/getdisplaymedia,0
+web/api/mediadevices/getdisplaymedia,1
 web/api/mediadevices/getsupportedconstraints,0
 web/api/mediadevices/getusermedia,0
 web/api/mediadevices/selectaudiooutput,0
@@ -6329,7 +6329,7 @@ web/api/navigationhistoryentry/key,0
 web/api/navigationhistoryentry/samedocument,0
 web/api/navigationhistoryentry/url,0
 web/api/navigationprecommitcontroller,0
-web/api/navigationprecommitcontroller/addhandler,0
+web/api/navigationprecommitcontroller/addhandler,1
 web/api/navigationprecommitcontroller/redirect,0
 web/api/navigationpreloadmanager,0
 web/api/navigationpreloadmanager/disable,0
@@ -6847,7 +6847,7 @@ web/api/performancenavigationtiming/unloadeventstart,0
 web/api/performanceobserver,0
 web/api/performanceobserver/disconnect,0
 web/api/performanceobserver/observe,0
-web/api/performanceobserver/performanceobserver,0
+web/api/performanceobserver/performanceobserver,1
 web/api/performanceobserver/supportedentrytypes_static,0
 web/api/performanceobserver/takerecords,0
 web/api/performanceobserverentrylist,0
@@ -7332,7 +7332,7 @@ web/api/rtcdatachannel/open_event,0
 web/api/rtcdatachannel/ordered,0
 web/api/rtcdatachannel/priority,0
 web/api/rtcdatachannel/protocol,0
-web/api/rtcdatachannel/readystate,0
+web/api/rtcdatachannel/readystate,1
 web/api/rtcdatachannel/reliable,0
 web/api/rtcdatachannel/send,0
 web/api/rtcdatachannelevent,0
@@ -7662,7 +7662,7 @@ web/api/rtcrtpreceiver/transform,0
 web/api/rtcrtpreceiver/transport,0
 web/api/rtcrtpscripttransform,0
 web/api/rtcrtpscripttransform/rtcrtpscripttransform,0
-web/api/rtcrtpscripttransformer,0
+web/api/rtcrtpscripttransformer,1
 web/api/rtcrtpscripttransformer/generatekeyframe,0
 web/api/rtcrtpscripttransformer/options,0
 web/api/rtcrtpscripttransformer/readable,0
@@ -7674,7 +7674,7 @@ web/api/rtcrtpsender/getcapabilities_static,0
 web/api/rtcrtpsender/getparameters,0
 web/api/rtcrtpsender/getstats,0
 web/api/rtcrtpsender/replacetrack,0
-web/api/rtcrtpsender/setparameters,0
+web/api/rtcrtpsender/setparameters,1
 web/api/rtcrtpsender/setstreams,0
 web/api/rtcrtpsender/track,0
 web/api/rtcrtpsender/transform,0
@@ -7704,7 +7704,7 @@ web/api/rtcstatsreport/entries,0
 web/api/rtcstatsreport/foreach,0
 web/api/rtcstatsreport/get,0
 web/api/rtcstatsreport/has,0
-web/api/rtcstatsreport/keys,0
+web/api/rtcstatsreport/keys,1
 web/api/rtcstatsreport/size,0
 web/api/rtcstatsreport/symbol.iterator,0
 web/api/rtcstatsreport/values,0
@@ -7759,7 +7759,7 @@ web/api/sanitizer/replaceelementwithchildren,0
 web/api/sanitizer/sanitizer,0
 web/api/sanitizer/setcomments,0
 web/api/sanitizer/setdataattributes,0
-web/api/sanitizerconfig,0
+web/api/sanitizerconfig,1
 web/api/scheduler,0
 web/api/scheduler/posttask,0
 web/api/scheduler/yield,0
@@ -9045,7 +9045,7 @@ web/api/trustedtypepolicyfactory/ishtml,0
 web/api/trustedtypepolicyfactory/isscript,0
 web/api/trustedtypepolicyfactory/isscripturl,0
 web/api/ui_events,0
-web/api/ui_events/keyboard_event_code_values,0
+web/api/ui_events/keyboard_event_code_values,1
 web/api/ui_events/keyboard_event_key_values,0
 web/api/uievent,0
 web/api/uievent/detail,0
@@ -9137,7 +9137,7 @@ web/api/usbdevice/deviceversionsubminor,0
 web/api/usbdevice/forget,0
 web/api/usbdevice/isochronoustransferin,0
 web/api/usbdevice/isochronoustransferout,0
-web/api/usbdevice/manufacturername,0
+web/api/usbdevice/manufacturername,1
 web/api/usbdevice/open,0
 web/api/usbdevice/opened,0
 web/api/usbdevice/productid,0
@@ -9270,7 +9270,7 @@ web/api/viewtransition/finished,0
 web/api/viewtransition/ready,0
 web/api/viewtransition/skiptransition,0
 web/api/viewtransition/transitionroot,0
-web/api/viewtransition/types,0
+web/api/viewtransition/types,1
 web/api/viewtransition/updatecallbackdone,0
 web/api/viewtransition/waituntil,0
 web/api/viewtransitiontypeset,0
