@@ -3014,7 +3014,7 @@ web/api/contentindex/add,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
 web/api/contentindex/delete,6c3bed9bcd275fd4ad714c4df0ed874e9bf87681,Web APIs
 web/api/contentindex/getall,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
 web/api/contentindexevent,6c3bed9bcd275fd4ad714c4df0ed874e9bf87681,Web APIs
-web/api/contentindexevent/contentindexevent,6c3bed9bcd275fd4ad714c4df0ed874e9bf87681,Web APIs
+web/api/contentindexevent/contentindexevent,c7534bc0c2914901de190b294d175e6c9f1c3efc,Web APIs
 web/api/contentindexevent/id,6c3bed9bcd275fd4ad714c4df0ed874e9bf87681,Web APIs
 web/api/contentvisibilityautostatechangeevent,85fccefc8066bd49af4ddafc12c77f35265c7e2d,Web APIs
 web/api/contentvisibilityautostatechangeevent/contentvisibilityautostatechangeevent,85fccefc8066bd49af4ddafc12c77f35265c7e2d,Web APIs
@@ -3167,7 +3167,7 @@ web/api/cssgroupingrule/cssrules,d76defab4ca13261e9de81ae1df125345f847b0a,Web AP
 web/api/cssgroupingrule/deleterule,d76defab4ca13261e9de81ae1df125345f847b0a,Web APIs
 web/api/cssgroupingrule/insertrule,85fccefc8066bd49af4ddafc12c77f35265c7e2d,Web APIs
 web/api/cssimagevalue,ad10f9545044bd5f60fdd6530acc6a4e106df6b2,Web APIs
-web/api/cssimportrule,85fccefc8066bd49af4ddafc12c77f35265c7e2d,Web APIs
+web/api/cssimportrule,c7534bc0c2914901de190b294d175e6c9f1c3efc,Web APIs
 web/api/cssimportrule/href,85fccefc8066bd49af4ddafc12c77f35265c7e2d,Web APIs
 web/api/cssimportrule/layername,85fccefc8066bd49af4ddafc12c77f35265c7e2d,Web APIs
 web/api/cssimportrule/media,c053b4b3bb0f34736e9f4402d4254830670af723,Web APIs
@@ -3469,7 +3469,7 @@ web/api/device_posture_api,142dfee579b161c487fd438599a7d8506e2cdbed,Web APIs
 web/api/devicemotionevent,f74ea09f0510e670be74f76dc86d6e17e063d063,Web APIs
 web/api/devicemotionevent/acceleration,98228d82a440832c1028a2e0f1c01dce2ff46ed3,Web APIs
 web/api/devicemotionevent/accelerationincludinggravity,a84b606ffd77c40a7306be6c932a74ab9ce6ab96,Web APIs
-web/api/devicemotionevent/devicemotionevent,358fa889eb017b3495e93d8b5aa6990752deb939,Web APIs
+web/api/devicemotionevent/devicemotionevent,c7534bc0c2914901de190b294d175e6c9f1c3efc,Web APIs
 web/api/devicemotionevent/interval,358fa889eb017b3495e93d8b5aa6990752deb939,Web APIs
 web/api/devicemotionevent/requestpermission_static,e57e3fdd4ab6fb372ddc3d78e5b428f318202426,Web APIs
 web/api/devicemotionevent/rotationrate,03d7663c2965d67eca296f6a27aa8a651de7dfee,Web APIs
@@ -3855,7 +3855,7 @@ web/api/element/ariaactivedescendantelement,a4fcf79b60471db6f148fa4ba36f2cdeafbb
 web/api/element/ariaatomic,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27,Web APIs
 web/api/element/ariaautocomplete,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27,Web APIs
 web/api/element/ariabraillelabel,913db38a206684e0e39db4b0443c62798be94e76,Web APIs
-web/api/element/ariabrailleroledescription,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27,Web APIs
+web/api/element/ariabrailleroledescription,c7534bc0c2914901de190b294d175e6c9f1c3efc,Web APIs
 web/api/element/ariabusy,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27,Web APIs
 web/api/element/ariachecked,ce12c10364f35c64184dec44be85537b7e10d91f,Web APIs
 web/api/element/ariacolcount,f65f7f6e4fda2cb1bd0e7db17777e2cb20be7d27,Web APIs
@@ -4400,7 +4400,7 @@ web/api/fontfaceset/entries,aa3f3f5d4d00cba08b88bddcfa94a84e2a4d976d,Web APIs
 web/api/fontfaceset/foreach,0a7be3733111a7a3db436f416334374f2a0f644f,Web APIs
 web/api/fontfaceset/has,3b7232826ab98368d06ebf8b021886e4a544de93,Web APIs
 web/api/fontfaceset/keys,3b7232826ab98368d06ebf8b021886e4a544de93,Web APIs
-web/api/fontfaceset/load,0a7be3733111a7a3db436f416334374f2a0f644f,Web APIs
+web/api/fontfaceset/load,c7534bc0c2914901de190b294d175e6c9f1c3efc,Web APIs
 web/api/fontfaceset/loading_event,9a0e5c1cfa8d5079e22c410de757707706f1cc75,Web APIs
 web/api/fontfaceset/loadingdone_event,9a0e5c1cfa8d5079e22c410de757707706f1cc75,Web APIs
 web/api/fontfaceset/loadingerror_event,9a0e5c1cfa8d5079e22c410de757707706f1cc75,Web APIs
@@ -5939,7 +5939,7 @@ web/api/mathmlelement/focus,7cabe7010a0ccfcf587ddac1571963eba102090d,Web APIs
 web/api/mathmlelement/nonce,bfec9e17373a24d6c70cc52fad82719b811e7985,Web APIs
 web/api/mathmlelement/style,c053b4b3bb0f34736e9f4402d4254830670af723,Web APIs
 web/api/mathmlelement/tabindex,7cabe7010a0ccfcf587ddac1571963eba102090d,Web APIs
-web/api/media_capabilities_api,962e1a50a206497b6fa012db88cf7c192136bc70,Web APIs
+web/api/media_capabilities_api,c7534bc0c2914901de190b294d175e6c9f1c3efc,Web APIs
 web/api/media_capabilities_api/using_the_media_capabilities_api,7484d45816002fbf082a59c5d95c38a1eb2b2e4b,Web APIs
 web/api/media_capture_and_streams_api,b1bb1b27224e37b2045c6a16b5f9cfa817d0df89,Web APIs
 web/api/media_capture_and_streams_api/constraints,b1bb1b27224e37b2045c6a16b5f9cfa817d0df89,Web APIs
@@ -5960,7 +5960,7 @@ web/api/mediadeviceinfo/tojson,15d531b54c7f0d96ac80ef00b494fd40743d59ce,Web APIs
 web/api/mediadevices,a5b8c78d6a38dda4194bec70cb82e5bf646178e7,Web APIs
 web/api/mediadevices/devicechange_event,2f34ca590baf2d5447d42fc79002a70b9cb65e73,Web APIs
 web/api/mediadevices/enumeratedevices,ca26363fcc6fc861103d40ac0205e5c5b79eb2fa,Web APIs
-web/api/mediadevices/getdisplaymedia,8a13259a44523cd17b4fe347088b62c6d7a35265,Web APIs
+web/api/mediadevices/getdisplaymedia,c7534bc0c2914901de190b294d175e6c9f1c3efc,Web APIs
 web/api/mediadevices/getsupportedconstraints,381fc52124e4be7d5b1bde38be75b95432f59dd7,Web APIs
 web/api/mediadevices/getusermedia,ca26363fcc6fc861103d40ac0205e5c5b79eb2fa,Web APIs
 web/api/mediadevices/selectaudiooutput,ca26363fcc6fc861103d40ac0205e5c5b79eb2fa,Web APIs
@@ -6329,7 +6329,7 @@ web/api/navigationhistoryentry/key,7e14795a6ef2bf5e760c315ce64800dd1cd98c29,Web 
 web/api/navigationhistoryentry/samedocument,7e14795a6ef2bf5e760c315ce64800dd1cd98c29,Web APIs
 web/api/navigationhistoryentry/url,7e14795a6ef2bf5e760c315ce64800dd1cd98c29,Web APIs
 web/api/navigationprecommitcontroller,77ea71add6054857698eb7ac1bfec8c7afe9ad4f,Web APIs
-web/api/navigationprecommitcontroller/addhandler,d1755079dbc4d1fb68c4bda0cf999fdf618e234a,Web APIs
+web/api/navigationprecommitcontroller/addhandler,c7534bc0c2914901de190b294d175e6c9f1c3efc,Web APIs
 web/api/navigationprecommitcontroller/redirect,81a384e18b61c1d1b23d7f58f1fbd8ec3af45558,Web APIs
 web/api/navigationpreloadmanager,f2088b8912ef205a737551441d54b73507bd3ac6,Web APIs
 web/api/navigationpreloadmanager/disable,c655f38c10ba17b853b0e66b43cf4cf2b176e424,Web APIs
@@ -6847,7 +6847,7 @@ web/api/performancenavigationtiming/unloadeventstart,c7460aab1397829c109a88e3a58
 web/api/performanceobserver,8ab0f2fde2a9c1c7e547884abedf3848f8d7dda5,Web APIs
 web/api/performanceobserver/disconnect,8ab0f2fde2a9c1c7e547884abedf3848f8d7dda5,Web APIs
 web/api/performanceobserver/observe,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
-web/api/performanceobserver/performanceobserver,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
+web/api/performanceobserver/performanceobserver,c7534bc0c2914901de190b294d175e6c9f1c3efc,Web APIs
 web/api/performanceobserver/supportedentrytypes_static,8ab0f2fde2a9c1c7e547884abedf3848f8d7dda5,Web APIs
 web/api/performanceobserver/takerecords,8ab0f2fde2a9c1c7e547884abedf3848f8d7dda5,Web APIs
 web/api/performanceobserverentrylist,468fcd167cd6f5979b1f6c92583894a281ae886e,Web APIs
@@ -7332,7 +7332,7 @@ web/api/rtcdatachannel/open_event,ded0a8bc0b6622b4a95253e358c6a58a77ad2387,Web A
 web/api/rtcdatachannel/ordered,954612667bafd71241a93e8554e8f11afc474ff3,Web APIs
 web/api/rtcdatachannel/priority,3712f845b54b2754b2b550c7d7dca18f0277c0ad,Web APIs
 web/api/rtcdatachannel/protocol,802b6063046dffb7634d2138aadcd92cb22ed40c,Web APIs
-web/api/rtcdatachannel/readystate,954612667bafd71241a93e8554e8f11afc474ff3,Web APIs
+web/api/rtcdatachannel/readystate,c7534bc0c2914901de190b294d175e6c9f1c3efc,Web APIs
 web/api/rtcdatachannel/reliable,ca6052779ddca9f6d99665f12c39aa2d85d85733,Web APIs
 web/api/rtcdatachannel/send,5ccf6191c3e2efcd8f7bd46bb52f6972abd042da,Web APIs
 web/api/rtcdatachannelevent,3b22c657f659c249cbe6e4fc6794370a5cb67a72,Web APIs
@@ -7662,7 +7662,7 @@ web/api/rtcrtpreceiver/transform,0c81cbce5f95a0be935724bcd936f5592774eb3a,Web AP
 web/api/rtcrtpreceiver/transport,5e3c69527de87e8ff9407de62e919db9254f0627,Web APIs
 web/api/rtcrtpscripttransform,f336c5b6795a562c64fe859aa9ee2becf223ad8a,Web APIs
 web/api/rtcrtpscripttransform/rtcrtpscripttransform,4799bed9382147f0b0ff642a130a1c12ed59a28e,Web APIs
-web/api/rtcrtpscripttransformer,ffa6f5871f50856c60983a125cef7de267be7aeb,Web APIs
+web/api/rtcrtpscripttransformer,c7534bc0c2914901de190b294d175e6c9f1c3efc,Web APIs
 web/api/rtcrtpscripttransformer/generatekeyframe,41a472e5bad6c6d2698d6e85c1172909cb102fa1,Web APIs
 web/api/rtcrtpscripttransformer/options,a4fcf79b60471db6f148fa4ba36f2cdeafbbeb70,Web APIs
 web/api/rtcrtpscripttransformer/readable,a4fcf79b60471db6f148fa4ba36f2cdeafbbeb70,Web APIs
@@ -7674,7 +7674,7 @@ web/api/rtcrtpsender/getcapabilities_static,a4c63d2855b2f557e7d1ee821dee65011d56
 web/api/rtcrtpsender/getparameters,a4c63d2855b2f557e7d1ee821dee65011d569a41,Web APIs
 web/api/rtcrtpsender/getstats,829720f86ce858b9bb8cbe7aa9e0bea148915f8c,Web APIs
 web/api/rtcrtpsender/replacetrack,829720f86ce858b9bb8cbe7aa9e0bea148915f8c,Web APIs
-web/api/rtcrtpsender/setparameters,ae5795c1df4956dffee85cb3febd9067b31d9430,Web APIs
+web/api/rtcrtpsender/setparameters,c7534bc0c2914901de190b294d175e6c9f1c3efc,Web APIs
 web/api/rtcrtpsender/setstreams,8d5440dbd259fd6eea32b4f4a200f25257d1bf41,Web APIs
 web/api/rtcrtpsender/track,f2f9346c0c0e9f6676f2df9f1850933e274401de,Web APIs
 web/api/rtcrtpsender/transform,0c81cbce5f95a0be935724bcd936f5592774eb3a,Web APIs
@@ -7704,7 +7704,7 @@ web/api/rtcstatsreport/entries,aa3f3f5d4d00cba08b88bddcfa94a84e2a4d976d,Web APIs
 web/api/rtcstatsreport/foreach,3e543cdfe8dddfb4774a64bf3decdcbab42a4111,Web APIs
 web/api/rtcstatsreport/get,fbbef300a9a819cdda1171355da5787ad7cdbb6d,Web APIs
 web/api/rtcstatsreport/has,fbbef300a9a819cdda1171355da5787ad7cdbb6d,Web APIs
-web/api/rtcstatsreport/keys,aa3f3f5d4d00cba08b88bddcfa94a84e2a4d976d,Web APIs
+web/api/rtcstatsreport/keys,c7534bc0c2914901de190b294d175e6c9f1c3efc,Web APIs
 web/api/rtcstatsreport/size,b8f6156b9ab9a8ca1f3ff6b88217466c6749270d,Web APIs
 web/api/rtcstatsreport/symbol.iterator,ffff697fbd3004c3da50323ef4d868b3ad47e4d0,Web APIs
 web/api/rtcstatsreport/values,aa3f3f5d4d00cba08b88bddcfa94a84e2a4d976d,Web APIs
@@ -7759,7 +7759,7 @@ web/api/sanitizer/replaceelementwithchildren,3da04ec7191b2d04750d76aad2a59d6579f
 web/api/sanitizer/sanitizer,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
 web/api/sanitizer/setcomments,ba886c384e385689ce8feffacf4f7ce1d8c5e736,Web APIs
 web/api/sanitizer/setdataattributes,ba886c384e385689ce8feffacf4f7ce1d8c5e736,Web APIs
-web/api/sanitizerconfig,58d3bad21ea0eb40b041258dd92f3b14351594c5,Web APIs
+web/api/sanitizerconfig,c7534bc0c2914901de190b294d175e6c9f1c3efc,Web APIs
 web/api/scheduler,66f1ba7918610f1145cde4a1d2d7ecb3baea5f65,Web APIs
 web/api/scheduler/posttask,8b77a013c518ef1b62534a8446a60732d582a24b,Web APIs
 web/api/scheduler/yield,a7265fc3effa7c25b9997135104370c057a65293,Web APIs
@@ -9045,7 +9045,7 @@ web/api/trustedtypepolicyfactory/ishtml,0abb70602b0b3b11a2909c417a03e10eabd607a8
 web/api/trustedtypepolicyfactory/isscript,0abb70602b0b3b11a2909c417a03e10eabd607a8,Web APIs
 web/api/trustedtypepolicyfactory/isscripturl,0abb70602b0b3b11a2909c417a03e10eabd607a8,Web APIs
 web/api/ui_events,be1922d62a0d31e4e3441db0e943aed8df736481,Web APIs
-web/api/ui_events/keyboard_event_code_values,bb48907e64eb4bf60f17efd7d39b46c771d220a0,Web APIs
+web/api/ui_events/keyboard_event_code_values,c7534bc0c2914901de190b294d175e6c9f1c3efc,Web APIs
 web/api/ui_events/keyboard_event_key_values,c26d4cc8e9b10c504587531c49fa82b7b646be18,Web APIs
 web/api/uievent,63d0c539650bee867018575bb45c14114f154997,Web APIs
 web/api/uievent/detail,0c8a320b035cf625c1df67713a94ead2e7f3aec6,Web APIs
@@ -9137,7 +9137,7 @@ web/api/usbdevice/deviceversionsubminor,03d7663c2965d67eca296f6a27aa8a651de7dfee
 web/api/usbdevice/forget,a10e3f00a346a0ec35380513f65915849d99f895,Web APIs
 web/api/usbdevice/isochronoustransferin,a10e3f00a346a0ec35380513f65915849d99f895,Web APIs
 web/api/usbdevice/isochronoustransferout,a10e3f00a346a0ec35380513f65915849d99f895,Web APIs
-web/api/usbdevice/manufacturername,03d7663c2965d67eca296f6a27aa8a651de7dfee,Web APIs
+web/api/usbdevice/manufacturername,c7534bc0c2914901de190b294d175e6c9f1c3efc,Web APIs
 web/api/usbdevice/open,0abb70602b0b3b11a2909c417a03e10eabd607a8,Web APIs
 web/api/usbdevice/opened,03d7663c2965d67eca296f6a27aa8a651de7dfee,Web APIs
 web/api/usbdevice/productid,03d7663c2965d67eca296f6a27aa8a651de7dfee,Web APIs
@@ -9270,7 +9270,7 @@ web/api/viewtransition/finished,a84b606ffd77c40a7306be6c932a74ab9ce6ab96,Web API
 web/api/viewtransition/ready,3a95c239db50c88fdde48daacb6c279006a422b9,Web APIs
 web/api/viewtransition/skiptransition,3a95c239db50c88fdde48daacb6c279006a422b9,Web APIs
 web/api/viewtransition/transitionroot,361dd9caf4ac5db8a73cc33e4d8ee43fa2e35fcc,Web APIs
-web/api/viewtransition/types,7484d45816002fbf082a59c5d95c38a1eb2b2e4b,Web APIs
+web/api/viewtransition/types,c7534bc0c2914901de190b294d175e6c9f1c3efc,Web APIs
 web/api/viewtransition/updatecallbackdone,3a95c239db50c88fdde48daacb6c279006a422b9,Web APIs
 web/api/viewtransition/waituntil,d19dec85109590176f946fcceef48c787d578b1e,Web APIs
 web/api/viewtransitiontypeset,baf0cb6bfe8bf2418122300d3f93e3aa94f72dca,Web APIs
