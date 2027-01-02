@@ -3839,7 +3839,7 @@ web/api/editcontext_api,null
 web/api/editcontext_api/guide,null
 web/api/element,1
 web/api/element/activeviewtransition,0
-web/api/element/after,null
+web/api/element/after,0
 web/api/element/afterhtml,null
 web/api/element/afterhtmlunsafe,null
 web/api/element/afterscriptexecute_event,null
@@ -5360,7 +5360,7 @@ web/api/htmlscriptelement/attributionsrc,null
 web/api/htmlscriptelement/blocking,null
 web/api/htmlscriptelement/crossorigin,0
 web/api/htmlscriptelement/defer,0
-web/api/htmlscriptelement/fetchpriority,null
+web/api/htmlscriptelement/fetchpriority,0
 web/api/htmlscriptelement/innertext,0
 web/api/htmlscriptelement/integrity,0
 web/api/htmlscriptelement/nomodule,null
@@ -11000,7 +11000,7 @@ web/css/reference/properties/fill-opacity,null
 web/css/reference/properties/fill-rule,null
 web/css/reference/properties/filter,null
 web/css/reference/properties/flex,null
-web/css/reference/properties/flex-basis,null
+web/css/reference/properties/flex-basis,0
 web/css/reference/properties/flex-direction,null
 web/css/reference/properties/flex-flow,null
 web/css/reference/properties/flex-grow,null
@@ -12409,7 +12409,7 @@ web/javascript/guide/regular_expressions/cheatsheet,null
 web/javascript/guide/regular_expressions/groups_and_backreferences,null
 web/javascript/guide/regular_expressions/quantifiers,8
 web/javascript/guide/representing_dates_times,2
-web/javascript/guide/representing_dates_times/cookbook,null
+web/javascript/guide/representing_dates_times/cookbook,0
 web/javascript/guide/resource_management,null
 web/javascript/guide/typed_arrays,null
 web/javascript/guide/using_classes,0
